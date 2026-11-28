@@ -8,8 +8,8 @@
         "tier": "Pro",
         "projected": 0,
         "used": 0,
-        "at": 1795898661,
-        "reset": "12:43 on 5 Dec",
+        "at": 1795903018,
+        "reset": "13:56 on 5 Dec",
         "spark": [
           [
             1795298400,
@@ -350,6 +350,10 @@
           [
             1795896000,
             0
+          ],
+          [
+            1795899600,
+            0
           ]
         ],
         "trail": [
@@ -358,7 +362,11 @@
             0.0
           ],
           [
-            0.7,
+            100.0,
+            0.0
+          ],
+          [
+            0.1,
             0.0
           ]
         ]
@@ -371,7 +379,7 @@
         "mult": "20x",
         "projected": null,
         "used": 0,
-        "at": 1795898661,
+        "at": 1795903018,
         "reset": "Dec 4, 8:59pm (America/Los_Angeles)",
         "spark": [
           [
@@ -697,6 +705,10 @@
         ],
         "trail": [
           [
+            9.0,
+            0.0
+          ],
+          [
             10.1,
             0.0
           ]
@@ -709,7 +721,7 @@
       "available": false,
       "burn_per_day": 0.0,
       "days_to_empty": null,
-      "at": 1795898661,
+      "at": 1795903018,
       "spark": [
         [
           1795298400,
@@ -1049,6 +1061,10 @@
         ],
         [
           1795896000,
+          -0.0
+        ],
+        [
+          1795899600,
           -0.0
         ]
       ]
@@ -1839,6 +1855,10 @@
           [
             1795898661,
             0.0
+          ],
+          [
+            1795903018,
+            0.0
           ]
         ]
       },
@@ -2627,6 +2647,10 @@
           [
             1795898661,
             0.0
+          ],
+          [
+            1795903018,
+            0.0
           ]
         ]
       }
@@ -2636,20 +2660,14 @@
     "flowmaster": {
       "schema": 1,
       "gate_alert": {
-        "active": true,
-        "units": [
-          {
-            "id": "FLOWMASTER-RAILWAY-1",
-            "kind": "escalate",
-            "raised_at": 1795584591
-          }
-        ]
+        "active": false,
+        "units": []
       },
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": false,
-        "last_pass_at": 1794357151
+        "monitor_alive": true,
+        "last_pass_at": 1795902966
       },
       "runstate": {
         "auto": false,
@@ -2667,10 +2685,95 @@
           "up": true
         },
         "monitor": {
-          "up": false
+          "up": true
         }
       },
-      "units": [],
+      "units": [
+        {
+          "id": "FLOWMASTER-RAILWAY-1",
+          "status": "building",
+          "stage": "phase-4 review",
+          "stage_i": 5,
+          "ctx_pct": 0,
+          "last_commit_at": 1795588941,
+          "head": "117bc6bc",
+          "subfence": {
+            "done": 8,
+            "total": 8
+          },
+          "review_rounds": [
+            {
+              "round": 1,
+              "seats": "codex gpt-6-astraxhigh breadth never con",
+              "must": 1,
+              "should": 6,
+              "could": 0,
+              "nit": 0
+            },
+            {
+              "round": 2,
+              "seats": "codex gpt-5.6-solhigh ×2",
+              "must": 6,
+              "should": 9,
+              "could": 0,
+              "nit": 0
+            },
+            {
+              "round": 3,
+              "seats": "codex gpt-5.6-terrahigh ×2",
+              "must": 1,
+              "should": 2,
+              "could": 0,
+              "nit": 0
+            },
+            {
+              "round": 4,
+              "seats": "codex gpt-5.6-solhigh ×2",
+              "must": 2,
+              "should": 8,
+              "could": 2,
+              "nit": 0
+            },
+            {
+              "round": 6,
+              "seats": "codex gpt-5.6-terraxhigh ×2 DECLARER ter",
+              "must": 3,
+              "should": 3,
+              "could": 0,
+              "nit": 0
+            }
+          ],
+          "commits": [
+            {
+              "sha": "117bc6bc",
+              "at": 1795588941
+            },
+            {
+              "sha": "ac1ce960",
+              "at": 1795588732
+            },
+            {
+              "sha": "90a3f7ce",
+              "at": 1795588649
+            },
+            {
+              "sha": "305e15a3",
+              "at": 1795588632
+            },
+            {
+              "sha": "ee82a438",
+              "at": 1795587573
+            }
+          ],
+          "fences": {
+            "plan": true,
+            "synth": true,
+            "build": true,
+            "review": false
+          },
+          "gate_open": false
+        }
+      ],
       "eligible": [
         "FLOW-ASSET-TAGGING-PACK"
       ],
@@ -2879,25 +2982,25 @@
           "since": "2026-11-05T10:50:26Z",
           "pools": {
             "codex": {
-              "verdict": "OVERBURN",
-              "proj": 129,
+              "verdict": "UNDERBURN",
+              "proj": 0,
               "target": 250,
-              "used": 99,
-              "day": 6,
-              "active": "C2",
-              "wall": true
+              "used": 0,
+              "day": 7,
+              "active": "C1",
+              "wall": false
             },
             "claude": {
-              "verdict": "OVERBURN",
-              "proj": 169,
+              "verdict": "UNKNOWN",
+              "proj": null,
               "target": 100,
-              "used": 99,
-              "day": 5,
+              "used": 0,
+              "day": 1,
               "active": null,
               "wall": false
             }
           },
-          "updated": "2026-11-25T07:25:06Z",
+          "updated": "2026-11-28T22:01:06Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -2911,28 +3014,13 @@
           ]
         }
       },
-      "snapshot_id": "bdcd5d153093286f"
+      "snapshot_id": "31cbc110eb0f3480"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
         "active": true,
         "units": [
-          {
-            "id": "CHANNEL-IG-CONNECT",
-            "kind": "escalate",
-            "raised_at": 1795591528
-          },
-          {
-            "id": "CUSTODY-VAULT",
-            "kind": "escalate",
-            "raised_at": 1795590305
-          },
-          {
-            "id": "SQ-CONNECT",
-            "kind": "escalate",
-            "raised_at": 1795590554
-          },
           {
             "id": "TRIAL-SANDBOX-START",
             "kind": "needs-owner",
@@ -2943,8 +3031,8 @@
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": false,
-        "last_pass_at": 1794357154
+        "monitor_alive": true,
+        "last_pass_at": 1795902967
       },
       "runstate": {
         "auto": false,
@@ -2962,10 +3050,106 @@
           "up": true
         },
         "monitor": {
-          "up": false
+          "up": true
         }
       },
-      "units": [],
+      "units": [
+        {
+          "id": "CHANNEL-IG-CONNECT",
+          "status": "building",
+          "stage": "planning",
+          "stage_i": 1,
+          "ctx_pct": 0,
+          "last_commit_at": 1795594391,
+          "head": "03679e56",
+          "subfence": {
+            "done": 0,
+            "total": null
+          },
+          "review_rounds": [],
+          "commits": [
+            {
+              "sha": "03679e56",
+              "at": 1795594391
+            },
+            {
+              "sha": "662c6807",
+              "at": 1795591390
+            },
+            {
+              "sha": "3f9acbba",
+              "at": 1795588299
+            },
+            {
+              "sha": "fe70d8df",
+              "at": 1795588217
+            },
+            {
+              "sha": "eb0f62cd",
+              "at": 1795588143
+            }
+          ],
+          "fences": {
+            "plan": false,
+            "synth": true,
+            "build": false,
+            "review": false
+          },
+          "gate_open": false
+        },
+        {
+          "id": "CUSTODY-VAULT",
+          "status": "building",
+          "stage": "phase-4 review",
+          "stage_i": 5,
+          "ctx_pct": 9,
+          "last_commit_at": 1795590210,
+          "head": "34d207ac",
+          "subfence": {
+            "done": 8,
+            "total": 8
+          },
+          "review_rounds": [
+            {
+              "round": 1,
+              "seats": "codex gpt-6-astraxhigh ×6 leaves R1 brea",
+              "must": 1,
+              "should": 3,
+              "could": 1,
+              "nit": 0
+            }
+          ],
+          "commits": [
+            {
+              "sha": "34d207ac",
+              "at": 1795590210
+            },
+            {
+              "sha": "bd193bd4",
+              "at": 1795590184
+            },
+            {
+              "sha": "2dd235de",
+              "at": 1795587801
+            },
+            {
+              "sha": "9b37887b",
+              "at": 1795587731
+            },
+            {
+              "sha": "2d012b59",
+              "at": 1795587710
+            }
+          ],
+          "fences": {
+            "plan": true,
+            "synth": true,
+            "build": true,
+            "review": false
+          },
+          "gate_open": false
+        }
+      ],
       "eligible": [
         "UC-1C-OPENAI",
         "ACCOUNT-ERASE-COMPLETION",
@@ -3215,25 +3399,25 @@
           "since": "2026-11-05T10:50:26Z",
           "pools": {
             "codex": {
-              "verdict": "OVERBURN",
-              "proj": 129,
+              "verdict": "UNDERBURN",
+              "proj": 0,
               "target": 250,
-              "used": 99,
-              "day": 6,
-              "active": "C2",
-              "wall": true
+              "used": 0,
+              "day": 7,
+              "active": "C1",
+              "wall": false
             },
             "claude": {
-              "verdict": "OVERBURN",
-              "proj": 169,
+              "verdict": "UNKNOWN",
+              "proj": null,
               "target": 100,
-              "used": 99,
-              "day": 5,
+              "used": 0,
+              "day": 1,
               "active": null,
               "wall": false
             }
           },
-          "updated": "2026-11-25T07:25:06Z",
+          "updated": "2026-11-28T22:01:06Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3247,7 +3431,7 @@
           ]
         }
       },
-      "snapshot_id": "99b4c62a10a5cb8a"
+      "snapshot_id": "a8c9cdc895bd1db5"
     },
     "scriptgen": {
       "schema": 1,
@@ -3493,25 +3677,25 @@
           "since": "2026-11-05T10:50:26Z",
           "pools": {
             "codex": {
-              "verdict": "OVERBURN",
-              "proj": 129,
+              "verdict": "UNDERBURN",
+              "proj": 0,
               "target": 250,
-              "used": 99,
-              "day": 6,
-              "active": "C2",
-              "wall": true
+              "used": 0,
+              "day": 7,
+              "active": "C1",
+              "wall": false
             },
             "claude": {
-              "verdict": "OVERBURN",
-              "proj": 169,
+              "verdict": "UNKNOWN",
+              "proj": null,
               "target": 100,
-              "used": 99,
-              "day": 5,
+              "used": 0,
+              "day": 1,
               "active": null,
               "wall": false
             }
           },
-          "updated": "2026-11-25T07:25:06Z",
+          "updated": "2026-11-28T22:01:06Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3525,7 +3709,7 @@
           ]
         }
       },
-      "snapshot_id": "83248f788a80b6f7"
+      "snapshot_id": "2756981d4cde3b47"
     }
   },
   "pm": {
@@ -3553,22 +3737,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 0
+        "monitor_last_pass_min": 5
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 0
+        "monitor_last_pass_min": 5
       },
       {
         "fleet": "scriptgen",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 0
+        "monitor_last_pass_min": 5
       }
     ]
   },
-  "snapshot_id": "2a5efee489e75c15",
-  "published_at": "2026-11-28T21:56:07Z"
+  "snapshot_id": "683a71fcb909a1b4",
+  "published_at": "2026-11-28T22:01:30Z"
 }
