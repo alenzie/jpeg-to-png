@@ -7,13 +7,13 @@
         "label": "B",
         "tier": "Pro",
         "projected": null,
-        "used": 25,
-        "at": 1795936301,
+        "used": 26,
+        "at": 1795936875,
         "reset": "14:02 on 5 Dec",
         "spark": [
           [
             1795330800,
-            157
+            155
           ],
           [
             1795334400,
@@ -338,7 +338,7 @@
             0.0
           ],
           [
-            5.5,
+            5.6,
             0.0
           ]
         ]
@@ -349,14 +349,14 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": 90,
-        "used": 14,
-        "at": 1795936301,
+        "projected": 96,
+        "used": 15,
+        "at": 1795936875,
         "reset": "Dec 4, 8:59pm (America/Los_Angeles)",
         "spark": [
           [
             1795330800,
-            307
+            300
           ],
           [
             1795334400,
@@ -721,7 +721,7 @@
             11.0
           ],
           [
-            15.6,
+            15.7,
             14.0
           ]
         ]
@@ -733,7 +733,7 @@
       "available": false,
       "burn_per_day": null,
       "days_to_empty": null,
-      "at": 1795936301,
+      "at": 1795936875,
       "spark": [
         [
           1795330800,
@@ -1089,8 +1089,8 @@
       "codex": {
         "B": [
           [
-            1792048715,
-            2.0
+            1792050869,
+            3.0
           ],
           [
             1792079669,
@@ -1533,7 +1533,7 @@
             53.0
           ],
           [
-            1795331893,
+            1795334141,
             53.0
           ],
           [
@@ -1885,7 +1885,7 @@
       "claude": {
         "B": [
           [
-            1792048715,
+            1792050869,
             61.0
           ],
           [
@@ -2329,7 +2329,7 @@
             48.0
           ],
           [
-            1795331893,
+            1795334141,
             48.0
           ],
           [
@@ -2712,17 +2712,25 @@
         {
           "id": "FLOW-ASSET-TAGGING-PACK",
           "status": "building",
-          "stage": "building",
-          "stage_i": 3,
-          "ctx_pct": 26,
-          "last_commit_at": 1795936179,
-          "head": "c8d1dcf5",
+          "stage": "subfencing",
+          "stage_i": 4,
+          "ctx_pct": 27,
+          "last_commit_at": 1795936805,
+          "head": "2c198da8",
           "subfence": {
-            "done": 0,
+            "done": 1,
             "total": 8
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "2c198da8",
+              "at": 1795936805
+            },
+            {
+              "sha": "9587242b",
+              "at": 1795936772
+            },
             {
               "sha": "c8d1dcf5",
               "at": 1795936179
@@ -2734,14 +2742,6 @@
             {
               "sha": "17fee9c3",
               "at": 1795935152
-            },
-            {
-              "sha": "e904b089",
-              "at": 1795935147
-            },
-            {
-              "sha": "2b0f9ce5",
-              "at": 1795934671
             }
           ],
           "fences": {
@@ -2757,7 +2757,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 21,
+          "ctx_pct": 25,
           "last_commit_at": 1795936267,
           "head": "03879f79",
           "subfence": {
@@ -3005,22 +3005,22 @@
               "verdict": "IN_BAND",
               "proj": null,
               "target": 200,
-              "used": 25,
+              "used": 26,
               "day": 1,
               "active": null,
               "wall": false
             },
             "claude": {
               "verdict": "UNDERBURN",
-              "proj": 90,
+              "proj": 96,
               "target": 200,
-              "used": 14,
+              "used": 15,
               "day": 2,
               "active": null,
               "wall": false
             }
           },
-          "updated": "2026-11-29T07:15:49Z",
+          "updated": "2026-11-29T07:21:16Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3034,13 +3034,19 @@
           ]
         }
       },
-      "snapshot_id": "33839515a50d1c72"
+      "snapshot_id": "355aa029ed05457d"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "TRIAL-SANDBOX-START",
+            "kind": "escalate",
+            "raised_at": 1795936585
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3070,10 +3076,10 @@
       "units": [
         {
           "id": "CHANNEL-IG-INGRESS",
-          "status": "proposed",
+          "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 0,
+          "ctx_pct": 16,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3095,7 +3101,7 @@
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 27,
+          "ctx_pct": 28,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3115,8 +3121,8 @@
         {
           "id": "TRIAL-SANDBOX-START",
           "status": "building",
-          "stage": "phase-4 review",
-          "stage_i": 5,
+          "stage": "interviewing",
+          "stage_i": 2,
           "ctx_pct": 26,
           "last_commit_at": 1795936550,
           "head": "380936c9",
@@ -3124,32 +3130,7 @@
             "done": 5,
             "total": 5
           },
-          "review_rounds": [
-            {
-              "round": 1,
-              "seats": "codex gpt-5.6-terraxhigh whole surface",
-              "must": 2,
-              "should": 1,
-              "could": 0,
-              "nit": 0
-            },
-            {
-              "round": 2,
-              "seats": "codex gpt-5.6-terraxhigh whole surface",
-              "must": 0,
-              "should": 3,
-              "could": 0,
-              "nit": 0
-            },
-            {
-              "round": 3,
-              "seats": "codex gpt-5.6-terraxhigh + invariant len",
-              "must": 1,
-              "should": 0,
-              "could": 0,
-              "nit": 0
-            }
-          ],
+          "review_rounds": [],
           "commits": [
             {
               "sha": "380936c9",
@@ -3178,14 +3159,13 @@
             "build": true,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
         "UC-1C-OPENAI",
         "ACCOUNT-ERASE-COMPLETION",
         "ACCT-LEVELS-3",
-        "CHANNEL-IG-INGRESS",
         "WA-RECEIVE"
       ],
       "merge_feed": [
@@ -3434,22 +3414,22 @@
               "verdict": "IN_BAND",
               "proj": null,
               "target": 200,
-              "used": 25,
+              "used": 26,
               "day": 1,
               "active": null,
               "wall": false
             },
             "claude": {
               "verdict": "UNDERBURN",
-              "proj": 90,
+              "proj": 96,
               "target": 200,
-              "used": 14,
+              "used": 15,
               "day": 2,
               "active": null,
               "wall": false
             }
           },
-          "updated": "2026-11-29T07:15:49Z",
+          "updated": "2026-11-29T07:21:16Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3463,7 +3443,7 @@
           ]
         }
       },
-      "snapshot_id": "a6564685e8af3364"
+      "snapshot_id": "7388b85a9d9ba701"
     },
     "scriptgen": {
       "schema": 1,
@@ -3712,22 +3692,22 @@
               "verdict": "IN_BAND",
               "proj": null,
               "target": 200,
-              "used": 25,
+              "used": 26,
               "day": 1,
               "active": null,
               "wall": false
             },
             "claude": {
               "verdict": "UNDERBURN",
-              "proj": 90,
+              "proj": 96,
               "target": 200,
-              "used": 14,
+              "used": 15,
               "day": 2,
               "active": null,
               "wall": false
             }
           },
-          "updated": "2026-11-29T07:15:49Z",
+          "updated": "2026-11-29T07:21:16Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3741,7 +3721,7 @@
           ]
         }
       },
-      "snapshot_id": "1659bc19d285311f"
+      "snapshot_id": "5ff957db76e4419a"
     }
   },
   "pm": {
@@ -3769,22 +3749,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 11
+        "monitor_last_pass_min": 17
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 11
+        "monitor_last_pass_min": 17
       },
       {
         "fleet": "scriptgen",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 11
+        "monitor_last_pass_min": 17
       }
     ]
   },
-  "snapshot_id": "1f1b1ac377c58352",
-  "published_at": "2026-11-29T07:16:28Z"
+  "snapshot_id": "760b970ea7cfa961",
+  "published_at": "2026-11-29T07:21:54Z"
 }
