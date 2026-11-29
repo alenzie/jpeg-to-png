@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 372,
+        "projected": 370,
         "used": 49,
-        "at": 1795983103,
+        "at": 1795983524,
         "reset": "14:02 on 5 Dec",
         "spark": [
           [
@@ -294,7 +294,7 @@
             0.0
           ],
           [
-            13.2,
+            13.3,
             0.0
           ]
         ]
@@ -305,10 +305,10 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": 210,
-        "used": 49,
-        "at": 1795983103,
-        "reset": "Dec 4, 8:59pm (America/Los_Angeles)",
+        "projected": 214,
+        "used": 50,
+        "at": 1795983524,
+        "reset": "Dec 4, 9pm (America/Los_Angeles)",
         "spark": [
           [
             1795377600,
@@ -739,9 +739,9 @@
       "balance": -0.0,
       "currency": "USD",
       "available": false,
-      "burn_per_day": 0.0,
+      "burn_per_day": null,
       "days_to_empty": null,
-      "at": 1795983103,
+      "at": 1795983524,
       "spark": [
         [
           1795377600,
@@ -2955,24 +2955,24 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 376,
+              "proj": 370,
               "target": 200,
-              "used": 48,
+              "used": 49,
               "day": 1,
               "active": "C2",
               "wall": false
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": 201,
+              "proj": 214,
               "target": 200,
-              "used": 46,
+              "used": 50,
               "day": 2,
               "active": null,
               "wall": false
             }
           },
-          "updated": "2026-11-29T19:29:21Z",
+          "updated": "2026-11-29T20:18:45Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -2986,7 +2986,7 @@
           ]
         }
       },
-      "snapshot_id": "9b0be73a5d6e0fd9"
+      "snapshot_id": "1e413cd2cc298983"
     },
     "outbound": {
       "schema": 1,
@@ -3036,18 +3036,39 @@
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 41,
-          "last_commit_at": null,
-          "head": null,
+          "ctx_pct": 45,
+          "last_commit_at": 1795983549,
+          "head": "73632757",
           "subfence": {
             "done": 0,
             "total": null
           },
           "review_rounds": [],
-          "commits": [],
+          "commits": [
+            {
+              "sha": "73632757",
+              "at": 1795983549
+            },
+            {
+              "sha": "9c619e4a",
+              "at": 1795983445
+            },
+            {
+              "sha": "c0c90330",
+              "at": 1795980692
+            },
+            {
+              "sha": "34140762",
+              "at": 1795980601
+            },
+            {
+              "sha": "55c43f44",
+              "at": 1795980424
+            }
+          ],
           "fences": {
             "plan": false,
-            "synth": false,
+            "synth": true,
             "build": false,
             "review": false
           },
@@ -3370,24 +3391,24 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 376,
+              "proj": 370,
               "target": 200,
-              "used": 48,
+              "used": 49,
               "day": 1,
               "active": "C2",
               "wall": false
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": 201,
+              "proj": 214,
               "target": 200,
-              "used": 46,
+              "used": 50,
               "day": 2,
               "active": null,
               "wall": false
             }
           },
-          "updated": "2026-11-29T19:29:21Z",
+          "updated": "2026-11-29T20:18:45Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3401,7 +3422,7 @@
           ]
         }
       },
-      "snapshot_id": "ba56c274e7b974a8"
+      "snapshot_id": "3a1f754123d92d2f"
     },
     "scriptgen": {
       "schema": 1,
@@ -3648,24 +3669,24 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 376,
+              "proj": 370,
               "target": 200,
-              "used": 48,
+              "used": 49,
               "day": 1,
               "active": "C2",
               "wall": false
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": 201,
+              "proj": 214,
               "target": 200,
-              "used": 46,
+              "used": 50,
               "day": 2,
               "active": null,
               "wall": false
             }
           },
-          "updated": "2026-11-29T19:29:21Z",
+          "updated": "2026-11-29T20:18:45Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3679,7 +3700,7 @@
           ]
         }
       },
-      "snapshot_id": "1f52b2a4201f5c4c"
+      "snapshot_id": "b94ef17f33db926b"
     }
   },
   "pm": {
@@ -3690,12 +3711,12 @@
         "flowmaster": "attended",
         "scriptgen": "attended"
       },
-      "updated": "2026-11-29T11:00:12Z",
-      "by": "pm-away",
+      "updated": "2026-11-29T20:19:46Z",
+      "by": "pm-back",
       "semantics": "unattended => picks STAY PARKED (page+wait), gates hold+ring ladder, governor unchanged, no auto-proxy expansion. Flip via /pm signoff | signon. Per-fleet override: fleets.<name>=attended|unattended wins over mode.",
       "note": "owner awake 2026-09-05 14:45 PDT. outbound MERGE-ERASURE resumed at parallel 1 (owner order). L2.5, no auto. fm/sg parked. Codex conservation still in force (49% used, resets Sep 11).",
-      "available": false,
-      "available_note": "owner asleep 2026-11-29 ~11Z; PM runs approved queue, IG gates under grant, Practice-AI parked"
+      "available": true,
+      "available_note": "owner awake, handling interviews"
     },
     "pm_session": {
       "lock": "375638 2026-11-29T20:10:34Z",
@@ -3707,22 +3728,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 16
+        "monitor_last_pass_min": 22
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 16
+        "monitor_last_pass_min": 22
       },
       {
         "fleet": "scriptgen",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 16
+        "monitor_last_pass_min": 22
       }
     ]
   },
-  "snapshot_id": "d9251b0f473a7e21",
-  "published_at": "2026-11-29T20:15:32Z"
+  "snapshot_id": "2a081892e02f7525",
+  "published_at": "2026-11-29T20:21:03Z"
 }
