@@ -342,7 +342,7 @@
             0.0
           ],
           [
-            4.8,
+            4.9,
             0.0
           ]
         ]
@@ -2706,7 +2706,7 @@
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 16,
+          "ctx_pct": 18,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -2728,7 +2728,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 30,
+          "ctx_pct": 34,
           "last_commit_at": 1795932056,
           "head": "0172f809",
           "subfence": {
@@ -3005,7 +3005,7 @@
           ]
         }
       },
-      "snapshot_id": "bc4e78d0a1daa3ba"
+      "snapshot_id": "5e19bd54478e40c4"
     },
     "outbound": {
       "schema": 1,
@@ -3016,6 +3016,11 @@
             "id": "CHANNEL-IG-CONNECT",
             "kind": "escalate",
             "raised_at": 1795930888
+          },
+          {
+            "id": "SQ-CONNECT",
+            "kind": "escalate",
+            "raised_at": 1795932354
           }
         ]
       },
@@ -3091,8 +3096,8 @@
         {
           "id": "SQ-CONNECT",
           "status": "building",
-          "stage": "phase-4 review",
-          "stage_i": 5,
+          "stage": "interviewing",
+          "stage_i": 2,
           "ctx_pct": 30,
           "last_commit_at": 1795932327,
           "head": "9f60ca30",
@@ -3129,22 +3134,26 @@
             "build": true,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "TRIAL-SANDBOX-START",
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 35,
-          "last_commit_at": 1795932077,
-          "head": "9bc19bc5",
+          "ctx_pct": 36,
+          "last_commit_at": 1795932566,
+          "head": "3e20b48a",
           "subfence": {
             "done": 5,
             "total": 5
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "3e20b48a",
+              "at": 1795932566
+            },
             {
               "sha": "9bc19bc5",
               "at": 1795932077
@@ -3160,16 +3169,12 @@
             {
               "sha": "dfd8a074",
               "at": 1795930900
-            },
-            {
-              "sha": "1218e56c",
-              "at": 1795930847
             }
           ],
           "fences": {
             "plan": true,
             "synth": true,
-            "build": false,
+            "build": true,
             "review": false
           },
           "gate_open": false
@@ -3456,7 +3461,7 @@
           ]
         }
       },
-      "snapshot_id": "89b538355eb56c3f"
+      "snapshot_id": "2ac5072830e6f6ab"
     },
     "scriptgen": {
       "schema": 1,
@@ -3734,7 +3739,7 @@
           ]
         }
       },
-      "snapshot_id": "f7eae8d8a39a3dbc"
+      "snapshot_id": "2540abe006caace6"
     }
   },
   "pm": {
@@ -3753,7 +3758,7 @@
       "available_note": "owner back 2026-10-23T02:57:40Z"
     },
     "pm_session": {
-      "lock": "55613 2026-11-29T05:10:32Z",
+      "lock": "775412 2026-11-29T06:10:32Z",
       "fresh": true
     },
     "sterling_up": true,
@@ -3762,22 +3767,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 1
+        "monitor_last_pass_min": 6
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 1
+        "monitor_last_pass_min": 6
       },
       {
         "fleet": "scriptgen",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 1
+        "monitor_last_pass_min": 6
       }
     ]
   },
-  "snapshot_id": "628c4a2a1690a75f",
-  "published_at": "2026-11-29T06:06:05Z"
+  "snapshot_id": "b921acdee4768d96",
+  "published_at": "2026-11-29T06:11:27Z"
 }
