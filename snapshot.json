@@ -8,7 +8,7 @@
         "tier": "Pro",
         "projected": null,
         "used": 5,
-        "at": 1795913725,
+        "at": 1795914152,
         "reset": "14:02 on 5 Dec",
         "spark": [
           [
@@ -375,7 +375,7 @@
         "mult": "20x",
         "projected": null,
         "used": 2,
-        "at": 1795913725,
+        "at": 1795914152,
         "reset": "Dec 4, 9pm (America/Los_Angeles)",
         "spark": [
           [
@@ -713,8 +713,12 @@
             0.0
           ],
           [
-            11.9,
+            12.0,
             1.0
+          ],
+          [
+            12.0,
+            2.0
           ]
         ]
       }
@@ -725,7 +729,7 @@
       "available": false,
       "burn_per_day": null,
       "days_to_empty": null,
-      "at": 1795913725,
+      "at": 1795914152,
       "spark": [
         [
           1795309200,
@@ -1070,6 +1074,10 @@
         [
           1795910400,
           -0.0
+        ],
+        [
+          1795914000,
+          -0.0
         ]
       ]
     },
@@ -1077,7 +1085,7 @@
       "codex": {
         "B": [
           [
-            1792026140,
+            1792026899,
             27.0
           ],
           [
@@ -1863,13 +1871,17 @@
           [
             1795910859,
             3.0
+          ],
+          [
+            1795914152,
+            5.0
           ]
         ]
       },
       "claude": {
         "B": [
           [
-            1792026140,
+            1792026899,
             57.0
           ],
           [
@@ -2651,6 +2663,10 @@
           [
             1795911987,
             1.0
+          ],
+          [
+            1795914152,
+            2.0
           ]
         ]
       }
@@ -2916,7 +2932,7 @@
               "wall": false
             }
           },
-          "updated": "2026-11-29T00:59:53Z",
+          "updated": "2026-11-29T01:05:13Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -2930,7 +2946,7 @@
           ]
         }
       },
-      "snapshot_id": "e7702ffa6f55ce94"
+      "snapshot_id": "22c13dc134909f6f"
     },
     "outbound": {
       "schema": 1,
@@ -2980,15 +2996,19 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 26,
-          "last_commit_at": 1795913992,
-          "head": "fbb300b7",
+          "ctx_pct": 27,
+          "last_commit_at": 1795914303,
+          "head": "ff075abb",
           "subfence": {
-            "done": 1,
+            "done": 2,
             "total": 8
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "ff075abb",
+              "at": 1795914303
+            },
             {
               "sha": "fbb300b7",
               "at": 1795913992
@@ -3004,10 +3024,6 @@
             {
               "sha": "aaf35601",
               "at": 1795912857
-            },
-            {
-              "sha": "55d16942",
-              "at": 1795912593
             }
           ],
           "fences": {
@@ -3023,15 +3039,19 @@
           "status": "building",
           "stage": "interviewing",
           "stage_i": 2,
-          "ctx_pct": 17,
-          "last_commit_at": 1795912315,
-          "head": "5db9ad58",
+          "ctx_pct": 20,
+          "last_commit_at": 1795914313,
+          "head": "4aa19f54",
           "subfence": {
             "done": 8,
             "total": 8
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "4aa19f54",
+              "at": 1795914313
+            },
             {
               "sha": "5db9ad58",
               "at": 1795912315
@@ -3047,10 +3067,6 @@
             {
               "sha": "d894e968",
               "at": 1795911784
-            },
-            {
-              "sha": "85ff1723",
-              "at": 1795905117
             }
           ],
           "fences": {
@@ -3066,7 +3082,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 29,
+          "ctx_pct": 30,
           "last_commit_at": 1795913361,
           "head": "e8630c92",
           "subfence": {
@@ -3372,7 +3388,7 @@
               "wall": false
             }
           },
-          "updated": "2026-11-29T00:59:53Z",
+          "updated": "2026-11-29T01:05:13Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3386,7 +3402,7 @@
           ]
         }
       },
-      "snapshot_id": "3b93d96fbee9a30e"
+      "snapshot_id": "8142e521eaf87b00"
     },
     "scriptgen": {
       "schema": 1,
@@ -3650,7 +3666,7 @@
               "wall": false
             }
           },
-          "updated": "2026-11-29T00:59:53Z",
+          "updated": "2026-11-29T01:05:13Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3664,7 +3680,7 @@
           ]
         }
       },
-      "snapshot_id": "42886816640f914d"
+      "snapshot_id": "1ad74359ce31d07c"
     }
   },
   "pm": {
@@ -3692,22 +3708,22 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 9
+        "monitor_last_pass_min": 14
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 9
+        "monitor_last_pass_min": 14
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 9
+        "monitor_last_pass_min": 14
       }
     ]
   },
-  "snapshot_id": "5fb92e96b9d63d22",
-  "published_at": "2026-11-29T01:00:29Z"
+  "snapshot_id": "1617cc6369fcc953",
+  "published_at": "2026-11-29T01:05:50Z"
 }
