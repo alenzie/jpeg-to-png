@@ -8,7 +8,7 @@
         "tier": "Pro",
         "projected": null,
         "used": 4,
-        "at": 1795911987,
+        "at": 1795912655,
         "reset": "14:02 on 5 Dec",
         "spark": [
           [
@@ -366,7 +366,7 @@
             0.0
           ],
           [
-            1.5,
+            1.6,
             0.0
           ]
         ]
@@ -379,7 +379,7 @@
         "mult": "20x",
         "projected": null,
         "used": 1,
-        "at": 1795911987,
+        "at": 1795912655,
         "reset": "Dec 4, 8:59pm (America/Los_Angeles)",
         "spark": [
           [
@@ -729,7 +729,7 @@
       "available": false,
       "burn_per_day": null,
       "days_to_empty": null,
-      "at": 1795911987,
+      "at": 1795912655,
       "spark": [
         [
           1795305600,
@@ -1085,7 +1085,7 @@
       "codex": {
         "B": [
           [
-            1792024543,
+            1792025296,
             27.0
           ],
           [
@@ -1881,7 +1881,7 @@
       "claude": {
         "B": [
           [
-            1792024543,
+            1792025296,
             57.0
           ],
           [
@@ -2932,7 +2932,7 @@
               "wall": false
             }
           },
-          "updated": "2026-11-29T00:27:49Z",
+          "updated": "2026-11-29T00:37:42Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -2946,7 +2946,7 @@
           ]
         }
       },
-      "snapshot_id": "8d8cb06158e8f79d"
+      "snapshot_id": "ae0780ef5bfec2f6"
     },
     "outbound": {
       "schema": 1,
@@ -2989,11 +2989,11 @@
         {
           "id": "CHANNEL-IG-CONNECT",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
-          "ctx_pct": 22,
-          "last_commit_at": 1795911879,
-          "head": "17f0a63a",
+          "stage": "building",
+          "stage_i": 3,
+          "ctx_pct": 8,
+          "last_commit_at": 1795912593,
+          "head": "55d16942",
           "subfence": {
             "done": 0,
             "total": 8
@@ -3001,28 +3001,28 @@
           "review_rounds": [],
           "commits": [
             {
+              "sha": "55d16942",
+              "at": 1795912593
+            },
+            {
+              "sha": "71eab675",
+              "at": 1795912500
+            },
+            {
+              "sha": "36178551",
+              "at": 1795912457
+            },
+            {
               "sha": "17f0a63a",
               "at": 1795911879
             },
             {
               "sha": "034ddf42",
               "at": 1795911875
-            },
-            {
-              "sha": "28876f35",
-              "at": 1795905086
-            },
-            {
-              "sha": "f187a83e",
-              "at": 1795905083
-            },
-            {
-              "sha": "fe3f9c12",
-              "at": 1795904638
             }
           ],
           "fences": {
-            "plan": false,
+            "plan": true,
             "synth": true,
             "build": false,
             "review": false
@@ -3032,25 +3032,16 @@
         {
           "id": "CUSTODY-VAULT",
           "status": "building",
-          "stage": "phase-4 review",
-          "stage_i": 5,
-          "ctx_pct": 15,
+          "stage": "merge+cleanup",
+          "stage_i": 6,
+          "ctx_pct": 3,
           "last_commit_at": 1795912315,
           "head": "5db9ad58",
           "subfence": {
             "done": 8,
             "total": 8
           },
-          "review_rounds": [
-            {
-              "round": 1,
-              "seats": "codex gpt-6-astraxhigh ×6 leaves R1 brea",
-              "must": 1,
-              "should": 3,
-              "could": 1,
-              "nit": 0
-            }
-          ],
+          "review_rounds": [],
           "commits": [
             {
               "sha": "5db9ad58",
@@ -3087,14 +3078,18 @@
           "stage": "subfencing",
           "stage_i": 4,
           "ctx_pct": 34,
-          "last_commit_at": 1795912040,
-          "head": "1e375257",
+          "last_commit_at": 1795912614,
+          "head": "5a79adff",
           "subfence": {
             "done": 2,
             "total": 9
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "5a79adff",
+              "at": 1795912614
+            },
             {
               "sha": "1e375257",
               "at": 1795912040
@@ -3110,10 +3105,6 @@
             {
               "sha": "bf161bc9",
               "at": 1795910686
-            },
-            {
-              "sha": "135913c7",
-              "at": 1795910094
             }
           ],
           "fences": {
@@ -3392,7 +3383,7 @@
               "wall": false
             }
           },
-          "updated": "2026-11-29T00:27:49Z",
+          "updated": "2026-11-29T00:37:42Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3406,7 +3397,7 @@
           ]
         }
       },
-      "snapshot_id": "da850929660a8ac0"
+      "snapshot_id": "51c95a1aefd88263"
     },
     "scriptgen": {
       "schema": 1,
@@ -3670,7 +3661,7 @@
               "wall": false
             }
           },
-          "updated": "2026-11-29T00:27:49Z",
+          "updated": "2026-11-29T00:37:42Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3684,7 +3675,7 @@
           ]
         }
       },
-      "snapshot_id": "60e366dc5383c9e3"
+      "snapshot_id": "5c55e81484493b32"
     }
   },
   "pm": {
@@ -3712,22 +3703,22 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 12
+        "monitor_last_pass_min": 18
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 12
+        "monitor_last_pass_min": 18
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 12
+        "monitor_last_pass_min": 18
       }
     ]
   },
-  "snapshot_id": "3a0848cee6c25629",
-  "published_at": "2026-11-29T00:33:30Z"
+  "snapshot_id": "e4311332a60ec117",
+  "published_at": "2026-11-29T00:38:53Z"
 }
