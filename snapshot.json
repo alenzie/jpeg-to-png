@@ -298,7 +298,7 @@
             0.0
           ],
           [
-            11.7,
+            11.8,
             0.0
           ]
         ]
@@ -2970,13 +2970,18 @@
           ]
         }
       },
-      "snapshot_id": "7b0d9f7f326f1455"
+      "snapshot_id": "9385ec5bd4690fa1"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
         "active": true,
         "units": [
+          {
+            "id": "CHANNEL-IG-INGRESS",
+            "kind": "escalate",
+            "raised_at": 1795974496
+          },
           {
             "id": "SQ-BOOK",
             "kind": "escalate",
@@ -3018,17 +3023,25 @@
         {
           "id": "CHANNEL-IG-INGRESS",
           "status": "building",
-          "stage": "phase-4 review",
-          "stage_i": 5,
-          "ctx_pct": 33,
-          "last_commit_at": 1795973913,
-          "head": "c72248b9",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 34,
+          "last_commit_at": 1795974479,
+          "head": "7eacbc33",
           "subfence": {
             "done": 9,
             "total": 9
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "7eacbc33",
+              "at": 1795974479
+            },
+            {
+              "sha": "50d59462",
+              "at": 1795974473
+            },
             {
               "sha": "c72248b9",
               "at": 1795973913
@@ -3040,14 +3053,6 @@
             {
               "sha": "02052afe",
               "at": 1795972813
-            },
-            {
-              "sha": "48d35bc0",
-              "at": 1795972378
-            },
-            {
-              "sha": "ec7e87ed",
-              "at": 1795972354
             }
           ],
           "fences": {
@@ -3056,7 +3061,7 @@
             "build": true,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "SQ-BOOK",
@@ -3406,7 +3411,7 @@
           ]
         }
       },
-      "snapshot_id": "e6d0665d5d63bb9e"
+      "snapshot_id": "a27390c804180405"
     },
     "scriptgen": {
       "schema": 1,
@@ -3684,7 +3689,7 @@
           ]
         }
       },
-      "snapshot_id": "2090b239055c9d05"
+      "snapshot_id": "b2d07755325dbf2c"
     }
   },
   "pm": {
@@ -3712,22 +3717,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 14
+        "monitor_last_pass_min": 20
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 14
+        "monitor_last_pass_min": 20
       },
       {
         "fleet": "scriptgen",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 14
+        "monitor_last_pass_min": 20
       }
     ]
   },
-  "snapshot_id": "9dedd149f8cb6166",
-  "published_at": "2026-11-29T17:43:20Z"
+  "snapshot_id": "5259cf693d938ef3",
+  "published_at": "2026-11-29T17:48:49Z"
 }
