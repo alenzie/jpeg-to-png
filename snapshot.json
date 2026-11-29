@@ -7,8 +7,8 @@
         "label": "B",
         "tier": "Pro",
         "projected": null,
-        "used": 33,
-        "at": 1795949674,
+        "used": 34,
+        "at": 1795950055,
         "reset": "14:02 on 5 Dec",
         "spark": [
           [
@@ -322,7 +322,7 @@
             0.0
           ],
           [
-            7.7,
+            7.8,
             0.0
           ]
         ]
@@ -333,9 +333,9 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": 191,
+        "projected": 190,
         "used": 34,
-        "at": 1795949674,
+        "at": 1795950055,
         "reset": "Dec 4, 8:59pm (America/Los_Angeles)",
         "spark": [
           [
@@ -657,6 +657,10 @@
           [
             1795946400,
             168
+          ],
+          [
+            1795950000,
+            190
           ]
         ],
         "trail": [
@@ -713,8 +717,12 @@
             21.0
           ],
           [
-            17.8,
+            17.0,
             29.0
+          ],
+          [
+            17.9,
+            34.0
           ]
         ]
       }
@@ -725,7 +733,7 @@
       "available": false,
       "burn_per_day": null,
       "days_to_empty": null,
-      "at": 1795949674,
+      "at": 1795950055,
       "spark": [
         [
           1795345200,
@@ -1069,6 +1077,10 @@
         ],
         [
           1795946400,
+          -0.0
+        ],
+        [
+          1795950000,
           -0.0
         ]
       ]
@@ -1863,6 +1875,10 @@
           [
             1795946533,
             30.0
+          ],
+          [
+            1795950055,
+            34.0
           ]
         ]
       },
@@ -2651,6 +2667,10 @@
           [
             1795946533,
             29.0
+          ],
+          [
+            1795950055,
+            34.0
           ]
         ]
       }
@@ -2667,7 +2687,7 @@
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
         "monitor_alive": true,
-        "last_pass_at": 1795948752
+        "last_pass_at": 1795950018
       },
       "runstate": {
         "auto": false,
@@ -2694,15 +2714,19 @@
           "status": "building",
           "stage": "phase-4 review",
           "stage_i": 5,
-          "ctx_pct": 30,
-          "last_commit_at": 1795949621,
-          "head": "04cc3f6a",
+          "ctx_pct": 33,
+          "last_commit_at": 1795950201,
+          "head": "5d42b074",
           "subfence": {
             "done": 8,
             "total": 8
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "5d42b074",
+              "at": 1795950201
+            },
             {
               "sha": "04cc3f6a",
               "at": 1795949621
@@ -2718,10 +2742,6 @@
             {
               "sha": "98c02179",
               "at": 1795948778
-            },
-            {
-              "sha": "ceb9b146",
-              "at": 1795947737
             }
           ],
           "fences": {
@@ -2734,42 +2754,17 @@
         },
         {
           "id": "FLOWMASTER-RAILWAY-2",
-          "status": "building",
-          "stage": "phase-4 review",
-          "stage_i": 5,
-          "ctx_pct": 26,
+          "status": "done",
+          "stage": "done",
+          "stage_i": 7,
+          "ctx_pct": 11,
           "last_commit_at": 1795949626,
           "head": "a0c839fb",
           "subfence": {
             "done": 9,
             "total": 9
           },
-          "review_rounds": [
-            {
-              "round": 1,
-              "seats": "codex gpt-6-astraxhigh breadth whole PR",
-              "must": 0,
-              "should": 2,
-              "could": 0,
-              "nit": 0
-            },
-            {
-              "round": 1,
-              "seats": "lead S9 routed items",
-              "must": 0,
-              "should": 1,
-              "could": 1,
-              "nit": 0
-            },
-            {
-              "round": 2,
-              "seats": "codex gpt-5.6-solhigh whole PR",
-              "must": 0,
-              "should": 1,
-              "could": 1,
-              "nit": 0
-            }
-          ],
+          "review_rounds": [],
           "commits": [
             {
               "sha": "a0c839fb",
@@ -2801,8 +2796,16 @@
           "gate_open": false
         }
       ],
-      "eligible": [],
+      "eligible": [
+        "FLOWMASTER-RAILWAY-3"
+      ],
       "merge_feed": [
+        {
+          "pr": 126,
+          "unit": "FLOWMASTER-RAILWAY-2",
+          "merged_at": 1795950009,
+          "sha": "0102bb2c"
+        },
         {
           "pr": 117,
           "unit": "free-core-unlimited",
@@ -2826,12 +2829,6 @@
           "unit": "min-version-check",
           "merged_at": 1795581240,
           "sha": "3c8007ca"
-        },
-        {
-          "pr": 122,
-          "unit": "update-waits-for-work",
-          "merged_at": 1795580687,
-          "sha": "3aa08318"
         }
       ],
       "decisions": [],
@@ -3010,14 +3007,14 @@
               "verdict": "OVERBURN",
               "proj": null,
               "target": 200,
-              "used": 33,
+              "used": 34,
               "day": 1,
               "active": "C2",
               "wall": false
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": 191,
+              "proj": 190,
               "target": 200,
               "used": 34,
               "day": 2,
@@ -3025,7 +3022,7 @@
               "wall": false
             }
           },
-          "updated": "2026-11-29T10:54:36Z",
+          "updated": "2026-11-29T11:01:38Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3039,7 +3036,7 @@
           ]
         }
       },
-      "snapshot_id": "93bd8e9d2a1ab379"
+      "snapshot_id": "9fdf7b5ecb4776c5"
     },
     "outbound": {
       "schema": 1,
@@ -3057,7 +3054,7 @@
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
         "monitor_alive": true,
-        "last_pass_at": 1795948753
+        "last_pass_at": 1795950019
       },
       "runstate": {
         "auto": false,
@@ -3106,15 +3103,23 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 39,
-          "last_commit_at": 1795949615,
-          "head": "4302e39b",
+          "ctx_pct": 14,
+          "last_commit_at": 1795950086,
+          "head": "55632a93",
           "subfence": {
-            "done": 1,
+            "done": 2,
             "total": 9
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "55632a93",
+              "at": 1795950086
+            },
+            {
+              "sha": "e748a4ac",
+              "at": 1795949982
+            },
             {
               "sha": "4302e39b",
               "at": 1795949615
@@ -3126,14 +3131,6 @@
             {
               "sha": "227bd697",
               "at": 1795949082
-            },
-            {
-              "sha": "baba9cd0",
-              "at": 1795948133
-            },
-            {
-              "sha": "d6011d12",
-              "at": 1795947200
             }
           ],
           "fences": {
@@ -3171,7 +3168,8 @@
         "UC-1C-OPENAI",
         "ACCOUNT-ERASE-COMPLETION",
         "ACCT-LEVELS-3",
-        "WA-RECEIVE"
+        "WA-RECEIVE",
+        "WEBCHAT-WIDGET"
       ],
       "merge_feed": [
         {
@@ -3419,14 +3417,14 @@
               "verdict": "OVERBURN",
               "proj": null,
               "target": 200,
-              "used": 33,
+              "used": 34,
               "day": 1,
               "active": "C2",
               "wall": false
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": 191,
+              "proj": 190,
               "target": 200,
               "used": 34,
               "day": 2,
@@ -3434,7 +3432,7 @@
               "wall": false
             }
           },
-          "updated": "2026-11-29T10:54:36Z",
+          "updated": "2026-11-29T11:01:38Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3448,7 +3446,7 @@
           ]
         }
       },
-      "snapshot_id": "4e11b49638f739df"
+      "snapshot_id": "8133e51c29420d4c"
     },
     "scriptgen": {
       "schema": 1,
@@ -3460,7 +3458,7 @@
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
         "monitor_alive": true,
-        "last_pass_at": 1795948751
+        "last_pass_at": 1795950017
       },
       "runstate": {
         "auto": false,
@@ -3697,14 +3695,14 @@
               "verdict": "OVERBURN",
               "proj": null,
               "target": 200,
-              "used": 33,
+              "used": 34,
               "day": 1,
               "active": "C2",
               "wall": false
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": 191,
+              "proj": 190,
               "target": 200,
               "used": 34,
               "day": 2,
@@ -3712,7 +3710,7 @@
               "wall": false
             }
           },
-          "updated": "2026-11-29T10:54:36Z",
+          "updated": "2026-11-29T11:01:38Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3726,7 +3724,7 @@
           ]
         }
       },
-      "snapshot_id": "0d2e53ac6bca4c85"
+      "snapshot_id": "01813272f8ac4eec"
     }
   },
   "pm": {
@@ -3737,12 +3735,12 @@
         "flowmaster": "attended",
         "scriptgen": "attended"
       },
-      "updated": "2026-10-23T02:57:40Z",
-      "by": "pm-back",
+      "updated": "2026-11-29T11:00:12Z",
+      "by": "pm-away",
       "semantics": "unattended => picks STAY PARKED (page+wait), gates hold+ring ladder, governor unchanged, no auto-proxy expansion. Flip via /pm signoff | signon. Per-fleet override: fleets.<name>=attended|unattended wins over mode.",
       "note": "owner awake 2026-09-05 14:45 PDT. outbound MERGE-ERASURE resumed at parallel 1 (owner order). L2.5, no auto. fm/sg parked. Codex conservation still in force (49% used, resets Sep 11).",
-      "available": true,
-      "available_note": "owner back 2026-10-23T02:57:40Z"
+      "available": false,
+      "available_note": "owner asleep 2026-11-29 ~11Z; PM runs approved queue, IG gates under grant, Practice-AI parked"
     },
     "pm_session": {
       "lock": "4139899 2026-11-29T10:34:34Z",
@@ -3754,22 +3752,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 18
+        "monitor_last_pass_min": 3
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 18
+        "monitor_last_pass_min": 3
       },
       {
         "fleet": "scriptgen",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 18
+        "monitor_last_pass_min": 3
       }
     ]
   },
-  "snapshot_id": "e2483ba83d552ba8",
-  "published_at": "2026-11-29T10:58:06Z"
+  "snapshot_id": "be3e3a1f524b3de4",
+  "published_at": "2026-11-29T11:03:31Z"
 }
