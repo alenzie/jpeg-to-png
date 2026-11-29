@@ -294,7 +294,7 @@
             0.0
           ],
           [
-            12.0,
+            12.1,
             0.0
           ]
         ]
@@ -2970,23 +2970,13 @@
           ]
         }
       },
-      "snapshot_id": "35d1979307dbcd84"
+      "snapshot_id": "5cc957a44de5dd5d"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
         "active": true,
         "units": [
-          {
-            "id": "CHANNEL-IG-INGRESS",
-            "kind": "escalate",
-            "raised_at": 1795975055
-          },
-          {
-            "id": "SQ-BOOK",
-            "kind": "escalate",
-            "raised_at": 1795963947
-          },
           {
             "id": "TRIAL-SANDBOX-PRACTICE-AI",
             "kind": "needs-owner",
@@ -3022,10 +3012,10 @@
       "units": [
         {
           "id": "CHANNEL-IG-INGRESS",
-          "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 35,
+          "status": "done",
+          "stage": "done",
+          "stage_i": 7,
+          "ctx_pct": 36,
           "last_commit_at": 1795975017,
           "head": "6bec24d9",
           "subfence": {
@@ -3059,23 +3049,32 @@
             "plan": true,
             "synth": true,
             "build": true,
-            "review": false
+            "review": true
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "SQ-BOOK",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 33,
+          "stage": "phase-4 review",
+          "stage_i": 5,
+          "ctx_pct": 12,
           "last_commit_at": 1795963930,
           "head": "a3708c5f",
           "subfence": {
             "done": 9,
             "total": 9
           },
-          "review_rounds": [],
+          "review_rounds": [
+            {
+              "round": 3,
+              "seats": "codex gpt-5.6-terrahigh ×1",
+              "must": 0,
+              "should": 0,
+              "could": 0,
+              "nit": 0
+            }
+          ],
           "commits": [
             {
               "sha": "a3708c5f",
@@ -3104,7 +3103,7 @@
             "build": true,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "TRIAL-SANDBOX-PRACTICE-AI",
@@ -3133,10 +3132,17 @@
         "UC-1C-OPENAI",
         "ACCOUNT-ERASE-COMPLETION",
         "ACCT-LEVELS-3",
+        "CHANNEL-IG-REPLY",
         "WA-RECEIVE",
         "WEBCHAT-WIDGET"
       ],
       "merge_feed": [
+        {
+          "pr": 431,
+          "unit": "CHANNEL-IG-INGRESS",
+          "merged_at": 1795976212,
+          "sha": "a93c8606"
+        },
         {
           "pr": 429,
           "unit": "TRIAL-SANDBOX-START",
@@ -3160,12 +3166,6 @@
           "unit": "CUSTODY-VAULT",
           "merged_at": 1795915561,
           "sha": "589aa87d"
-        },
-        {
-          "pr": 425,
-          "unit": "mail-too-large-notice",
-          "merged_at": 1795572722,
-          "sha": "29db1dc0"
         }
       ],
       "decisions": [
@@ -3411,7 +3411,7 @@
           ]
         }
       },
-      "snapshot_id": "884f563df60fd1d6"
+      "snapshot_id": "b12945275d9d89b3"
     },
     "scriptgen": {
       "schema": 1,
@@ -3689,7 +3689,7 @@
           ]
         }
       },
-      "snapshot_id": "b93ea8d86627d973"
+      "snapshot_id": "15d0542236c4b7c1"
     }
   },
   "pm": {
@@ -3717,22 +3717,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 17
+        "monitor_last_pass_min": 22
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 17
+        "monitor_last_pass_min": 22
       },
       {
         "fleet": "scriptgen",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 17
+        "monitor_last_pass_min": 22
       }
     ]
   },
-  "snapshot_id": "945f30bfdd31f1c1",
-  "published_at": "2026-11-29T18:15:51Z"
+  "snapshot_id": "2715cd7840bd9fd5",
+  "published_at": "2026-11-29T18:21:17Z"
 }
