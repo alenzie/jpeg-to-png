@@ -7,8 +7,8 @@
         "label": "B",
         "tier": "Pro",
         "projected": null,
-        "used": 5,
-        "at": 1795914720,
+        "used": 6,
+        "at": 1795915365,
         "reset": "14:02 on 5 Dec",
         "spark": [
           [
@@ -375,7 +375,7 @@
         "mult": "20x",
         "projected": null,
         "used": 2,
-        "at": 1795914720,
+        "at": 1795915365,
         "reset": "Dec 4, 9pm (America/Los_Angeles)",
         "spark": [
           [
@@ -717,7 +717,7 @@
             1.0
           ],
           [
-            12.1,
+            12.2,
             2.0
           ]
         ]
@@ -729,7 +729,7 @@
       "available": false,
       "burn_per_day": null,
       "days_to_empty": null,
-      "at": 1795914720,
+      "at": 1795915365,
       "spark": [
         [
           1795309200,
@@ -2917,7 +2917,7 @@
               "verdict": "IN_BAND",
               "proj": null,
               "target": 250,
-              "used": 5,
+              "used": 6,
               "day": 1,
               "active": null,
               "wall": false
@@ -2932,7 +2932,7 @@
               "wall": false
             }
           },
-          "updated": "2026-11-29T01:16:53Z",
+          "updated": "2026-11-29T01:23:41Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -2946,18 +2946,13 @@
           ]
         }
       },
-      "snapshot_id": "e5c4e5962bed2cf3"
+      "snapshot_id": "430a33de859bdaed"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
         "active": true,
         "units": [
-          {
-            "id": "CUSTODY-VAULT",
-            "kind": "escalate",
-            "raised_at": 1795913033
-          },
           {
             "id": "TRIAL-SANDBOX-START",
             "kind": "needs-owner",
@@ -2996,15 +2991,19 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 35,
-          "last_commit_at": 1795915290,
-          "head": "ccf92ebe",
+          "ctx_pct": 24,
+          "last_commit_at": 1795915399,
+          "head": "6a6838dc",
           "subfence": {
-            "done": 2,
+            "done": 3,
             "total": 8
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "6a6838dc",
+              "at": 1795915399
+            },
             {
               "sha": "ccf92ebe",
               "at": 1795915290
@@ -3020,10 +3019,6 @@
             {
               "sha": "2462bdf0",
               "at": 1795914661
-            },
-            {
-              "sha": "ff075abb",
-              "at": 1795914303
             }
           ],
           "fences": {
@@ -3037,8 +3032,8 @@
         {
           "id": "CUSTODY-VAULT",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
+          "stage": "merge+cleanup",
+          "stage_i": 6,
           "ctx_pct": 21,
           "last_commit_at": 1795914802,
           "head": "53eb7832",
@@ -3075,14 +3070,14 @@
             "build": true,
             "review": true
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "SQ-CONNECT",
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 30,
+          "ctx_pct": 31,
           "last_commit_at": 1795914887,
           "head": "652f7e76",
           "subfence": {
@@ -3129,6 +3124,12 @@
       ],
       "merge_feed": [
         {
+          "pr": 426,
+          "unit": "CUSTODY-VAULT",
+          "merged_at": 1795915561,
+          "sha": "589aa87d"
+        },
+        {
           "pr": 425,
           "unit": "mail-too-large-notice",
           "merged_at": 1795572722,
@@ -3151,12 +3152,6 @@
           "unit": "ACCT-LEVELS-2",
           "merged_at": 1795525984,
           "sha": "c3f8a18d"
-        },
-        {
-          "pr": 423,
-          "unit": "wa-inbound-fence",
-          "merged_at": 1795525033,
-          "sha": "b5c10f34"
         }
       ],
       "decisions": [
@@ -3373,7 +3368,7 @@
               "verdict": "IN_BAND",
               "proj": null,
               "target": 250,
-              "used": 5,
+              "used": 6,
               "day": 1,
               "active": null,
               "wall": false
@@ -3388,7 +3383,7 @@
               "wall": false
             }
           },
-          "updated": "2026-11-29T01:16:53Z",
+          "updated": "2026-11-29T01:23:41Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3402,7 +3397,7 @@
           ]
         }
       },
-      "snapshot_id": "86f6f33072061975"
+      "snapshot_id": "ba35512f49d863fc"
     },
     "scriptgen": {
       "schema": 1,
@@ -3651,7 +3646,7 @@
               "verdict": "IN_BAND",
               "proj": null,
               "target": 250,
-              "used": 5,
+              "used": 6,
               "day": 1,
               "active": null,
               "wall": false
@@ -3666,7 +3661,7 @@
               "wall": false
             }
           },
-          "updated": "2026-11-29T01:16:53Z",
+          "updated": "2026-11-29T01:23:41Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3680,7 +3675,7 @@
           ]
         }
       },
-      "snapshot_id": "5ff4ca4a348d8f9b"
+      "snapshot_id": "0dc01ef437bebcf7"
     }
   },
   "pm": {
@@ -3708,22 +3703,22 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 1
+        "monitor_last_pass_min": 6
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 1
+        "monitor_last_pass_min": 6
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 1
+        "monitor_last_pass_min": 6
       }
     ]
   },
-  "snapshot_id": "95057a899f7f5c9d",
-  "published_at": "2026-11-29T01:22:11Z"
+  "snapshot_id": "7e477b1e1b36c30a",
+  "published_at": "2026-11-29T01:27:36Z"
 }
