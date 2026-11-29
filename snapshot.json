@@ -8,7 +8,7 @@
         "tier": "Pro",
         "projected": null,
         "used": 35,
-        "at": 1795951241,
+        "at": 1795952333,
         "reset": "14:02 on 5 Dec",
         "spark": [
           [
@@ -333,10 +333,10 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": 199,
-        "used": 36,
-        "at": 1795951241,
-        "reset": "Dec 4, 9pm (America/Los_Angeles)",
+        "projected": 203,
+        "used": 37,
+        "at": 1795952333,
+        "reset": "Dec 4, 8:59pm (America/Los_Angeles)",
         "spark": [
           [
             1795345200,
@@ -721,7 +721,7 @@
             29.0
           ],
           [
-            18.2,
+            18.3,
             34.0
           ]
         ]
@@ -733,7 +733,7 @@
       "available": false,
       "burn_per_day": null,
       "days_to_empty": null,
-      "at": 1795951241,
+      "at": 1795952333,
       "spark": [
         [
           1795345200,
@@ -2712,17 +2712,21 @@
         {
           "id": "FLOW-ASSET-TAGGING-PACK",
           "status": "building",
-          "stage": "phase-4 review",
-          "stage_i": 5,
-          "ctx_pct": 39,
-          "last_commit_at": 1795952003,
-          "head": "b30fa6f6",
+          "stage": "merge+cleanup",
+          "stage_i": 6,
+          "ctx_pct": 11,
+          "last_commit_at": 1795952219,
+          "head": "6cb96567",
           "subfence": {
             "done": 8,
             "total": 8
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "6cb96567",
+              "at": 1795952219
+            },
             {
               "sha": "b30fa6f6",
               "at": 1795952003
@@ -2738,17 +2742,13 @@
             {
               "sha": "9b88379b",
               "at": 1795951706
-            },
-            {
-              "sha": "5dafdb4c",
-              "at": 1795951690
             }
           ],
           "fences": {
             "plan": true,
             "synth": true,
             "build": true,
-            "review": false
+            "review": true
           },
           "gate_open": false
         },
@@ -2757,7 +2757,7 @@
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 24,
+          "ctx_pct": 28,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -2991,15 +2991,15 @@
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": 199,
+              "proj": 203,
               "target": 200,
-              "used": 36,
+              "used": 37,
               "day": 2,
               "active": null,
               "wall": false
             }
           },
-          "updated": "2026-11-29T11:20:42Z",
+          "updated": "2026-11-29T11:38:58Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3013,7 +3013,7 @@
           ]
         }
       },
-      "snapshot_id": "f6272279eefa776c"
+      "snapshot_id": "9d989a2486114553"
     },
     "outbound": {
       "schema": 1,
@@ -3080,15 +3080,19 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 37,
-          "last_commit_at": 1795951163,
-          "head": "444cd9bc",
+          "ctx_pct": 38,
+          "last_commit_at": 1795952271,
+          "head": "cb953928",
           "subfence": {
             "done": 3,
             "total": 9
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "cb953928",
+              "at": 1795952271
+            },
             {
               "sha": "444cd9bc",
               "at": 1795951163
@@ -3104,10 +3108,6 @@
             {
               "sha": "55632a93",
               "at": 1795950086
-            },
-            {
-              "sha": "e748a4ac",
-              "at": 1795949982
             }
           ],
           "fences": {
@@ -3401,15 +3401,15 @@
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": 199,
+              "proj": 203,
               "target": 200,
-              "used": 36,
+              "used": 37,
               "day": 2,
               "active": null,
               "wall": false
             }
           },
-          "updated": "2026-11-29T11:20:42Z",
+          "updated": "2026-11-29T11:38:58Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3423,7 +3423,7 @@
           ]
         }
       },
-      "snapshot_id": "a2e70f77713c636e"
+      "snapshot_id": "7381507614332989"
     },
     "scriptgen": {
       "schema": 1,
@@ -3679,15 +3679,15 @@
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": 199,
+              "proj": 203,
               "target": 200,
-              "used": 36,
+              "used": 37,
               "day": 2,
               "active": null,
               "wall": false
             }
           },
-          "updated": "2026-11-29T11:20:42Z",
+          "updated": "2026-11-29T11:38:58Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3701,7 +3701,7 @@
           ]
         }
       },
-      "snapshot_id": "bf1ad8372b9a53f8"
+      "snapshot_id": "2615a0f481c603e4"
     }
   },
   "pm": {
@@ -3729,22 +3729,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 5
+        "monitor_last_pass_min": 11
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 5
+        "monitor_last_pass_min": 11
       },
       {
         "fleet": "scriptgen",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 5
+        "monitor_last_pass_min": 11
       }
     ]
   },
-  "snapshot_id": "e10fad29ed099111",
-  "published_at": "2026-11-29T11:35:57Z"
+  "snapshot_id": "04e210bf1cdc6bd8",
+  "published_at": "2026-11-29T11:41:32Z"
 }
