@@ -7,8 +7,8 @@
         "label": "B",
         "tier": "Pro",
         "projected": null,
-        "used": 8,
-        "at": 1795919944,
+        "used": 9,
+        "at": 1795920339,
         "reset": "14:02 on 5 Dec",
         "spark": [
           [
@@ -371,8 +371,8 @@
         "mult": "20x",
         "projected": 23,
         "used": 3,
-        "at": 1795919944,
-        "reset": "Dec 4, 9pm (America/Los_Angeles)",
+        "at": 1795920339,
+        "reset": "Dec 4, 8:59pm (America/Los_Angeles)",
         "spark": [
           [
             1795312800,
@@ -721,7 +721,7 @@
             2.0
           ],
           [
-            12.9,
+            13.0,
             3.0
           ]
         ]
@@ -733,7 +733,7 @@
       "available": false,
       "burn_per_day": null,
       "days_to_empty": null,
-      "at": 1795919944,
+      "at": 1795920339,
       "spark": [
         [
           1795312800,
@@ -1089,8 +1089,8 @@
       "codex": {
         "B": [
           [
-            1792032088,
-            30.0
+            1792032460,
+            31.0
           ],
           [
             1792048715,
@@ -1885,7 +1885,7 @@
       "claude": {
         "B": [
           [
-            1792032088,
+            1792032460,
             58.0
           ],
           [
@@ -2691,7 +2691,7 @@
       },
       "runstate": {
         "auto": false,
-        "parallel": 1,
+        "parallel": 2,
         "pickconfirm": true
       },
       "daemons": {
@@ -2708,11 +2708,53 @@
           "up": true
         }
       },
-      "units": [],
-      "eligible": [
-        "FLOW-ASSET-TAGGING-PACK",
-        "FLOWMASTER-RAILWAY-2"
+      "units": [
+        {
+          "id": "FLOW-ASSET-TAGGING-PACK",
+          "status": "building",
+          "stage": "planning",
+          "stage_i": 1,
+          "ctx_pct": 16,
+          "last_commit_at": null,
+          "head": null,
+          "subfence": {
+            "done": 0,
+            "total": null
+          },
+          "review_rounds": [],
+          "commits": [],
+          "fences": {
+            "plan": false,
+            "synth": false,
+            "build": false,
+            "review": false
+          },
+          "gate_open": false
+        },
+        {
+          "id": "FLOWMASTER-RAILWAY-2",
+          "status": "building",
+          "stage": "planning",
+          "stage_i": 1,
+          "ctx_pct": 21,
+          "last_commit_at": null,
+          "head": null,
+          "subfence": {
+            "done": 0,
+            "total": null
+          },
+          "review_rounds": [],
+          "commits": [],
+          "fences": {
+            "plan": false,
+            "synth": false,
+            "build": false,
+            "review": false
+          },
+          "gate_open": false
+        }
       ],
+      "eligible": [],
       "merge_feed": [
         {
           "pr": 117,
@@ -2921,7 +2963,7 @@
               "verdict": "IN_BAND",
               "proj": null,
               "target": 250,
-              "used": 8,
+              "used": 9,
               "day": 1,
               "active": null,
               "wall": false
@@ -2936,7 +2978,7 @@
               "wall": false
             }
           },
-          "updated": "2026-11-29T02:39:59Z",
+          "updated": "2026-11-29T02:45:40Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -2950,7 +2992,7 @@
           ]
         }
       },
-      "snapshot_id": "06239ff69c63b440"
+      "snapshot_id": "e527511df807c2e2"
     },
     "outbound": {
       "schema": 1,
@@ -3032,15 +3074,19 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 26,
-          "last_commit_at": 1795919527,
-          "head": "4d9b02cb",
+          "ctx_pct": 27,
+          "last_commit_at": 1795920245,
+          "head": "137b3050",
           "subfence": {
             "done": 5,
             "total": 9
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "137b3050",
+              "at": 1795920245
+            },
             {
               "sha": "4d9b02cb",
               "at": 1795919527
@@ -3056,10 +3102,6 @@
             {
               "sha": "0160c075",
               "at": 1795918736
-            },
-            {
-              "sha": "339692fd",
-              "at": 1795918240
             }
           ],
           "fences": {
@@ -3366,7 +3408,7 @@
               "verdict": "IN_BAND",
               "proj": null,
               "target": 250,
-              "used": 8,
+              "used": 9,
               "day": 1,
               "active": null,
               "wall": false
@@ -3381,7 +3423,7 @@
               "wall": false
             }
           },
-          "updated": "2026-11-29T02:39:59Z",
+          "updated": "2026-11-29T02:45:40Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3395,7 +3437,7 @@
           ]
         }
       },
-      "snapshot_id": "bdee4262a39966f3"
+      "snapshot_id": "dcc3caeda1eda411"
     },
     "scriptgen": {
       "schema": 1,
@@ -3644,7 +3686,7 @@
               "verdict": "IN_BAND",
               "proj": null,
               "target": 250,
-              "used": 8,
+              "used": 9,
               "day": 1,
               "active": null,
               "wall": false
@@ -3659,7 +3701,7 @@
               "wall": false
             }
           },
-          "updated": "2026-11-29T02:39:59Z",
+          "updated": "2026-11-29T02:45:40Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3673,7 +3715,7 @@
           ]
         }
       },
-      "snapshot_id": "a99882ee554c9126"
+      "snapshot_id": "8f8ebdaf6332d3b0"
     }
   },
   "pm": {
@@ -3701,22 +3743,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 6
+        "monitor_last_pass_min": 11
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 6
+        "monitor_last_pass_min": 11
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 6
+        "monitor_last_pass_min": 11
       }
     ]
   },
-  "snapshot_id": "76e6929ad251291e",
-  "published_at": "2026-11-29T02:40:37Z"
+  "snapshot_id": "daacb9a7160c5724",
+  "published_at": "2026-11-29T02:45:59Z"
 }
