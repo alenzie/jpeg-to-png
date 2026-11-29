@@ -12,10 +12,6 @@
         "reset": "14:02 on 5 Dec",
         "spark": [
           [
-            1795366800,
-            132
-          ],
-          [
             1795370400,
             131
           ],
@@ -298,7 +294,7 @@
             0.0
           ],
           [
-            11.8,
+            11.9,
             0.0
           ]
         ]
@@ -314,10 +310,6 @@
         "at": 1795974605,
         "reset": "Dec 4, 9pm (America/Los_Angeles)",
         "spark": [
-          [
-            1795366800,
-            219
-          ],
           [
             1795370400,
             215
@@ -735,10 +727,6 @@
       "days_to_empty": null,
       "at": 1795974605,
       "spark": [
-        [
-          1795366800,
-          -0.0
-        ],
         [
           1795370400,
           -0.0
@@ -1526,10 +1514,6 @@
           ],
           [
             1795350412,
-            53.0
-          ],
-          [
-            1795370102,
             53.0
           ],
           [
@@ -2321,10 +2305,6 @@
             48.0
           ],
           [
-            1795370102,
-            48.0
-          ],
-          [
             1795372011,
             48.0
           ],
@@ -2685,7 +2665,7 @@
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
         "monitor_alive": true,
-        "last_pass_at": 1795973305
+        "last_pass_at": 1795975108
       },
       "runstate": {
         "auto": false,
@@ -2970,13 +2950,18 @@
           ]
         }
       },
-      "snapshot_id": "c367c4f766fbffa3"
+      "snapshot_id": "1662639674445ed6"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
         "active": true,
         "units": [
+          {
+            "id": "CHANNEL-IG-INGRESS",
+            "kind": "escalate",
+            "raised_at": 1795975055
+          },
           {
             "id": "SQ-BOOK",
             "kind": "escalate",
@@ -2993,7 +2978,7 @@
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
         "monitor_alive": true,
-        "last_pass_at": 1795973306
+        "last_pass_at": 1795975109
       },
       "runstate": {
         "auto": false,
@@ -3018,42 +3003,21 @@
         {
           "id": "CHANNEL-IG-INGRESS",
           "status": "building",
-          "stage": "phase-4 review",
-          "stage_i": 5,
+          "stage": "interviewing",
+          "stage_i": 2,
           "ctx_pct": 35,
-          "last_commit_at": 1795974479,
-          "head": "7eacbc33",
+          "last_commit_at": 1795975017,
+          "head": "6bec24d9",
           "subfence": {
             "done": 9,
             "total": 9
           },
-          "review_rounds": [
-            {
-              "round": 1,
-              "seats": "codex gpt-6-astraxhigh ×5 breadth commit",
-              "must": 2,
-              "should": 8,
-              "could": 0,
-              "nit": 0
-            },
-            {
-              "round": 2,
-              "seats": "codex gpt-5.6-solhigh ×4 live surface fi",
-              "must": 3,
-              "should": 4,
-              "could": 0,
-              "nit": 0
-            },
-            {
-              "round": 3,
-              "seats": "codex gpt-5.6-terrahigh ×4 live surface",
-              "must": 0,
-              "should": 0,
-              "could": 0,
-              "nit": 0
-            }
-          ],
+          "review_rounds": [],
           "commits": [
+            {
+              "sha": "6bec24d9",
+              "at": 1795975017
+            },
             {
               "sha": "7eacbc33",
               "at": 1795974479
@@ -3069,10 +3033,6 @@
             {
               "sha": "54f4d654",
               "at": 1795973907
-            },
-            {
-              "sha": "02052afe",
-              "at": 1795972813
             }
           ],
           "fences": {
@@ -3081,7 +3041,7 @@
             "build": true,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "SQ-BOOK",
@@ -3431,7 +3391,7 @@
           ]
         }
       },
-      "snapshot_id": "6f314b6e3bb18e27"
+      "snapshot_id": "3a40b550f45bb32b"
     },
     "scriptgen": {
       "schema": 1,
@@ -3443,7 +3403,7 @@
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
         "monitor_alive": true,
-        "last_pass_at": 1795973304
+        "last_pass_at": 1795975107
       },
       "runstate": {
         "auto": false,
@@ -3709,7 +3669,7 @@
           ]
         }
       },
-      "snapshot_id": "98463708840948ec"
+      "snapshot_id": "3119b8b0a139c390"
     }
   },
   "pm": {
@@ -3737,22 +3697,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 25
+        "monitor_last_pass_min": 1
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 25
+        "monitor_last_pass_min": 1
       },
       {
         "fleet": "scriptgen",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 25
+        "monitor_last_pass_min": 1
       }
     ]
   },
-  "snapshot_id": "4ed03b2dba6922f3",
-  "published_at": "2026-11-29T17:54:14Z"
+  "snapshot_id": "78770cac78356762",
+  "published_at": "2026-11-29T17:59:42Z"
 }
