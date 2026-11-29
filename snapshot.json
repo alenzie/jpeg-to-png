@@ -12,10 +12,6 @@
         "reset": "14:02 on 5 Dec",
         "spark": [
           [
-            1795377600,
-            127
-          ],
-          [
             1795381200,
             126
           ],
@@ -294,7 +290,7 @@
             0.0
           ],
           [
-            13.3,
+            13.4,
             0.0
           ]
         ]
@@ -310,10 +306,6 @@
         "at": 1795983524,
         "reset": "Dec 4, 9pm (America/Los_Angeles)",
         "spark": [
-          [
-            1795377600,
-            222
-          ],
           [
             1795381200,
             225
@@ -743,10 +735,6 @@
       "days_to_empty": null,
       "at": 1795983524,
       "spark": [
-        [
-          1795377600,
-          -0.0
-        ],
         [
           1795381200,
           -0.0
@@ -1538,10 +1526,6 @@
           ],
           [
             1795372011,
-            53.0
-          ],
-          [
-            1795379208,
             53.0
           ],
           [
@@ -2337,10 +2321,6 @@
             48.0
           ],
           [
-            1795379208,
-            52.0
-          ],
-          [
             1795382284,
             54.0
           ],
@@ -2701,7 +2681,7 @@
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
         "monitor_alive": true,
-        "last_pass_at": 1795982332
+        "last_pass_at": 1795984187
       },
       "runstate": {
         "auto": false,
@@ -2986,18 +2966,13 @@
           ]
         }
       },
-      "snapshot_id": "9e3bf7768d432636"
+      "snapshot_id": "c094345709f8eb26"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
         "active": true,
         "units": [
-          {
-            "id": "SQ-BOOK",
-            "kind": "escalate",
-            "raised_at": 1795983822
-          },
           {
             "id": "TRIAL-SANDBOX-PRACTICE-AI",
             "kind": "needs-owner",
@@ -3009,7 +2984,7 @@
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
         "monitor_alive": true,
-        "last_pass_at": 1795982332
+        "last_pass_at": 1795984188
       },
       "runstate": {
         "auto": false,
@@ -3076,9 +3051,9 @@
         },
         {
           "id": "SQ-BOOK",
-          "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
+          "status": "done",
+          "stage": "done",
+          "stage_i": 7,
           "ctx_pct": 15,
           "last_commit_at": 1795983816,
           "head": "ffaa76f9",
@@ -3113,9 +3088,9 @@
             "plan": true,
             "synth": true,
             "build": true,
-            "review": false
+            "review": true
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "TRIAL-SANDBOX-PRACTICE-AI",
@@ -3142,12 +3117,19 @@
       ],
       "eligible": [
         "UC-1C-OPENAI",
+        "SQ-CHANNELS",
         "ACCOUNT-ERASE-COMPLETION",
         "ACCT-LEVELS-3",
         "WA-RECEIVE",
         "WEBCHAT-WIDGET"
       ],
       "merge_feed": [
+        {
+          "pr": 430,
+          "unit": "SQ-BOOK",
+          "merged_at": 1795984198,
+          "sha": "11b11c22"
+        },
         {
           "pr": 431,
           "unit": "CHANNEL-IG-INGRESS",
@@ -3171,12 +3153,6 @@
           "unit": "SQ-CONNECT",
           "merged_at": 1795933563,
           "sha": "0df81939"
-        },
-        {
-          "pr": 426,
-          "unit": "CUSTODY-VAULT",
-          "merged_at": 1795915561,
-          "sha": "589aa87d"
         }
       ],
       "decisions": [
@@ -3422,7 +3398,7 @@
           ]
         }
       },
-      "snapshot_id": "a9ad8dfade555fd3"
+      "snapshot_id": "6db4ea2e90cc014d"
     },
     "scriptgen": {
       "schema": 1,
@@ -3434,7 +3410,7 @@
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
         "monitor_alive": true,
-        "last_pass_at": 1795982331
+        "last_pass_at": 1795984186
       },
       "runstate": {
         "auto": false,
@@ -3700,7 +3676,7 @@
           ]
         }
       },
-      "snapshot_id": "c87e8b346f0e017e"
+      "snapshot_id": "8ac72b43bdf3e368"
     }
   },
   "pm": {
@@ -3728,22 +3704,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 27
+        "monitor_last_pass_min": 2
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 27
+        "monitor_last_pass_min": 2
       },
       {
         "fleet": "scriptgen",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 27
+        "monitor_last_pass_min": 2
       }
     ]
   },
-  "snapshot_id": "278d8e00e501de30",
-  "published_at": "2026-11-29T20:26:35Z"
+  "snapshot_id": "f6e3b3bef671f31c",
+  "published_at": "2026-11-29T20:31:57Z"
 }
