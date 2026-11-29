@@ -7,8 +7,8 @@
         "label": "B",
         "tier": "Pro",
         "projected": null,
-        "used": 26,
-        "at": 1795938159,
+        "used": 27,
+        "at": 1795938536,
         "reset": "14:02 on 5 Dec",
         "spark": [
           [
@@ -338,7 +338,7 @@
             0.0
           ],
           [
-            5.8,
+            5.9,
             0.0
           ]
         ]
@@ -349,9 +349,9 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": 101,
+        "projected": 100,
         "used": 16,
-        "at": 1795938159,
+        "at": 1795938536,
         "reset": "Dec 4, 8:59pm (America/Los_Angeles)",
         "spark": [
           [
@@ -733,7 +733,7 @@
       "available": false,
       "burn_per_day": null,
       "days_to_empty": null,
-      "at": 1795938159,
+      "at": 1795938536,
       "spark": [
         [
           1795330800,
@@ -2714,7 +2714,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 27,
+          "ctx_pct": 30,
           "last_commit_at": 1795937941,
           "head": "d9579ae3",
           "subfence": {
@@ -2757,7 +2757,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": null,
+          "ctx_pct": 20,
           "last_commit_at": 1795938456,
           "head": "eb702b4c",
           "subfence": {
@@ -3005,14 +3005,14 @@
               "verdict": "IN_BAND",
               "proj": null,
               "target": 200,
-              "used": 26,
+              "used": 27,
               "day": 1,
               "active": null,
               "wall": false
             },
             "claude": {
               "verdict": "UNDERBURN",
-              "proj": 101,
+              "proj": 100,
               "target": 200,
               "used": 16,
               "day": 2,
@@ -3020,7 +3020,7 @@
               "wall": false
             }
           },
-          "updated": "2026-11-29T07:46:25Z",
+          "updated": "2026-11-29T07:53:29Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3034,19 +3034,13 @@
           ]
         }
       },
-      "snapshot_id": "59c9e3a61511e1b0"
+      "snapshot_id": "e75c4d2d03799a5b"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": true,
-        "units": [
-          {
-            "id": "SQ-BOOK",
-            "kind": "needs-owner",
-            "raised_at": 1795937129
-          }
-        ]
+        "active": false,
+        "units": []
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3079,7 +3073,7 @@
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 30,
+          "ctx_pct": 32,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3099,9 +3093,9 @@
         {
           "id": "SQ-BOOK",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 29,
+          "stage": "planning",
+          "stage_i": 1,
+          "ctx_pct": 31,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3116,14 +3110,14 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "TRIAL-SANDBOX-START",
           "status": "done",
           "stage": "done",
           "stage_i": 7,
-          "ctx_pct": 11,
+          "ctx_pct": 13,
           "last_commit_at": 1795937815,
           "head": "9f730d65",
           "subfence": {
@@ -3415,14 +3409,14 @@
               "verdict": "IN_BAND",
               "proj": null,
               "target": 200,
-              "used": 26,
+              "used": 27,
               "day": 1,
               "active": null,
               "wall": false
             },
             "claude": {
               "verdict": "UNDERBURN",
-              "proj": 101,
+              "proj": 100,
               "target": 200,
               "used": 16,
               "day": 2,
@@ -3430,7 +3424,7 @@
               "wall": false
             }
           },
-          "updated": "2026-11-29T07:46:25Z",
+          "updated": "2026-11-29T07:53:29Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3444,7 +3438,7 @@
           ]
         }
       },
-      "snapshot_id": "09324169fbb43bc3"
+      "snapshot_id": "9610c48f60506638"
     },
     "scriptgen": {
       "schema": 1,
@@ -3693,14 +3687,14 @@
               "verdict": "IN_BAND",
               "proj": null,
               "target": 200,
-              "used": 26,
+              "used": 27,
               "day": 1,
               "active": null,
               "wall": false
             },
             "claude": {
               "verdict": "UNDERBURN",
-              "proj": 101,
+              "proj": 100,
               "target": 200,
               "used": 16,
               "day": 2,
@@ -3708,7 +3702,7 @@
               "wall": false
             }
           },
-          "updated": "2026-11-29T07:46:25Z",
+          "updated": "2026-11-29T07:53:29Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3722,7 +3716,7 @@
           ]
         }
       },
-      "snapshot_id": "cab1848f4751b9dd"
+      "snapshot_id": "bea87772415114b0"
     }
   },
   "pm": {
@@ -3750,22 +3744,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 14
+        "monitor_last_pass_min": 19
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 14
+        "monitor_last_pass_min": 19
       },
       {
         "fleet": "scriptgen",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 14
+        "monitor_last_pass_min": 19
       }
     ]
   },
-  "snapshot_id": "2710b745be9e1ed0",
-  "published_at": "2026-11-29T07:48:56Z"
+  "snapshot_id": "7236bc082b340e55",
+  "published_at": "2026-11-29T07:54:24Z"
 }
