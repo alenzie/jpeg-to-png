@@ -8,7 +8,7 @@
         "tier": "Pro",
         "projected": null,
         "used": 18,
-        "at": 1795928053,
+        "at": 1795928425,
         "reset": "14:02 on 5 Dec",
         "spark": [
           [
@@ -346,7 +346,7 @@
             0.0
           ],
           [
-            4.1,
+            4.2,
             0.0
           ]
         ]
@@ -359,8 +359,8 @@
         "mult": "20x",
         "projected": 49,
         "used": 7,
-        "at": 1795928053,
-        "reset": "Dec 4, 9pm (America/Los_Angeles)",
+        "at": 1795928425,
+        "reset": "Dec 4, 8:59pm (America/Los_Angeles)",
         "spark": [
           [
             1795323600,
@@ -681,6 +681,10 @@
           [
             1795924800,
             44
+          ],
+          [
+            1795928400,
+            49
           ]
         ],
         "trail": [
@@ -713,8 +717,12 @@
             5.0
           ],
           [
-            14.2,
+            14.0,
             6.0
+          ],
+          [
+            14.3,
+            7.0
           ]
         ]
       }
@@ -725,7 +733,7 @@
       "available": false,
       "burn_per_day": null,
       "days_to_empty": null,
-      "at": 1795928053,
+      "at": 1795928425,
       "spark": [
         [
           1795323600,
@@ -1069,6 +1077,10 @@
         ],
         [
           1795924800,
+          -0.0
+        ],
+        [
+          1795928400,
           -0.0
         ]
       ]
@@ -1859,6 +1871,10 @@
           [
             1795924908,
             11.0
+          ],
+          [
+            1795928425,
+            18.0
           ]
         ]
       },
@@ -2643,6 +2659,10 @@
           [
             1795924908,
             6.0
+          ],
+          [
+            1795928425,
+            7.0
           ]
         ]
       }
@@ -2658,11 +2678,6 @@
             "id": "FLOW-ASSET-TAGGING-PACK",
             "kind": "needs-owner",
             "raised_at": 1795922106
-          },
-          {
-            "id": "FLOWMASTER-RAILWAY-2",
-            "kind": "needs-owner",
-            "raised_at": 1795922460
           }
         ]
       },
@@ -2717,9 +2732,9 @@
         {
           "id": "FLOWMASTER-RAILWAY-2",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 34,
+          "stage": "planning",
+          "stage_i": 1,
+          "ctx_pct": 14,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -2734,7 +2749,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         }
       ],
       "eligible": [],
@@ -2961,7 +2976,7 @@
               "wall": false
             }
           },
-          "updated": "2026-11-29T04:54:14Z",
+          "updated": "2026-11-29T05:00:26Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -2975,7 +2990,7 @@
           ]
         }
       },
-      "snapshot_id": "e325e94b93f6db33"
+      "snapshot_id": "ecdd29a7939c5a15"
     },
     "outbound": {
       "schema": 1,
@@ -3055,17 +3070,21 @@
         {
           "id": "SQ-CONNECT",
           "status": "building",
-          "stage": "subfencing",
-          "stage_i": 4,
-          "ctx_pct": 31,
-          "last_commit_at": 1795927806,
-          "head": "2284fc2d",
+          "stage": "phase-4 review",
+          "stage_i": 5,
+          "ctx_pct": 15,
+          "last_commit_at": 1795928233,
+          "head": "19b2a373",
           "subfence": {
             "done": 9,
             "total": 9
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "19b2a373",
+              "at": 1795928233
+            },
             {
               "sha": "2284fc2d",
               "at": 1795927806
@@ -3081,16 +3100,12 @@
             {
               "sha": "340f5d8d",
               "at": 1795927161
-            },
-            {
-              "sha": "f472152a",
-              "at": 1795926937
             }
           ],
           "fences": {
             "plan": true,
             "synth": true,
-            "build": false,
+            "build": true,
             "review": false
           },
           "gate_open": false
@@ -3100,7 +3115,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 33,
+          "ctx_pct": 36,
           "last_commit_at": 1795927976,
           "head": "af1889ca",
           "subfence": {
@@ -3406,7 +3421,7 @@
               "wall": false
             }
           },
-          "updated": "2026-11-29T04:54:14Z",
+          "updated": "2026-11-29T05:00:26Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3420,7 +3435,7 @@
           ]
         }
       },
-      "snapshot_id": "8bce33e88f6622ed"
+      "snapshot_id": "98d1486f5954ad55"
     },
     "scriptgen": {
       "schema": 1,
@@ -3684,7 +3699,7 @@
               "wall": false
             }
           },
-          "updated": "2026-11-29T04:54:14Z",
+          "updated": "2026-11-29T05:00:26Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3698,7 +3713,7 @@
           ]
         }
       },
-      "snapshot_id": "3d36182973424dc7"
+      "snapshot_id": "d22d2fad2d7cc32b"
     }
   },
   "pm": {
@@ -3726,22 +3741,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 21
+        "monitor_last_pass_min": 26
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 21
+        "monitor_last_pass_min": 26
       },
       {
         "fleet": "scriptgen",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 21
+        "monitor_last_pass_min": 26
       }
     ]
   },
-  "snapshot_id": "757508c31a305c70",
-  "published_at": "2026-11-29T04:55:59Z"
+  "snapshot_id": "6d05fd177cc0e9b1",
+  "published_at": "2026-11-29T05:01:17Z"
 }
