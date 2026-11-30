@@ -278,7 +278,7 @@
         ],
         "trail": [
           [
-            5.5,
+            5.6,
             0.0
           ]
         ]
@@ -2650,7 +2650,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 0,
+          "ctx_pct": 22,
           "last_commit_at": 1796075287,
           "head": "5642aa25",
           "subfence": {
@@ -2927,13 +2927,19 @@
           ]
         }
       },
-      "snapshot_id": "47a2704eb1ee0589"
+      "snapshot_id": "31db8a375716522a"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "UC-1C-CACHING",
+            "kind": "needs-owner",
+            "raised_at": 1796075358
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -2964,8 +2970,8 @@
         {
           "id": "UC-1C-CACHING",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
+          "stage": "interviewing",
+          "stage_i": 2,
           "ctx_pct": 33,
           "last_commit_at": null,
           "head": null,
@@ -2981,14 +2987,14 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "UC-1C-OPENAI",
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 28,
+          "ctx_pct": 32,
           "last_commit_at": 1796075187,
           "head": "29b1c88e",
           "subfence": {
@@ -3309,7 +3315,7 @@
           ]
         }
       },
-      "snapshot_id": "11c1622665785ca0"
+      "snapshot_id": "d9a4c0abf6712171"
     },
     "scriptgen": {
       "schema": 1,
@@ -3587,7 +3593,7 @@
           ]
         }
       },
-      "snapshot_id": "09a6b369ef74ee62"
+      "snapshot_id": "6ccaaa8d730892b6"
     }
   },
   "pm": {
@@ -3615,22 +3621,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 6
+        "monitor_last_pass_min": 11
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 6
+        "monitor_last_pass_min": 11
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 6
+        "monitor_last_pass_min": 11
       }
     ]
   },
-  "snapshot_id": "866b9e9365f989f7",
-  "published_at": "2026-11-30T21:49:13Z"
+  "snapshot_id": "d9ed545312c72592",
+  "published_at": "2026-11-30T21:54:42Z"
 }
