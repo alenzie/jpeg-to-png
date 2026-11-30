@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 580,
-        "used": 21,
-        "at": 1796063878,
+        "projected": 597,
+        "used": 22,
+        "at": 1796064271,
         "reset": "04:31 on 7 Dec",
         "spark": [
           [
@@ -285,9 +285,9 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": 30,
-        "used": 11,
-        "at": 1796063878,
+        "projected": 33,
+        "used": 12,
+        "at": 1796064271,
         "reset": "Dec 4, 8:59pm (America/Los_Angeles)",
         "spark": [
           [
@@ -637,7 +637,7 @@
             9.0
           ],
           [
-            36.7,
+            36.8,
             10.0
           ]
         ]
@@ -649,7 +649,7 @@
       "available": false,
       "burn_per_day": null,
       "days_to_empty": null,
-      "at": 1796063878,
+      "at": 1796064271,
       "spark": [
         [
           1795460400,
@@ -1001,7 +1001,7 @@
       "codex": {
         "B": [
           [
-            1792176062,
+            1792176439,
             55.0
           ],
           [
@@ -1793,7 +1793,7 @@
       "claude": {
         "B": [
           [
-            1792176062,
+            1792176439,
             94.0
           ],
           [
@@ -2590,8 +2590,8 @@
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": false,
-        "last_pass_at": 1796047271
+        "monitor_alive": true,
+        "last_pass_at": 1796064120
       },
       "runstate": {
         "auto": false,
@@ -2609,7 +2609,7 @@
           "up": true
         },
         "monitor": {
-          "up": false
+          "up": true
         }
       },
       "units": [
@@ -2618,7 +2618,7 @@
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 16,
+          "ctx_pct": 17,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -2874,7 +2874,7 @@
           ]
         }
       },
-      "snapshot_id": "34ef149b7dadb755"
+      "snapshot_id": "b17522564c6af8ab"
     },
     "outbound": {
       "schema": 1,
@@ -2882,19 +2882,9 @@
         "active": true,
         "units": [
           {
-            "id": "CHANNEL-FB-MESSENGER",
-            "kind": "escalate",
-            "raised_at": 1796060609
-          },
-          {
             "id": "UC-1C-OPENAI",
             "kind": "needs-owner",
             "raised_at": 1796048359
-          },
-          {
-            "id": "WA-RECEIVE",
-            "kind": "escalate",
-            "raised_at": 1796061994
           },
           {
             "id": "WEBCHAT-WIDGET",
@@ -2906,8 +2896,8 @@
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": false,
-        "last_pass_at": 1796047271
+        "monitor_alive": true,
+        "last_pass_at": 1796064122
       },
       "runstate": {
         "auto": false,
@@ -2925,15 +2915,15 @@
           "up": true
         },
         "monitor": {
-          "up": false
+          "up": true
         }
       },
       "units": [
         {
           "id": "CHANNEL-FB-MESSENGER",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
+          "stage": "phase-4 review",
+          "stage_i": 5,
           "ctx_pct": 31,
           "last_commit_at": 1796063403,
           "head": "1ac8b1a6",
@@ -2941,7 +2931,24 @@
             "done": 9,
             "total": 9
           },
-          "review_rounds": [],
+          "review_rounds": [
+            {
+              "round": 1,
+              "seats": "codex gpt-6-astraxhigh R1 breadth per st",
+              "must": 4,
+              "should": 2,
+              "could": 4,
+              "nit": 0
+            },
+            {
+              "round": 2,
+              "seats": "codex gpt-5.6-solhigh iterate live tip b",
+              "must": 4,
+              "should": 0,
+              "could": 7,
+              "nit": 2
+            }
+          ],
           "commits": [
             {
               "sha": "1ac8b1a6",
@@ -2970,7 +2977,7 @@
             "build": true,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "UC-1C-OPENAI",
@@ -2997,9 +3004,9 @@
         {
           "id": "WA-RECEIVE",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 22,
+          "stage": "phase-4 review",
+          "stage_i": 5,
+          "ctx_pct": 25,
           "last_commit_at": 1796062596,
           "head": "879b7996",
           "subfence": {
@@ -3035,7 +3042,7 @@
             "build": true,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "WEBCHAT-WIDGET",
@@ -3359,7 +3366,7 @@
           ]
         }
       },
-      "snapshot_id": "eec4791ced5a35ff"
+      "snapshot_id": "ed1881a111e770c8"
     },
     "scriptgen": {
       "schema": 1,
@@ -3370,8 +3377,8 @@
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": false,
-        "last_pass_at": 1796047269
+        "monitor_alive": true,
+        "last_pass_at": 1796064117
       },
       "runstate": {
         "auto": false,
@@ -3389,7 +3396,7 @@
           "up": false
         },
         "monitor": {
-          "up": false
+          "up": true
         }
       },
       "units": [],
@@ -3637,7 +3644,7 @@
           ]
         }
       },
-      "snapshot_id": "0b2c3d95cd14c52f"
+      "snapshot_id": "be006fb672785f19"
     }
   },
   "pm": {
@@ -3656,8 +3663,8 @@
       "available_note": "owner awake, handling interviews"
     },
     "pm_session": {
-      "lock": "271686 2026-11-30T13:10:34Z",
-      "fresh": false
+      "lock": "3728199 2026-11-30T18:43:23Z",
+      "fresh": true
     },
     "sterling_up": true,
     "fleets": [
@@ -3665,22 +3672,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 279
+        "monitor_last_pass_min": 4
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 279
+        "monitor_last_pass_min": 4
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 279
+        "monitor_last_pass_min": 4
       }
     ]
   },
-  "snapshot_id": "e1481506d4d4fbbe",
-  "published_at": "2026-11-30T18:40:37Z"
+  "snapshot_id": "c058da2e99407f26",
+  "published_at": "2026-11-30T18:46:03Z"
 }
