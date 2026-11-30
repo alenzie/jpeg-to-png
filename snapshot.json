@@ -290,7 +290,7 @@
             0.0
           ],
           [
-            19.5,
+            19.6,
             0.0
           ]
         ]
@@ -2748,7 +2748,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 44,
+          "ctx_pct": 17,
           "last_commit_at": 1796015050,
           "head": "1f4eadad",
           "subfence": {
@@ -3047,7 +3047,7 @@
           ]
         }
       },
-      "snapshot_id": "165dac07b9c8d37f"
+      "snapshot_id": "8757afcf81c9184b"
     },
     "outbound": {
       "schema": 1,
@@ -3097,9 +3097,9 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 7,
-          "last_commit_at": 1796021468,
-          "head": "1623e16d",
+          "ctx_pct": 13,
+          "last_commit_at": 1796021811,
+          "head": "3222bed6",
           "subfence": {
             "done": 7,
             "total": 8
@@ -3107,24 +3107,24 @@
           "review_rounds": [],
           "commits": [
             {
+              "sha": "3222bed6",
+              "at": 1796021811
+            },
+            {
+              "sha": "a75a4e16",
+              "at": 1796021585
+            },
+            {
+              "sha": "2df963ed",
+              "at": 1796021530
+            },
+            {
               "sha": "1623e16d",
               "at": 1796021468
             },
             {
               "sha": "845625fd",
               "at": 1796021365
-            },
-            {
-              "sha": "fca5b440",
-              "at": 1796021030
-            },
-            {
-              "sha": "d72a5459",
-              "at": 1796021006
-            },
-            {
-              "sha": "3bd0434a",
-              "at": 1796020356
             }
           ],
           "fences": {
@@ -3137,10 +3137,10 @@
         },
         {
           "id": "CHANNEL-IG-REPLY",
-          "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 42,
+          "status": "done",
+          "stage": "done",
+          "stage_i": 7,
+          "ctx_pct": 43,
           "last_commit_at": 1796020512,
           "head": "69428430",
           "subfence": {
@@ -3174,7 +3174,7 @@
             "plan": true,
             "synth": true,
             "build": true,
-            "review": false
+            "review": true
           },
           "gate_open": true
         },
@@ -3183,7 +3183,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 0,
+          "ctx_pct": 25,
           "last_commit_at": 1796021481,
           "head": "8cb2377b",
           "subfence": {
@@ -3247,9 +3247,16 @@
       "eligible": [
         "UC-1C-OPENAI",
         "ACCT-LEVELS-3",
+        "CHANNEL-FB-MESSENGER",
         "WA-RECEIVE"
       ],
       "merge_feed": [
+        {
+          "pr": 433,
+          "unit": "CHANNEL-IG-REPLY",
+          "merged_at": 1796021530,
+          "sha": "2df963ed"
+        },
         {
           "pr": 434,
           "unit": "practice-ai-doc-lint",
@@ -3273,12 +3280,6 @@
           "unit": "CHANNEL-IG-INGRESS",
           "merged_at": 1795976212,
           "sha": "a93c8606"
-        },
-        {
-          "pr": 429,
-          "unit": "TRIAL-SANDBOX-START",
-          "merged_at": 1795937854,
-          "sha": "f107313d"
         }
       ],
       "decisions": [
@@ -3524,7 +3525,7 @@
           ]
         }
       },
-      "snapshot_id": "92af60518f4c858f"
+      "snapshot_id": "7f9653e127251715"
     },
     "scriptgen": {
       "schema": 1,
@@ -3830,22 +3831,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 88
+        "monitor_last_pass_min": 94
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 88
+        "monitor_last_pass_min": 94
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 88
+        "monitor_last_pass_min": 94
       }
     ]
   },
-  "snapshot_id": "2dfadb8b5e7dbbbb",
-  "published_at": "2026-11-30T06:52:39Z"
+  "snapshot_id": "48a5b1f5cbce3430",
+  "published_at": "2026-11-30T06:58:02Z"
 }
