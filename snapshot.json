@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 383,
+        "projected": 381,
         "used": 68,
-        "at": 1796010905,
+        "at": 1796011274,
         "reset": "14:02 on 5 Dec",
         "spark": [
           [
@@ -274,6 +274,10 @@
           [
             1796007600,
             360
+          ],
+          [
+            1796011200,
+            381
           ]
         ],
         "trail": [
@@ -290,7 +294,7 @@
             0.0
           ],
           [
-            17.8,
+            17.9,
             0.0
           ]
         ]
@@ -303,7 +307,7 @@
         "mult": "20x",
         "projected": 261,
         "used": 73,
-        "at": 1796010905,
+        "at": 1796011274,
         "reset": "Dec 4, 8:59pm (America/Los_Angeles)",
         "spark": [
           [
@@ -625,6 +629,10 @@
           [
             1796007600,
             245
+          ],
+          [
+            1796011200,
+            261
           ]
         ],
         "trail": [
@@ -749,8 +757,12 @@
             65.0
           ],
           [
-            28.0,
+            27.0,
             67.0
+          ],
+          [
+            28.0,
+            73.0
           ]
         ]
       }
@@ -761,7 +773,7 @@
       "available": false,
       "burn_per_day": null,
       "days_to_empty": null,
-      "at": 1796010905,
+      "at": 1796011274,
       "spark": [
         [
           1795406400,
@@ -1105,6 +1117,10 @@
         ],
         [
           1796007600,
+          -0.0
+        ],
+        [
+          1796011200,
           -0.0
         ]
       ]
@@ -1899,6 +1915,10 @@
           [
             1796007672,
             62.0
+          ],
+          [
+            1796011274,
+            68.0
           ]
         ]
       },
@@ -2687,6 +2707,10 @@
           [
             1796007672,
             67.0
+          ],
+          [
+            1796011274,
+            73.0
           ]
         ]
       }
@@ -2696,14 +2720,8 @@
     "flowmaster": {
       "schema": 1,
       "gate_alert": {
-        "active": true,
-        "units": [
-          {
-            "id": "FLOWMASTER-RAILWAY-3",
-            "kind": "escalate",
-            "raised_at": 1796010994
-          }
-        ]
+        "active": false,
+        "units": []
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -2734,17 +2752,25 @@
         {
           "id": "FLOWMASTER-RAILWAY-3",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 43,
-          "last_commit_at": 1796010961,
-          "head": "59b1dad0",
+          "stage": "merge+cleanup",
+          "stage_i": 6,
+          "ctx_pct": 0,
+          "last_commit_at": 1796011187,
+          "head": "65b91067",
           "subfence": {
             "done": 5,
             "total": 9
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "65b91067",
+              "at": 1796011187
+            },
+            {
+              "sha": "a5b62ef8",
+              "at": 1796011016
+            },
             {
               "sha": "59b1dad0",
               "at": 1796010961
@@ -2756,23 +2782,15 @@
             {
               "sha": "99b5e3ab",
               "at": 1796010923
-            },
-            {
-              "sha": "bd9b588c",
-              "at": 1796010275
-            },
-            {
-              "sha": "0c331601",
-              "at": 1796010269
             }
           ],
           "fences": {
             "plan": true,
             "synth": true,
             "build": true,
-            "review": false
+            "review": true
           },
-          "gate_open": true
+          "gate_open": false
         }
       ],
       "eligible": [],
@@ -2982,7 +3000,7 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 383,
+              "proj": 381,
               "target": 200,
               "used": 68,
               "day": 2,
@@ -2999,7 +3017,7 @@
               "wall": false
             }
           },
-          "updated": "2026-11-30T03:55:07Z",
+          "updated": "2026-11-30T04:02:03Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3013,13 +3031,19 @@
           ]
         }
       },
-      "snapshot_id": "7e449784c9fc395b"
+      "snapshot_id": "86a8552421e60ff9"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "SQ-CHANNELS",
+            "kind": "needs-owner",
+            "raised_at": 1796011246
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3052,15 +3076,19 @@
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 46,
-          "last_commit_at": 1796010424,
-          "head": "6448e371",
+          "ctx_pct": 17,
+          "last_commit_at": 1796011159,
+          "head": "28e5885b",
           "subfence": {
             "done": 0,
             "total": 8
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "28e5885b",
+              "at": 1796011159
+            },
             {
               "sha": "6448e371",
               "at": 1796010424
@@ -3076,10 +3104,6 @@
             {
               "sha": "cfb20f15",
               "at": 1796008283
-            },
-            {
-              "sha": "3b13748f",
-              "at": 1796008212
             }
           ],
           "fences": {
@@ -3095,15 +3119,19 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 26,
-          "last_commit_at": 1796009803,
-          "head": "93b12743",
+          "ctx_pct": 31,
+          "last_commit_at": 1796011206,
+          "head": "9c965a18",
           "subfence": {
             "done": 8,
             "total": 9
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "9c965a18",
+              "at": 1796011206
+            },
             {
               "sha": "93b12743",
               "at": 1796009803
@@ -3119,10 +3147,6 @@
             {
               "sha": "78027603",
               "at": 1796009152
-            },
-            {
-              "sha": "15ac542b",
-              "at": 1796008429
             }
           ],
           "fences": {
@@ -3136,8 +3160,8 @@
         {
           "id": "SQ-CHANNELS",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
+          "stage": "interviewing",
+          "stage_i": 2,
           "ctx_pct": 36,
           "last_commit_at": null,
           "head": null,
@@ -3153,14 +3177,14 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "TRIAL-SANDBOX-PRACTICE-AI",
           "status": "done",
           "stage": "done",
           "stage_i": 7,
-          "ctx_pct": 12,
+          "ctx_pct": 13,
           "last_commit_at": 1796010307,
           "head": "518ea27f",
           "subfence": {
@@ -3449,7 +3473,7 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 383,
+              "proj": 381,
               "target": 200,
               "used": 68,
               "day": 2,
@@ -3466,7 +3490,7 @@
               "wall": false
             }
           },
-          "updated": "2026-11-30T03:55:07Z",
+          "updated": "2026-11-30T04:02:03Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3480,7 +3504,7 @@
           ]
         }
       },
-      "snapshot_id": "a11f0bcd15849873"
+      "snapshot_id": "978fc92c81601277"
     },
     "scriptgen": {
       "schema": 1,
@@ -3727,7 +3751,7 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 383,
+              "proj": 381,
               "target": 200,
               "used": 68,
               "day": 2,
@@ -3744,7 +3768,7 @@
               "wall": false
             }
           },
-          "updated": "2026-11-30T03:55:07Z",
+          "updated": "2026-11-30T04:02:03Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3758,7 +3782,7 @@
           ]
         }
       },
-      "snapshot_id": "de8f606d79a6c455"
+      "snapshot_id": "4927549f7d79f038"
     }
   },
   "pm": {
@@ -3786,22 +3810,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 25
+        "monitor_last_pass_min": 30
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 25
+        "monitor_last_pass_min": 30
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 25
+        "monitor_last_pass_min": 30
       }
     ]
   },
-  "snapshot_id": "34a7f80db736d037",
-  "published_at": "2026-11-30T03:56:56Z"
+  "snapshot_id": "65c32eaea5989731",
+  "published_at": "2026-11-30T04:02:31Z"
 }
