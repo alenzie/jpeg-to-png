@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 381,
-        "used": 67,
-        "at": 1796009716,
+        "projected": 385,
+        "used": 68,
+        "at": 1796010350,
         "reset": "14:02 on 5 Dec",
         "spark": [
           [
@@ -294,7 +294,7 @@
             0.0
           ],
           [
-            17.6,
+            17.7,
             0.0
           ]
         ]
@@ -305,9 +305,9 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": 256,
-        "used": 71,
-        "at": 1796009716,
+        "projected": 259,
+        "used": 72,
+        "at": 1796010350,
         "reset": "Dec 4, 8:59pm (America/Los_Angeles)",
         "spark": [
           [
@@ -769,7 +769,7 @@
       "available": false,
       "burn_per_day": null,
       "days_to_empty": null,
-      "at": 1796009716,
+      "at": 1796010350,
       "spark": [
         [
           1795402800,
@@ -1125,8 +1125,8 @@
       "codex": {
         "B": [
           [
-            1792122261,
-            29.0
+            1792124942,
+            31.0
           ],
           [
             1792130718,
@@ -1921,7 +1921,7 @@
       "claude": {
         "B": [
           [
-            1792122261,
+            1792124942,
             85.0
           ],
           [
@@ -2716,8 +2716,14 @@
     "flowmaster": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "FLOWMASTER-RAILWAY-3",
+            "kind": "escalate",
+            "raised_at": 1796010328
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -2748,50 +2754,25 @@
         {
           "id": "FLOWMASTER-RAILWAY-3",
           "status": "building",
-          "stage": "phase-4 review",
-          "stage_i": 5,
-          "ctx_pct": 39,
-          "last_commit_at": 1796009400,
-          "head": "c44b3f41",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 40,
+          "last_commit_at": 1796010275,
+          "head": "bd9b588c",
           "subfence": {
             "done": 5,
             "total": 9
           },
-          "review_rounds": [
-            {
-              "round": 1,
-              "seats": "codex gpt-6-astraxhigh ×4 breadth never ",
-              "must": 2,
-              "should": 9,
-              "could": 4,
-              "nit": 0
-            },
-            {
-              "round": 2,
-              "seats": "codex gpt-5.6-solhigh ×4 iterate",
-              "must": 5,
-              "should": 3,
-              "could": 2,
-              "nit": 0
-            },
-            {
-              "round": 3,
-              "seats": "codex gpt-5.6-terrahigh ×4 iterate",
-              "must": 2,
-              "should": 3,
-              "could": 0,
-              "nit": 0
-            },
-            {
-              "round": 4,
-              "seats": "codex gpt-5.6-solhigh ×4 iterate",
-              "must": 1,
-              "should": 10,
-              "could": 1,
-              "nit": 0
-            }
-          ],
+          "review_rounds": [],
           "commits": [
+            {
+              "sha": "bd9b588c",
+              "at": 1796010275
+            },
+            {
+              "sha": "0c331601",
+              "at": 1796010269
+            },
             {
               "sha": "c44b3f41",
               "at": 1796009400
@@ -2803,14 +2784,6 @@
             {
               "sha": "b3b49d3b",
               "at": 1796008306
-            },
-            {
-              "sha": "e8668f62",
-              "at": 1796008286
-            },
-            {
-              "sha": "8564b4c7",
-              "at": 1796007849
             }
           ],
           "fences": {
@@ -2819,7 +2792,7 @@
             "build": true,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [],
@@ -3029,24 +3002,24 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 381,
+              "proj": 385,
               "target": 200,
-              "used": 67,
+              "used": 68,
               "day": 2,
               "active": "C2",
               "wall": false
             },
             "claude": {
               "verdict": "OVERBURN",
-              "proj": 256,
+              "proj": 259,
               "target": 200,
-              "used": 71,
+              "used": 72,
               "day": 2,
               "active": null,
               "wall": false
             }
           },
-          "updated": "2026-11-30T03:37:03Z",
+          "updated": "2026-11-30T03:45:51Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3060,7 +3033,7 @@
           ]
         }
       },
-      "snapshot_id": "d3295bbe2e86a7ed"
+      "snapshot_id": "61289ea8919057e6"
     },
     "outbound": {
       "schema": 1,
@@ -3142,7 +3115,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 18,
+          "ctx_pct": 23,
           "last_commit_at": 1796009803,
           "head": "93b12743",
           "subfence": {
@@ -3207,15 +3180,40 @@
           "status": "building",
           "stage": "phase-4 review",
           "stage_i": 5,
-          "ctx_pct": 28,
-          "last_commit_at": 1796009229,
-          "head": "d2491a2f",
+          "ctx_pct": 30,
+          "last_commit_at": 1796010307,
+          "head": "518ea27f",
           "subfence": {
             "done": 6,
             "total": 6
           },
-          "review_rounds": [],
+          "review_rounds": [
+            {
+              "round": 1,
+              "seats": "codex gpt-6-astraxhigh breadth whole dif",
+              "must": 0,
+              "should": 6,
+              "could": 0,
+              "nit": 0
+            },
+            {
+              "round": 2,
+              "seats": "codex gpt-5.6-solhigh whole diff",
+              "must": 1,
+              "should": 3,
+              "could": 0,
+              "nit": 0
+            }
+          ],
           "commits": [
+            {
+              "sha": "518ea27f",
+              "at": 1796010307
+            },
+            {
+              "sha": "ec733521",
+              "at": 1796010277
+            },
             {
               "sha": "d2491a2f",
               "at": 1796009229
@@ -3227,14 +3225,6 @@
             {
               "sha": "4c77b3ad",
               "at": 1796009062
-            },
-            {
-              "sha": "29477d78",
-              "at": 1796008646
-            },
-            {
-              "sha": "258dc445",
-              "at": 1796008589
             }
           ],
           "fences": {
@@ -3527,7 +3517,7 @@
           ]
         }
       },
-      "snapshot_id": "01d0c30d0f9fa6ea"
+      "snapshot_id": "37ebfd7abd40c6f5"
     },
     "scriptgen": {
       "schema": 1,
@@ -3774,24 +3764,24 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 381,
+              "proj": 385,
               "target": 200,
-              "used": 67,
+              "used": 68,
               "day": 2,
               "active": "C2",
               "wall": false
             },
             "claude": {
               "verdict": "OVERBURN",
-              "proj": 256,
+              "proj": 259,
               "target": 200,
-              "used": 71,
+              "used": 72,
               "day": 2,
               "active": null,
               "wall": false
             }
           },
-          "updated": "2026-11-30T03:37:03Z",
+          "updated": "2026-11-30T03:45:51Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3805,7 +3795,7 @@
           ]
         }
       },
-      "snapshot_id": "af61d258cdfc4f64"
+      "snapshot_id": "12ffe3b2433ad987"
     }
   },
   "pm": {
@@ -3833,22 +3823,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 8
+        "monitor_last_pass_min": 14
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 8
+        "monitor_last_pass_min": 14
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 8
+        "monitor_last_pass_min": 14
       }
     ]
   },
-  "snapshot_id": "73ab6197dc79b4f6",
-  "published_at": "2026-11-30T03:40:31Z"
+  "snapshot_id": "ad8231d00a12dafe",
+  "published_at": "2026-11-30T03:45:58Z"
 }
