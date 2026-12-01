@@ -278,7 +278,7 @@
         ],
         "trail": [
           [
-            7.7,
+            7.8,
             0.0
           ]
         ]
@@ -673,7 +673,7 @@
             27.0
           ],
           [
-            40.8,
+            40.9,
             29.0
           ]
         ]
@@ -1041,8 +1041,8 @@
       "codex": {
         "B": [
           [
-            1792200722,
-            68.0
+            1792202335,
+            69.0
           ],
           [
             1792217646,
@@ -1837,7 +1837,7 @@
       "claude": {
         "B": [
           [
-            1792200722,
+            1792202335,
             95.0
           ],
           [
@@ -2666,7 +2666,7 @@
           "status": "building",
           "stage": "phase-4 review",
           "stage_i": 5,
-          "ctx_pct": 34,
+          "ctx_pct": 35,
           "last_commit_at": 1796088455,
           "head": "7ca7b38e",
           "subfence": {
@@ -2943,7 +2943,7 @@
           ]
         }
       },
-      "snapshot_id": "97b7e0b15d596786"
+      "snapshot_id": "c658f0a9b4653443"
     },
     "outbound": {
       "schema": 1,
@@ -2985,34 +2985,17 @@
       "units": [
         {
           "id": "UC-1C-OPENAI",
-          "status": "building",
-          "stage": "phase-4 review",
-          "stage_i": 5,
-          "ctx_pct": 28,
+          "status": "done",
+          "stage": "done",
+          "stage_i": 7,
+          "ctx_pct": 29,
           "last_commit_at": 1796087688,
           "head": "4583a80a",
           "subfence": {
             "done": 9,
             "total": 9
           },
-          "review_rounds": [
-            {
-              "round": 1,
-              "seats": "gpt-6-astraxhigh ×3 R1 breadth",
-              "must": 2,
-              "should": 4,
-              "could": 0,
-              "nit": 0
-            },
-            {
-              "round": 2,
-              "seats": "gpt-5.6-solhigh ×3 raw 3 must  8 should",
-              "must": 0,
-              "should": 6,
-              "could": 1,
-              "nit": 0
-            }
-          ],
+          "review_rounds": [],
           "commits": [
             {
               "sha": "4583a80a",
@@ -3039,7 +3022,7 @@
             "plan": true,
             "synth": true,
             "build": true,
-            "review": false
+            "review": true
           },
           "gate_open": false
         },
@@ -3067,12 +3050,19 @@
         }
       ],
       "eligible": [
+        "UC-1C-LEVELS",
         "ACCT-LEVELS-3",
         "WA-CONNECT",
         "WA-SEND",
         "WEBCHAT-AGENT"
       ],
       "merge_feed": [
+        {
+          "pr": 441,
+          "unit": "UC-1C-OPENAI",
+          "merged_at": 1796088784,
+          "sha": "39794d3e"
+        },
         {
           "pr": 437,
           "unit": "WA-RECEIVE",
@@ -3096,12 +3086,6 @@
           "unit": "SQ-CHANNELS",
           "merged_at": 1796036443,
           "sha": "25ce1a4e"
-        },
-        {
-          "pr": 435,
-          "unit": "ACCOUNT-ERASE-COMPLETION",
-          "merged_at": 1796031947,
-          "sha": "338ee05e"
         }
       ],
       "decisions": [
@@ -3347,7 +3331,7 @@
           ]
         }
       },
-      "snapshot_id": "ecf97e83d4351c4e"
+      "snapshot_id": "1501d9686871c3fa"
     },
     "scriptgen": {
       "schema": 1,
@@ -3625,7 +3609,7 @@
           ]
         }
       },
-      "snapshot_id": "ca4dc3c82f6a1e77"
+      "snapshot_id": "b4a33a587ff73c43"
     }
   },
   "pm": {
@@ -3653,22 +3637,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 2
+        "monitor_last_pass_min": 8
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 2
+        "monitor_last_pass_min": 8
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 2
+        "monitor_last_pass_min": 8
       }
     ]
   },
-  "snapshot_id": "267eb40e1b1d1e02",
-  "published_at": "2026-12-01T01:31:33Z"
+  "snapshot_id": "01ba8eb59aa5116a",
+  "published_at": "2026-12-01T01:37:10Z"
 }
