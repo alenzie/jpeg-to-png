@@ -278,7 +278,7 @@
         ],
         "trail": [
           [
-            12.8,
+            12.9,
             0.0
           ]
         ]
@@ -2660,14 +2660,20 @@
     "flowmaster": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "FLOW-PREMIUM-WALL",
+            "kind": "needs-owner",
+            "raised_at": 1796119470
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
         "monitor_alive": true,
-        "last_pass_at": 1796119157
+        "last_pass_at": 1796119313
       },
       "runstate": {
         "auto": false,
@@ -2692,9 +2698,9 @@
         {
           "id": "FLOW-PREMIUM-WALL",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
-          "ctx_pct": 72,
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 74,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -2709,7 +2715,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [],
@@ -2950,7 +2956,7 @@
           ]
         }
       },
-      "snapshot_id": "a64ffad87b35f719"
+      "snapshot_id": "3cc719a4f2699117"
     },
     "outbound": {
       "schema": 1,
@@ -3032,7 +3038,7 @@
           "status": "building",
           "stage": "building",
           "stage_i": 3,
-          "ctx_pct": 42,
+          "ctx_pct": 43,
           "last_commit_at": 1796119219,
           "head": "5efccf5c",
           "subfence": {
@@ -3353,7 +3359,7 @@
           ]
         }
       },
-      "snapshot_id": "6190c7852bb043a3"
+      "snapshot_id": "23a75732114060ad"
     },
     "scriptgen": {
       "schema": 1,
@@ -3365,7 +3371,7 @@
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
         "monitor_alive": true,
-        "last_pass_at": 1796119155
+        "last_pass_at": 1796119295
       },
       "runstate": {
         "auto": false,
@@ -3631,7 +3637,7 @@
           ]
         }
       },
-      "snapshot_id": "ee7a47767d663ad8"
+      "snapshot_id": "c8bfe1b9426bed52"
     }
   },
   "pm": {
@@ -3659,22 +3665,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 1
+        "monitor_last_pass_min": 7
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 1
+        "monitor_last_pass_min": 4
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 1
+        "monitor_last_pass_min": 5
       }
     ]
   },
-  "snapshot_id": "fc7d1d7125aebb26",
-  "published_at": "2026-12-01T10:00:55Z"
+  "snapshot_id": "24f554687c25f966",
+  "published_at": "2026-12-01T10:06:35Z"
 }
