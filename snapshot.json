@@ -274,7 +274,7 @@
         ],
         "trail": [
           [
-            8.0,
+            8.1,
             0.0
           ]
         ]
@@ -2643,10 +2643,10 @@
       "units": [
         {
           "id": "FLOW-PREMIUM-BILLING",
-          "status": "building",
+          "status": "built",
           "stage": "merge+cleanup",
           "stage_i": 6,
-          "ctx_pct": 10,
+          "ctx_pct": 11,
           "last_commit_at": 1796089797,
           "head": "b9be1c0f",
           "subfence": {
@@ -2688,6 +2688,12 @@
       "eligible": [],
       "merge_feed": [
         {
+          "pr": 132,
+          "unit": "FLOW-PREMIUM-BILLING",
+          "merged_at": 1796090653,
+          "sha": "c6ee62fa"
+        },
+        {
           "pr": 131,
           "unit": "LLM-PROXY-PAID-LIVE",
           "merged_at": 1796044188,
@@ -2710,12 +2716,6 @@
           "unit": "FM-HARDENING-PACK",
           "merged_at": 1796009279,
           "sha": "c9e8fc76"
-        },
-        {
-          "pr": 127,
-          "unit": "FLOW-ASSET-TAGGING-PACK",
-          "merged_at": 1795952655,
-          "sha": "9af67a46"
         }
       ],
       "decisions": [],
@@ -2909,7 +2909,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-01T01:58:06Z",
+          "updated": "2026-12-01T01:59:44Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -2923,7 +2923,7 @@
           ]
         }
       },
-      "snapshot_id": "9c7727e6df10aaf9"
+      "snapshot_id": "82e5d3ba9944e95d"
     },
     "outbound": {
       "schema": 1,
@@ -2941,7 +2941,7 @@
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
         "monitor_alive": true,
-        "last_pass_at": 1796088541
+        "last_pass_at": 1796090344
       },
       "runstate": {
         "auto": false,
@@ -2963,6 +2963,28 @@
         }
       },
       "units": [
+        {
+          "id": "W3-EMP2",
+          "status": "building",
+          "stage": "planning",
+          "stage_i": 1,
+          "ctx_pct": 10,
+          "last_commit_at": null,
+          "head": null,
+          "subfence": {
+            "done": 0,
+            "total": null
+          },
+          "review_rounds": [],
+          "commits": [],
+          "fences": {
+            "plan": false,
+            "synth": false,
+            "build": false,
+            "review": false
+          },
+          "gate_open": false
+        },
         {
           "id": "WEBCHAT-THEME",
           "status": "building",
@@ -3254,7 +3276,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-01T01:58:06Z",
+          "updated": "2026-12-01T01:59:44Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3268,7 +3290,7 @@
           ]
         }
       },
-      "snapshot_id": "252be864fd7a782a"
+      "snapshot_id": "1620bb5b8ca04c03"
     },
     "scriptgen": {
       "schema": 1,
@@ -3532,7 +3554,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-01T01:58:06Z",
+          "updated": "2026-12-01T01:59:44Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3546,7 +3568,7 @@
           ]
         }
       },
-      "snapshot_id": "6fe3c8c446887b01"
+      "snapshot_id": "6b0602f577fb5910"
     }
   },
   "pm": {
@@ -3574,22 +3596,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 0
+        "monitor_last_pass_min": 5
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 0
+        "monitor_last_pass_min": 5
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 0
+        "monitor_last_pass_min": 5
       }
     ]
   },
-  "snapshot_id": "373d940245b85528",
-  "published_at": "2026-12-01T01:59:19Z"
+  "snapshot_id": "7c23b32112eb17ca",
+  "published_at": "2026-12-01T02:04:49Z"
 }
