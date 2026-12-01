@@ -278,7 +278,7 @@
         ],
         "trail": [
           [
-            13.6,
+            13.7,
             0.0
           ]
         ]
@@ -1073,7 +1073,7 @@
       "codex": {
         "B": [
           [
-            1792236454,
+            1792237341,
             88.0
           ],
           [
@@ -1869,7 +1869,7 @@
       "claude": {
         "B": [
           [
-            1792236454,
+            1792237341,
             27.0
           ],
           [
@@ -2664,20 +2664,14 @@
     "flowmaster": {
       "schema": 1,
       "gate_alert": {
-        "active": true,
-        "units": [
-          {
-            "id": "FLOW-PREMIUM-WALL",
-            "kind": "needs-owner",
-            "raised_at": 1796119470
-          }
-        ]
+        "active": false,
+        "units": []
       },
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
         "monitor_alive": true,
-        "last_pass_at": 1796122919
+        "last_pass_at": 1796124568
       },
       "runstate": {
         "auto": false,
@@ -2702,24 +2696,45 @@
         {
           "id": "FLOW-PREMIUM-WALL",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 74,
-          "last_commit_at": null,
-          "head": null,
+          "stage": "building",
+          "stage_i": 3,
+          "ctx_pct": 11,
+          "last_commit_at": 1796124515,
+          "head": "d194f524",
           "subfence": {
             "done": 0,
             "total": null
           },
           "review_rounds": [],
-          "commits": [],
+          "commits": [
+            {
+              "sha": "d194f524",
+              "at": 1796124515
+            },
+            {
+              "sha": "c20493b8",
+              "at": 1796124512
+            },
+            {
+              "sha": "057d6d02",
+              "at": 1796119451
+            },
+            {
+              "sha": "7ed595aa",
+              "at": 1796116335
+            },
+            {
+              "sha": "2691a239",
+              "at": 1796114019
+            }
+          ],
           "fences": {
-            "plan": false,
+            "plan": true,
             "synth": false,
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         }
       ],
       "eligible": [],
@@ -2960,7 +2975,7 @@
           ]
         }
       },
-      "snapshot_id": "dd0db2cefb965528"
+      "snapshot_id": "3252b75b92cf4c46"
     },
     "outbound": {
       "schema": 1,
@@ -2972,7 +2987,7 @@
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
         "monitor_alive": true,
-        "last_pass_at": 1796122762
+        "last_pass_at": 1796124568
       },
       "runstate": {
         "auto": false,
@@ -3276,7 +3291,7 @@
           ]
         }
       },
-      "snapshot_id": "d0172c2d3f517f8b"
+      "snapshot_id": "5bb6fbeb26713d25"
     },
     "scriptgen": {
       "schema": 1,
@@ -3288,7 +3303,7 @@
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
         "monitor_alive": true,
-        "last_pass_at": 1796122899
+        "last_pass_at": 1796124566
       },
       "runstate": {
         "auto": false,
@@ -3554,7 +3569,7 @@
           ]
         }
       },
-      "snapshot_id": "4a1a773341decd0e"
+      "snapshot_id": "31a2ac26da90772a"
     }
   },
   "pm": {
@@ -3582,22 +3597,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 25
+        "monitor_last_pass_min": 0
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 22
+        "monitor_last_pass_min": 0
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 22
+        "monitor_last_pass_min": 0
       }
     ]
   },
-  "snapshot_id": "546f032c069238d3",
-  "published_at": "2026-12-01T11:24:27Z"
+  "snapshot_id": "35fc552194c4af47",
+  "published_at": "2026-12-01T11:29:55Z"
 }
