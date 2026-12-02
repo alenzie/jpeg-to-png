@@ -6,14 +6,14 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 201,
-        "used": 41,
-        "at": 1796165152,
+        "projected": 190,
+        "used": 42,
+        "at": 1796175958,
         "reset": "04:31 on 7 Dec",
         "spark": [
           [
             1795568400,
-            112
+            113
           ],
           [
             1795572000,
@@ -266,11 +266,15 @@
           [
             1796162400,
             201
+          ],
+          [
+            1796173200,
+            190
           ]
         ],
         "trail": [
           [
-            22.1,
+            22.2,
             0.0
           ]
         ]
@@ -281,10 +285,10 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": 163,
+        "projected": 158,
         "used": 87,
-        "at": 1796165152,
-        "reset": "Dec 4, 9pm (America/Los_Angeles)",
+        "at": 1796175958,
+        "reset": "Dec 4, 8:59pm (America/Los_Angeles)",
         "spark": [
           [
             1795568400,
@@ -601,6 +605,10 @@
           [
             1796162400,
             163
+          ],
+          [
+            1796173200,
+            158
           ]
         ],
         "trail": [
@@ -737,6 +745,10 @@
             85.0
           ],
           [
+            53.0,
+            87.0
+          ],
+          [
             55.2,
             87.0
           ]
@@ -749,7 +761,7 @@
       "available": false,
       "burn_per_day": 0.0,
       "days_to_empty": null,
-      "at": 1796165152,
+      "at": 1796175958,
       "spark": [
         [
           1795568400,
@@ -1089,6 +1101,10 @@
         ],
         [
           1796162400,
+          -0.0
+        ],
+        [
+          1796173200,
           -0.0
         ]
       ]
@@ -1541,8 +1557,8 @@
             81.0
           ],
           [
-            1795571099,
-            82.0
+            1795571691,
+            83.0
           ],
           [
             1795572340,
@@ -1879,6 +1895,10 @@
           [
             1796165152,
             41.0
+          ],
+          [
+            1796175958,
+            42.0
           ]
         ]
       },
@@ -2329,7 +2349,7 @@
             88.0
           ],
           [
-            1795571099,
+            1795571691,
             89.0
           ],
           [
@@ -2663,6 +2683,10 @@
           [
             1796165152,
             87.0
+          ],
+          [
+            1796175958,
+            87.0
           ]
         ]
       }
@@ -2679,7 +2703,7 @@
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
         "monitor_alive": true,
-        "last_pass_at": 1796175177
+        "last_pass_at": 1796175890
       },
       "runstate": {
         "auto": false,
@@ -2939,19 +2963,25 @@
           ]
         }
       },
-      "snapshot_id": "e2841cbbe08e367f"
+      "snapshot_id": "244d3047fdc53b75"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "W3-EMP3",
+            "kind": "needs-owner",
+            "raised_at": 1796175958
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": false,
-        "last_pass_at": 1796166091
+        "monitor_alive": true,
+        "last_pass_at": 1796175890
       },
       "runstate": {
         "auto": false,
@@ -2969,15 +2999,15 @@
           "up": true
         },
         "monitor": {
-          "up": false
+          "up": true
         }
       },
       "units": [
         {
           "id": "W3-EMP3",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
+          "stage": "interviewing",
+          "stage_i": 2,
           "ctx_pct": 27,
           "last_commit_at": null,
           "head": null,
@@ -2993,7 +3023,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
@@ -3278,7 +3308,7 @@
           ]
         }
       },
-      "snapshot_id": "19688b477e29a530"
+      "snapshot_id": "0c9625260ab533b6"
     },
     "scriptgen": {
       "schema": 1,
@@ -3290,7 +3320,7 @@
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
         "monitor_alive": true,
-        "last_pass_at": 1796175132
+        "last_pass_at": 1796175889
       },
       "runstate": {
         "auto": false,
@@ -3556,7 +3586,7 @@
           ]
         }
       },
-      "snapshot_id": "de54933ad3b92bbc"
+      "snapshot_id": "dd1e2375d9d30fa4"
     }
   },
   "pm": {
@@ -3575,8 +3605,8 @@
       "available_note": "owner awake, handling interviews"
     },
     "pm_session": {
-      "lock": "3387339 2026-12-01T22:44:49Z",
-      "fresh": false
+      "lock": "4147366 2026-12-02T01:44:53Z",
+      "fresh": true
     },
     "sterling_up": true,
     "fleets": [
@@ -3584,22 +3614,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 159
+        "monitor_last_pass_min": 2
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 8
+        "monitor_last_pass_min": 2
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 9
+        "monitor_last_pass_min": 2
       }
     ]
   },
-  "snapshot_id": "f21ca1a4562ac55f",
-  "published_at": "2026-12-02T01:41:25Z"
+  "snapshot_id": "3b3a703dc847902b",
+  "published_at": "2026-12-02T01:47:04Z"
 }
