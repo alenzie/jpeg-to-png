@@ -270,7 +270,7 @@
         ],
         "trail": [
           [
-            2.7,
+            2.8,
             0.0
           ]
         ]
@@ -777,7 +777,7 @@
             88.0
           ],
           [
-            59.7,
+            59.8,
             88.0
           ]
         ]
@@ -2724,14 +2724,8 @@
     "flowmaster": {
       "schema": 1,
       "gate_alert": {
-        "active": true,
-        "units": [
-          {
-            "id": "APP-OFFLINE-START",
-            "kind": "needs-owner",
-            "raised_at": 1796202943
-          }
-        ]
+        "active": false,
+        "units": []
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -2762,9 +2756,9 @@
         {
           "id": "APP-OFFLINE-START",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 26,
+          "stage": "planning",
+          "stage_i": 1,
+          "ctx_pct": 29,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -2779,7 +2773,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         }
       ],
       "eligible": [],
@@ -3020,13 +3014,19 @@
           ]
         }
       },
-      "snapshot_id": "2dcda4dcc26e0578"
+      "snapshot_id": "17175396ffb83293"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "WEBCHAT-AGENT",
+            "kind": "needs-owner",
+            "raised_at": 1796203221
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3056,10 +3056,10 @@
       "units": [
         {
           "id": "W3-EMP3-SEAT-BACKEND",
-          "status": "proposed",
+          "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 3,
+          "ctx_pct": 18,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3079,8 +3079,8 @@
         {
           "id": "WEBCHAT-AGENT",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
+          "stage": "interviewing",
+          "stage_i": 2,
           "ctx_pct": 27,
           "last_commit_at": null,
           "head": null,
@@ -3096,15 +3096,14 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
         "UC-1C-LEVELS",
         "ACCT-LEVELS-3",
         "WA-CONNECT",
-        "WA-SEND",
-        "W3-EMP3-SEAT-BACKEND"
+        "WA-SEND"
       ],
       "merge_feed": [
         {
@@ -3381,7 +3380,7 @@
           ]
         }
       },
-      "snapshot_id": "44801c4a40860474"
+      "snapshot_id": "ad3e37806eec7b93"
     },
     "scriptgen": {
       "schema": 1,
@@ -3659,7 +3658,7 @@
           ]
         }
       },
-      "snapshot_id": "057aad93c1111d5e"
+      "snapshot_id": "3f728619f503864e"
     }
   },
   "pm": {
@@ -3687,22 +3686,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 3
+        "monitor_last_pass_min": 8
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 3
+        "monitor_last_pass_min": 8
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 3
+        "monitor_last_pass_min": 8
       }
     ]
   },
-  "snapshot_id": "caa31af105248102",
-  "published_at": "2026-12-02T09:20:15Z"
+  "snapshot_id": "df3ff6d456b63bb3",
+  "published_at": "2026-12-02T09:25:45Z"
 }
