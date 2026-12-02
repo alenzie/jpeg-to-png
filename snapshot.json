@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 236,
-        "used": 7,
-        "at": 1796204751,
+        "projected": 333,
+        "used": 11,
+        "at": 1796206805,
         "reset": "20:45 on 8 Dec",
         "spark": [
           [
@@ -262,6 +262,10 @@
           [
             1796202000,
             186
+          ],
+          [
+            1796205600,
+            333
           ]
         ],
         "trail": [
@@ -277,10 +281,10 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": 147,
+        "projected": 146,
         "used": 88,
-        "at": 1796204751,
-        "reset": "Dec 4, 8:59pm (America/Los_Angeles)",
+        "at": 1796206805,
+        "reset": "Dec 4, 9pm (America/Los_Angeles)",
         "spark": [
           [
             1795626000,
@@ -597,6 +601,10 @@
           [
             1796202000,
             147
+          ],
+          [
+            1796205600,
+            146
           ]
         ],
         "trail": [
@@ -769,6 +777,10 @@
             88.0
           ],
           [
+            60.0,
+            88.0
+          ],
+          [
             60.3,
             88.0
           ]
@@ -779,9 +791,9 @@
       "balance": -0.0,
       "currency": "USD",
       "available": false,
-      "burn_per_day": null,
+      "burn_per_day": 0.0,
       "days_to_empty": null,
-      "at": 1796204751,
+      "at": 1796206805,
       "spark": [
         [
           1795626000,
@@ -1121,6 +1133,10 @@
         ],
         [
           1796202000,
+          -0.0
+        ],
+        [
+          1796205600,
           -0.0
         ]
       ]
@@ -1911,6 +1927,10 @@
           [
             1796203074,
             5.0
+          ],
+          [
+            1796206805,
+            11.0
           ]
         ]
       },
@@ -2695,6 +2715,10 @@
           [
             1796203074,
             88.0
+          ],
+          [
+            1796206805,
+            88.0
           ]
         ]
       }
@@ -2711,7 +2735,7 @@
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
         "monitor_alive": true,
-        "last_pass_at": 1796205820
+        "last_pass_at": 1796206630
       },
       "runstate": {
         "auto": false,
@@ -2738,7 +2762,7 @@
           "status": "building",
           "stage": "building",
           "stage_i": 3,
-          "ctx_pct": 29,
+          "ctx_pct": 31,
           "last_commit_at": 1796204390,
           "head": "2bb90145",
           "subfence": {
@@ -2984,16 +3008,16 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 239,
+              "proj": 333,
               "target": 100,
-              "used": 7,
+              "used": 11,
               "day": 1,
               "active": "C2",
               "wall": false
             },
             "claude": {
               "verdict": "OVERBURN",
-              "proj": 147,
+              "proj": 146,
               "target": 100,
               "used": 88,
               "day": 5,
@@ -3001,7 +3025,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-02T09:41:30Z",
+          "updated": "2026-12-02T10:20:06Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3015,7 +3039,7 @@
           ]
         }
       },
-      "snapshot_id": "a71daba58fdfb821"
+      "snapshot_id": "8f2d5373bc0b0195"
     },
     "outbound": {
       "schema": 1,
@@ -3023,9 +3047,9 @@
         "active": true,
         "units": [
           {
-            "id": "WEBCHAT-AGENT",
+            "id": "W3-EMP3-SEAT-BACKEND",
             "kind": "needs-owner",
-            "raised_at": 1796204935
+            "raised_at": 1796206646
           }
         ]
       },
@@ -3033,7 +3057,7 @@
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
         "monitor_alive": true,
-        "last_pass_at": 1796204829
+        "last_pass_at": 1796206631
       },
       "runstate": {
         "auto": false,
@@ -3058,31 +3082,9 @@
         {
           "id": "W3-EMP3-SEAT-BACKEND",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
-          "ctx_pct": 32,
-          "last_commit_at": null,
-          "head": null,
-          "subfence": {
-            "done": 0,
-            "total": null
-          },
-          "review_rounds": [],
-          "commits": [],
-          "fences": {
-            "plan": false,
-            "synth": false,
-            "build": false,
-            "review": false
-          },
-          "gate_open": false
-        },
-        {
-          "id": "WEBCHAT-AGENT",
-          "status": "building",
           "stage": "interviewing",
           "stage_i": 2,
-          "ctx_pct": 35,
+          "ctx_pct": 33,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3098,6 +3100,28 @@
             "review": false
           },
           "gate_open": true
+        },
+        {
+          "id": "WEBCHAT-AGENT",
+          "status": "building",
+          "stage": "planning",
+          "stage_i": 1,
+          "ctx_pct": 40,
+          "last_commit_at": null,
+          "head": null,
+          "subfence": {
+            "done": 0,
+            "total": null
+          },
+          "review_rounds": [],
+          "commits": [],
+          "fences": {
+            "plan": false,
+            "synth": false,
+            "build": false,
+            "review": false
+          },
+          "gate_open": false
         }
       ],
       "eligible": [
@@ -3350,16 +3374,16 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 239,
+              "proj": 333,
               "target": 100,
-              "used": 7,
+              "used": 11,
               "day": 1,
               "active": "C2",
               "wall": false
             },
             "claude": {
               "verdict": "OVERBURN",
-              "proj": 147,
+              "proj": 146,
               "target": 100,
               "used": 88,
               "day": 5,
@@ -3367,7 +3391,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-02T09:41:30Z",
+          "updated": "2026-12-02T10:20:06Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3381,7 +3405,7 @@
           ]
         }
       },
-      "snapshot_id": "96f128f91556d2d9"
+      "snapshot_id": "68ca2732c4602603"
     },
     "scriptgen": {
       "schema": 1,
@@ -3393,7 +3417,7 @@
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
         "monitor_alive": true,
-        "last_pass_at": 1796205761
+        "last_pass_at": 1796206629
       },
       "runstate": {
         "auto": false,
@@ -3628,16 +3652,16 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 239,
+              "proj": 333,
               "target": 100,
-              "used": 7,
+              "used": 11,
               "day": 1,
               "active": "C2",
               "wall": false
             },
             "claude": {
               "verdict": "OVERBURN",
-              "proj": 147,
+              "proj": 146,
               "target": 100,
               "used": 88,
               "day": 5,
@@ -3645,7 +3669,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-02T09:41:30Z",
+          "updated": "2026-12-02T10:20:06Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3659,7 +3683,7 @@
           ]
         }
       },
-      "snapshot_id": "78b36e032d069634"
+      "snapshot_id": "d3baae3e50d61f4d"
     }
   },
   "pm": {
@@ -3687,22 +3711,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 29
+        "monitor_last_pass_min": 5
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 12
+        "monitor_last_pass_min": 5
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 13
+        "monitor_last_pass_min": 5
       }
     ]
   },
-  "snapshot_id": "dc17be47669b8bc0",
-  "published_at": "2026-12-02T10:16:16Z"
+  "snapshot_id": "9e782ccac9b1a738",
+  "published_at": "2026-12-02T10:22:17Z"
 }
