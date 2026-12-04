@@ -3812,8 +3812,14 @@
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "ACCT-LEVELS-4-SUSPEND",
+            "kind": "needs-owner",
+            "raised_at": 1796345870
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3844,9 +3850,9 @@
         {
           "id": "ACCT-LEVELS-4-SUSPEND",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
-          "ctx_pct": 38,
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 39,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3861,7 +3867,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
@@ -4144,7 +4150,7 @@
           ]
         }
       },
-      "snapshot_id": "b36a7d99cd0d2f19"
+      "snapshot_id": "d273979d26674bd4"
     },
     "scriptgen": {
       "schema": 1,
@@ -4450,22 +4456,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 16
+        "monitor_last_pass_min": 21
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 16
+        "monitor_last_pass_min": 21
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 16
+        "monitor_last_pass_min": 21
       }
     ]
   },
-  "snapshot_id": "2bd6aff49f26ce1a",
-  "published_at": "2026-12-04T00:54:55Z"
+  "snapshot_id": "dd5f766271bd3997",
+  "published_at": "2026-12-04T01:00:26Z"
 }
