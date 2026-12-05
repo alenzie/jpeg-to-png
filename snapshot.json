@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 12,
-        "used": 1,
-        "at": 1796512792,
+        "projected": 23,
+        "used": 2,
+        "at": 1796514140,
         "reset": "01:10 on 12 Dec",
         "spark": [
           [
@@ -410,7 +410,7 @@
         ],
         "trail": [
           [
-            8.6,
+            8.7,
             0.0
           ]
         ]
@@ -421,10 +421,10 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": 64,
+        "projected": 63,
         "used": 7,
-        "at": 1796512792,
-        "reset": "Dec 11, 8:59pm (America/Los_Angeles)",
+        "at": 1796514140,
+        "reset": "Dec 11, 9pm (America/Los_Angeles)",
         "spark": [
           [
             1795917600,
@@ -917,7 +917,7 @@
             7.0
           ],
           [
-            11.1,
+            11.2,
             7.0
           ]
         ]
@@ -927,9 +927,9 @@
       "balance": -0.0,
       "currency": "USD",
       "available": false,
-      "burn_per_day": 0.0,
+      "burn_per_day": null,
       "days_to_empty": null,
-      "at": 1796512792,
+      "at": 1796514140,
       "spark": [
         [
           1795906800,
@@ -1881,7 +1881,7 @@
             0.0
           ],
           [
-            1795909327,
+            1795910263,
             3.0
           ],
           [
@@ -3556,16 +3556,16 @@
           "pools": {
             "codex": {
               "verdict": "UNDERBURN",
-              "proj": 12,
+              "proj": 23,
               "target": 100,
-              "used": 1,
+              "used": 2,
               "day": 1,
               "active": "C1",
               "wall": false
             },
             "claude": {
               "verdict": "UNDERBURN",
-              "proj": 64,
+              "proj": 63,
               "target": 100,
               "used": 7,
               "day": 1,
@@ -3573,7 +3573,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-05T23:19:53Z",
+          "updated": "2026-12-05T23:43:50Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3587,7 +3587,7 @@
           ]
         }
       },
-      "snapshot_id": "064d3b4c5c03cf35"
+      "snapshot_id": "3eebe9dff0f05d51"
     },
     "outbound": {
       "schema": 1,
@@ -3635,17 +3635,21 @@
         {
           "id": "ACCT-LEVELS-4-SUSPEND",
           "status": "building",
-          "stage": "building",
-          "stage_i": 3,
-          "ctx_pct": 38,
-          "last_commit_at": 1796513999,
-          "head": "077aae36",
+          "stage": "subfencing",
+          "stage_i": 4,
+          "ctx_pct": 12,
+          "last_commit_at": 1796514204,
+          "head": "26f2c85b",
           "subfence": {
-            "done": 0,
+            "done": 1,
             "total": 9
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "26f2c85b",
+              "at": 1796514204
+            },
             {
               "sha": "077aae36",
               "at": 1796513999
@@ -3661,10 +3665,6 @@
             {
               "sha": "44624661",
               "at": 1796510314
-            },
-            {
-              "sha": "0963974c",
-              "at": 1796510152
             }
           ],
           "fences": {
@@ -3967,16 +3967,16 @@
           "pools": {
             "codex": {
               "verdict": "UNDERBURN",
-              "proj": 12,
+              "proj": 23,
               "target": 100,
-              "used": 1,
+              "used": 2,
               "day": 1,
               "active": "C1",
               "wall": false
             },
             "claude": {
               "verdict": "UNDERBURN",
-              "proj": 64,
+              "proj": 63,
               "target": 100,
               "used": 7,
               "day": 1,
@@ -3984,7 +3984,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-05T23:19:53Z",
+          "updated": "2026-12-05T23:43:50Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3998,7 +3998,7 @@
           ]
         }
       },
-      "snapshot_id": "9baaefcc6a86299b"
+      "snapshot_id": "be730ac708bb6e55"
     },
     "scriptgen": {
       "schema": 1,
@@ -4245,16 +4245,16 @@
           "pools": {
             "codex": {
               "verdict": "UNDERBURN",
-              "proj": 12,
+              "proj": 23,
               "target": 100,
-              "used": 1,
+              "used": 2,
               "day": 1,
               "active": "C1",
               "wall": false
             },
             "claude": {
               "verdict": "UNDERBURN",
-              "proj": 64,
+              "proj": 63,
               "target": 100,
               "used": 7,
               "day": 1,
@@ -4262,7 +4262,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-05T23:19:53Z",
+          "updated": "2026-12-05T23:43:50Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -4276,7 +4276,7 @@
           ]
         }
       },
-      "snapshot_id": "c386ecb22601e9d8"
+      "snapshot_id": "529c8ed4ebd91f30"
     }
   },
   "pm": {
@@ -4304,22 +4304,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 993
+        "monitor_last_pass_min": 999
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 993
+        "monitor_last_pass_min": 999
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 993
+        "monitor_last_pass_min": 999
       }
     ]
   },
-  "snapshot_id": "6d23e5062e12106c",
-  "published_at": "2026-12-05T23:41:28Z"
+  "snapshot_id": "52fb81aee01bf721",
+  "published_at": "2026-12-05T23:47:24Z"
 }
