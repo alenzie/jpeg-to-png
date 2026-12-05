@@ -6,23 +6,11 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 176,
+        "projected": 156,
         "used": 2,
-        "at": 1796454595,
+        "at": 1796455946,
         "reset": "21:14 on 11 Dec",
         "spark": [
-          [
-            1795896000,
-            0
-          ],
-          [
-            1795899600,
-            0
-          ],
-          [
-            1795903200,
-            0
-          ],
           [
             1795978800,
             382
@@ -414,7 +402,7 @@
         ],
         "trail": [
           [
-            1.2,
+            10.3,
             0.0
           ]
         ]
@@ -905,7 +893,7 @@
             6.0
           ],
           [
-            1.4,
+            10.4,
             6.0
           ]
         ]
@@ -917,16 +905,8 @@
       "available": false,
       "burn_per_day": null,
       "days_to_empty": null,
-      "at": 1796454595,
+      "at": 1796455946,
       "spark": [
-        [
-          1795896000,
-          -0.0
-        ],
-        [
-          1795899600,
-          -0.0
-        ],
         [
           1795903200,
           -0.0
@@ -1873,12 +1853,8 @@
             0.0
           ],
           [
-            1795903018,
-            0.0
-          ],
-          [
-            1795903419,
-            0.0
+            1795905157,
+            3.0
           ],
           [
             1795907158,
@@ -2821,12 +2797,8 @@
             0.0
           ],
           [
-            1795903018,
-            0.0
-          ],
-          [
-            1795903419,
-            0.0
+            1795905157,
+            1.0
           ],
           [
             1795911987,
@@ -3309,6 +3281,278 @@
     }
   },
   "projects": {
+    "flowmaster": {
+      "schema": 1,
+      "gate_alert": {
+        "active": false,
+        "units": []
+      },
+      "pm": {
+        "ctx_proxy_pct": null,
+        "ctx_proxy_basis": "unavailable",
+        "monitor_alive": false,
+        "last_pass_at": 1796454453
+      },
+      "runstate": {
+        "auto": false,
+        "parallel": 1,
+        "pickconfirm": true
+      },
+      "daemons": {
+        "sterling": {
+          "up": true
+        },
+        "bridge": {
+          "up": true
+        },
+        "repl": {
+          "up": false
+        },
+        "monitor": {
+          "up": false
+        }
+      },
+      "units": [],
+      "eligible": [],
+      "merge_feed": [
+        {
+          "pr": 138,
+          "unit": "fm-wall-wording-lints",
+          "merged_at": 1796208754,
+          "sha": "1124921b"
+        },
+        {
+          "pr": 135,
+          "unit": "FLOW-PREMIUM-WALL",
+          "merged_at": 1796144890,
+          "sha": "48df884e"
+        },
+        {
+          "pr": 134,
+          "unit": "FLOW-PREMIUM-PACKS",
+          "merged_at": 1796109809,
+          "sha": "8564ecc3"
+        },
+        {
+          "pr": 133,
+          "unit": "boot-tdz-fix",
+          "merged_at": 1796103847,
+          "sha": "b94dfe9f"
+        },
+        {
+          "pr": 132,
+          "unit": "FLOW-PREMIUM-BILLING",
+          "merged_at": 1796090653,
+          "sha": "c6ee62fa"
+        }
+      ],
+      "decisions": [],
+      "commands": {
+        "results": [
+          {
+            "verb": "say",
+            "unit": "AL1-HARDENING",
+            "status": "ok",
+            "reason": null,
+            "at": 1785792018
+          }
+        ]
+      },
+      "routing": {
+        "source": "spindle-policy.json",
+        "phases": [
+          {
+            "role": "lead",
+            "model": "claude-opus-5-5[1m]",
+            "effort": "high"
+          },
+          {
+            "role": "discovery.worker",
+            "model": "claude-opus-5-5",
+            "effort": "xhigh"
+          },
+          {
+            "role": "discovery.web_claude",
+            "model": "claude-opus-5-5",
+            "effort": "xhigh"
+          },
+          {
+            "role": "discovery.web_codex",
+            "model": "gpt-5.6-terra",
+            "effort": "high"
+          },
+          {
+            "role": "invariant_map",
+            "model": "claude-opus-5-5",
+            "effort": "xhigh"
+          },
+          {
+            "role": "plan",
+            "model": "claude-opus-5-5",
+            "effort": "xhigh"
+          },
+          {
+            "role": "coplan.fable",
+            "model": "claude-fable-5-2",
+            "effort": "max",
+            "non_degradable": true
+          },
+          {
+            "role": "coplan.codex",
+            "model": "gpt-6-astra",
+            "effort": "high",
+            "non_degradable": true
+          },
+          {
+            "role": "plan_scrutiny.sol_seed",
+            "model": "gpt-5.6-sol",
+            "effort": "deep"
+          },
+          {
+            "role": "plan_scrutiny.opener",
+            "model": "gpt-5.6-terra",
+            "effort": "high"
+          },
+          {
+            "role": "plan_scrutiny.iterate",
+            "model": "gpt-5.6-terra",
+            "effort": "high"
+          },
+          {
+            "role": "plan_scrutiny.confirm",
+            "model": "gpt-5.6-terra",
+            "effort": "high"
+          },
+          {
+            "role": "prebuild_review.codex",
+            "model": "gpt-5.6-terra",
+            "effort": "high"
+          },
+          {
+            "role": "build.hard",
+            "model": "claude-opus-5-5",
+            "effort": "xhigh"
+          },
+          {
+            "role": "build.checkpoint_confirm",
+            "model": "gpt-5.6-terra",
+            "effort": "high"
+          },
+          {
+            "role": "build.rote",
+            "model": "claude-sonnet-5",
+            "effort": "high"
+          },
+          {
+            "role": "p4.r1_swarm",
+            "model": "gpt-6-astra",
+            "effort": "high",
+            "note": "R1 breadth seat — Sonnet swarm REMOVED owner 2026-08-30 (claude-burn cut); 1 codex-sol pass, never a swarm (see review.codex_deep_r1_cap). Was claude-sonnet-4-6"
+          },
+          {
+            "role": "p4.iterate",
+            "model": "gpt-5.6-terra",
+            "effort": "high",
+            "alternate": "gpt-5.6-sol",
+            "alt_effort": "high",
+            "alternation": "by round — odd terra · even 5.6-sol"
+          },
+          {
+            "role": "p4.confirm",
+            "model": "gpt-5.6-terra",
+            "effort": "xhigh"
+          },
+          {
+            "role": "clippy_fix.worker",
+            "model": "claude-sonnet-5",
+            "effort": "high"
+          },
+          {
+            "role": "auto_proxy",
+            "model": "claude-sonnet-5",
+            "effort": "xhigh"
+          },
+          {
+            "role": "auto_questionnaire_proxy",
+            "model": "claude-opus-5-5",
+            "effort": "xhigh"
+          },
+          {
+            "role": "consult.codex",
+            "model": "gpt-5.6-terra",
+            "effort": "xhigh"
+          },
+          {
+            "role": "consult.sol",
+            "model": "gpt-6-astra",
+            "effort": "xhigh",
+            "note": "SOL research consult at ENHANCE for consult-flagged units (sol-counsel · sol-security · sol-policy); SOL_CONSULT.md committed pre-plan-lock"
+          }
+        ],
+        "review": {
+          "spark": "gpt-5.3-codex-spark",
+          "concurrency_cap": 4,
+          "fill_model": "gpt-5.6-terra",
+          "tiers": [
+            {
+              "tier": "low",
+              "codex_model": "gpt-5.6-terra",
+              "profile": "broad",
+              "round_cap": 2
+            },
+            {
+              "tier": "med",
+              "codex_model": "gpt-5.6-terra",
+              "profile": "broad",
+              "round_cap": 3
+            },
+            {
+              "tier": "high",
+              "codex_model": "gpt-5.6-terra",
+              "profile": "deep",
+              "round_cap": 6
+            }
+          ]
+        },
+        "throttle": {
+          "mode": "on",
+          "since": "2026-11-05T10:50:26Z",
+          "pools": {
+            "codex": {
+              "verdict": "OVERBURN",
+              "proj": 176,
+              "target": 100,
+              "used": 2,
+              "day": 1,
+              "active": "C2",
+              "wall": false
+            },
+            "claude": {
+              "verdict": "OVERBURN",
+              "proj": 469,
+              "target": 100,
+              "used": 6,
+              "day": 1,
+              "active": null,
+              "wall": false
+            }
+          },
+          "updated": "2026-12-05T07:09:56Z",
+          "moments": [
+            "unit_dispatch",
+            "phase_start",
+            "checkpoint_fence",
+            "review_round"
+          ],
+          "catalog": [
+            "C1 codex under",
+            "C2 codex over/wall",
+            "CL-WARN claude (PM-only)"
+          ]
+        }
+      },
+      "snapshot_id": "aeb519e9597c83da"
+    },
     "outbound": {
       "schema": 1,
       "gate_alert": {
@@ -3329,7 +3573,7 @@
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": true,
+        "monitor_alive": false,
         "last_pass_at": 1796454455
       },
       "runstate": {
@@ -3345,10 +3589,10 @@
           "up": true
         },
         "repl": {
-          "up": true
+          "up": false
         },
         "monitor": {
-          "up": true
+          "up": false
         }
       },
       "units": [
@@ -3718,20 +3962,328 @@
           ]
         }
       },
-      "snapshot_id": "88858c406966ab80"
+      "snapshot_id": "d5ab0df87e60fd79"
+    },
+    "scriptgen": {
+      "schema": 1,
+      "gate_alert": {
+        "active": false,
+        "units": []
+      },
+      "pm": {
+        "ctx_proxy_pct": null,
+        "ctx_proxy_basis": "unavailable",
+        "monitor_alive": false,
+        "last_pass_at": 1796454453
+      },
+      "runstate": {
+        "auto": false,
+        "parallel": 4,
+        "pickconfirm": true
+      },
+      "daemons": {
+        "sterling": {
+          "up": true
+        },
+        "bridge": {
+          "up": true
+        },
+        "repl": {
+          "up": false
+        },
+        "monitor": {
+          "up": false
+        }
+      },
+      "units": [],
+      "eligible": [
+        "AUTHZ-RESIDUAL",
+        "KEYCHAIN-UNAVAILABLE-PROMPT",
+        "KEYRING-TEST-ISOLATION",
+        "S6-CLEANUP-A3",
+        "TRACE-SWEEP"
+      ],
+      "merge_feed": [
+        {
+          "pr": 70,
+          "unit": "S6-CLEANUP-A2",
+          "merged_at": 1794475877,
+          "sha": "1ae31b88"
+        },
+        {
+          "pr": 69,
+          "unit": "causal-model-channel-pic",
+          "merged_at": 1794085679,
+          "sha": "c5a7039e"
+        },
+        {
+          "pr": 68,
+          "unit": "S6-CLEANUP-C",
+          "merged_at": 1794082047,
+          "sha": "464a5383"
+        },
+        {
+          "pr": 66,
+          "unit": "S6-CLEANUP-B",
+          "merged_at": 1794013755,
+          "sha": "896897b7"
+        },
+        {
+          "pr": 67,
+          "unit": "WRAPPER-V9-HARDEN",
+          "merged_at": 1794006292,
+          "sha": "da0a814d"
+        }
+      ],
+      "decisions": [],
+      "commands": {
+        "results": [
+          {
+            "verb": "say",
+            "unit": "AL1-HARDENING",
+            "status": "ok",
+            "reason": null,
+            "at": 1785792018
+          }
+        ]
+      },
+      "routing": {
+        "source": "spindle-policy.json",
+        "phases": [
+          {
+            "role": "lead",
+            "model": "claude-opus-5-5[1m]",
+            "effort": "high"
+          },
+          {
+            "role": "discovery.worker",
+            "model": "claude-opus-5-5",
+            "effort": "xhigh"
+          },
+          {
+            "role": "discovery.web_claude",
+            "model": "claude-opus-5-5",
+            "effort": "xhigh"
+          },
+          {
+            "role": "discovery.web_codex",
+            "model": "gpt-5.6-terra",
+            "effort": "high"
+          },
+          {
+            "role": "invariant_map",
+            "model": "claude-opus-5-5",
+            "effort": "xhigh"
+          },
+          {
+            "role": "plan",
+            "model": "claude-opus-5-5",
+            "effort": "xhigh"
+          },
+          {
+            "role": "coplan.fable",
+            "model": "claude-fable-5-2",
+            "effort": "max",
+            "non_degradable": true
+          },
+          {
+            "role": "coplan.codex",
+            "model": "gpt-6-astra",
+            "effort": "high",
+            "non_degradable": true
+          },
+          {
+            "role": "plan_scrutiny.sol_seed",
+            "model": "gpt-5.6-sol",
+            "effort": "deep"
+          },
+          {
+            "role": "plan_scrutiny.opener",
+            "model": "gpt-5.6-terra",
+            "effort": "high"
+          },
+          {
+            "role": "plan_scrutiny.iterate",
+            "model": "gpt-5.6-terra",
+            "effort": "high"
+          },
+          {
+            "role": "plan_scrutiny.confirm",
+            "model": "gpt-5.6-terra",
+            "effort": "high"
+          },
+          {
+            "role": "prebuild_review.codex",
+            "model": "gpt-5.6-terra",
+            "effort": "high"
+          },
+          {
+            "role": "build.hard",
+            "model": "claude-opus-5-5",
+            "effort": "xhigh"
+          },
+          {
+            "role": "build.checkpoint_confirm",
+            "model": "gpt-5.6-terra",
+            "effort": "high"
+          },
+          {
+            "role": "build.rote",
+            "model": "claude-sonnet-5",
+            "effort": "high"
+          },
+          {
+            "role": "p4.r1_swarm",
+            "model": "gpt-6-astra",
+            "effort": "high",
+            "note": "R1 breadth seat — Sonnet swarm REMOVED owner 2026-08-30 (claude-burn cut); 1 codex-sol pass, never a swarm (see review.codex_deep_r1_cap). Was claude-sonnet-4-6"
+          },
+          {
+            "role": "p4.iterate",
+            "model": "gpt-5.6-terra",
+            "effort": "high",
+            "alternate": "gpt-5.6-sol",
+            "alt_effort": "high",
+            "alternation": "by round — odd terra · even 5.6-sol"
+          },
+          {
+            "role": "p4.confirm",
+            "model": "gpt-5.6-terra",
+            "effort": "xhigh"
+          },
+          {
+            "role": "clippy_fix.worker",
+            "model": "claude-sonnet-5",
+            "effort": "high"
+          },
+          {
+            "role": "auto_proxy",
+            "model": "claude-sonnet-5",
+            "effort": "xhigh"
+          },
+          {
+            "role": "auto_questionnaire_proxy",
+            "model": "claude-opus-5-5",
+            "effort": "xhigh"
+          },
+          {
+            "role": "consult.codex",
+            "model": "gpt-5.6-terra",
+            "effort": "xhigh"
+          },
+          {
+            "role": "consult.sol",
+            "model": "gpt-6-astra",
+            "effort": "xhigh",
+            "note": "SOL research consult at ENHANCE for consult-flagged units (sol-counsel · sol-security · sol-policy); SOL_CONSULT.md committed pre-plan-lock"
+          }
+        ],
+        "review": {
+          "spark": "gpt-5.3-codex-spark",
+          "concurrency_cap": 4,
+          "fill_model": "gpt-5.6-terra",
+          "tiers": [
+            {
+              "tier": "low",
+              "codex_model": "gpt-5.6-terra",
+              "profile": "broad",
+              "round_cap": 2
+            },
+            {
+              "tier": "med",
+              "codex_model": "gpt-5.6-terra",
+              "profile": "broad",
+              "round_cap": 3
+            },
+            {
+              "tier": "high",
+              "codex_model": "gpt-5.6-terra",
+              "profile": "deep",
+              "round_cap": 6
+            }
+          ]
+        },
+        "throttle": {
+          "mode": "on",
+          "since": "2026-11-05T10:50:26Z",
+          "pools": {
+            "codex": {
+              "verdict": "OVERBURN",
+              "proj": 176,
+              "target": 100,
+              "used": 2,
+              "day": 1,
+              "active": "C2",
+              "wall": false
+            },
+            "claude": {
+              "verdict": "OVERBURN",
+              "proj": 469,
+              "target": 100,
+              "used": 6,
+              "day": 1,
+              "active": null,
+              "wall": false
+            }
+          },
+          "updated": "2026-12-05T07:09:56Z",
+          "moments": [
+            "unit_dispatch",
+            "phase_start",
+            "checkpoint_fence",
+            "review_round"
+          ],
+          "catalog": [
+            "C1 codex under",
+            "C2 codex over/wall",
+            "CL-WARN claude (PM-only)"
+          ]
+        }
+      },
+      "snapshot_id": "4f223efb989d049a"
     }
   },
   "pm": {
     "attendance": {
-      "mode": "unknown"
+      "mode": "attended",
+      "fleets": {
+        "outbound": "attended",
+        "flowmaster": "attended",
+        "scriptgen": "attended"
+      },
+      "updated": "2026-11-29T20:19:46Z",
+      "by": "pm-back",
+      "semantics": "unattended => picks STAY PARKED (page+wait), gates hold+ring ladder, governor unchanged, no auto-proxy expansion. Flip via /pm signoff | signon. Per-fleet override: fleets.<name>=attended|unattended wins over mode.",
+      "note": "owner awake 2026-09-05 14:45 PDT. outbound MERGE-ERASURE resumed at parallel 1 (owner order). L2.5, no auto. fm/sg parked. Codex conservation still in force (49% used, resets Sep 11).",
+      "available": true,
+      "available_note": "owner awake, handling interviews"
     },
     "pm_session": {
-      "lock": "1611599 2026-12-05T06:23:14Z",
+      "lock": "4342 2026-12-05T22:26:49Z",
       "fresh": true
     },
     "sterling_up": true,
-    "fleets": []
+    "fleets": [
+      {
+        "fleet": "outbound",
+        "repl_up": true,
+        "bridge_up": true,
+        "monitor_last_pass_min": 920
+      },
+      {
+        "fleet": "flowmaster",
+        "repl_up": false,
+        "bridge_up": true,
+        "monitor_last_pass_min": 920
+      },
+      {
+        "fleet": "scriptgen",
+        "repl_up": false,
+        "bridge_up": true,
+        "monitor_last_pass_min": 920
+      }
+    ]
   },
-  "snapshot_id": "31827cc6a4018c57",
-  "published_at": "2026-12-05T07:19:13Z"
+  "snapshot_id": "04f9cf7094a60c1b",
+  "published_at": "2026-12-05T22:27:58Z"
 }
