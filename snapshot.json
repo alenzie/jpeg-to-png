@@ -406,7 +406,7 @@
         ],
         "trail": [
           [
-            0.4,
+            0.5,
             0.0
           ]
         ]
@@ -3531,13 +3531,19 @@
           ]
         }
       },
-      "snapshot_id": "07d7df67e01afa14"
+      "snapshot_id": "4f38f9e34b87eb17"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "UC-1C-LEVELS",
+            "kind": "needs-owner",
+            "raised_at": 1796450280
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3611,9 +3617,9 @@
         {
           "id": "UC-1C-LEVELS",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
-          "ctx_pct": 24,
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 25,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3628,14 +3634,14 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "WA-CONNECT",
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 25,
+          "ctx_pct": 32,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3931,7 +3937,7 @@
           ]
         }
       },
-      "snapshot_id": "6a33373c52ba9165"
+      "snapshot_id": "6f190f2e00ffe3a2"
     },
     "scriptgen": {
       "schema": 1,
@@ -4209,7 +4215,7 @@
           ]
         }
       },
-      "snapshot_id": "9d40e03c8514403b"
+      "snapshot_id": "80feb051a171a0de"
     }
   },
   "pm": {
@@ -4237,22 +4243,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 18
+        "monitor_last_pass_min": 23
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 18
+        "monitor_last_pass_min": 23
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 18
+        "monitor_last_pass_min": 23
       }
     ]
   },
-  "snapshot_id": "deb6d2a5bfe35379",
-  "published_at": "2026-12-05T05:55:37Z"
+  "snapshot_id": "753a7214e13d0fe9",
+  "published_at": "2026-12-05T06:01:04Z"
 }
