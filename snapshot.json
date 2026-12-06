@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 42,
+        "projected": 41,
         "used": 4,
-        "at": 1796519907,
+        "at": 1796520540,
         "reset": "01:10 on 12 Dec",
         "spark": [
           [
@@ -431,8 +431,8 @@
         "mult": "20x",
         "projected": 66,
         "used": 8,
-        "at": 1796519907,
-        "reset": "Dec 11, 9pm (America/Los_Angeles)",
+        "at": 1796520540,
+        "reset": "Dec 11, 8:59pm (America/Los_Angeles)",
         "spark": [
           [
             1795917600,
@@ -941,7 +941,7 @@
             7.0
           ],
           [
-            12.1,
+            12.2,
             8.0
           ]
         ]
@@ -953,7 +953,7 @@
       "available": false,
       "burn_per_day": null,
       "days_to_empty": null,
-      "at": 1796519907,
+      "at": 1796520540,
       "spark": [
         [
           1795914000,
@@ -1909,7 +1909,7 @@
             3.0
           ],
           [
-            1795915778,
+            1795916424,
             6.0
           ],
           [
@@ -2861,7 +2861,7 @@
             1.0
           ],
           [
-            1795915778,
+            1795916424,
             2.0
           ],
           [
@@ -3450,7 +3450,7 @@
           },
           {
             "role": "discovery.web_codex",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6.1-sol",
             "effort": "high"
           },
           {
@@ -3477,27 +3477,27 @@
           },
           {
             "role": "plan_scrutiny.sol_seed",
-            "model": "gpt-5.6-sol",
-            "effort": "deep"
+            "model": "gpt-6.1-sol",
+            "effort": "high"
           },
           {
             "role": "plan_scrutiny.opener",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6.1-sol",
             "effort": "high"
           },
           {
             "role": "plan_scrutiny.iterate",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6.1-sol",
             "effort": "high"
           },
           {
             "role": "plan_scrutiny.confirm",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6-astra",
             "effort": "high"
           },
           {
             "role": "prebuild_review.codex",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6.1-sol",
             "effort": "high"
           },
           {
@@ -3507,7 +3507,7 @@
           },
           {
             "role": "build.checkpoint_confirm",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6.1-terra",
             "effort": "high"
           },
           {
@@ -3523,15 +3523,15 @@
           },
           {
             "role": "p4.iterate",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6.1-terra",
             "effort": "high",
-            "alternate": "gpt-5.6-sol",
+            "alternate": "gpt-6.1-sol",
             "alt_effort": "high",
-            "alternation": "by round — odd terra · even 5.6-sol"
+            "alternation": "by round — odd gpt-6.1-terra · even 6.1-sol"
           },
           {
             "role": "p4.confirm",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6.1-terra",
             "effort": "xhigh"
           },
           {
@@ -3551,7 +3551,7 @@
           },
           {
             "role": "consult.codex",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6-astra",
             "effort": "xhigh"
           },
           {
@@ -3564,23 +3564,23 @@
         "review": {
           "spark": "gpt-5.3-codex-spark",
           "concurrency_cap": 4,
-          "fill_model": "gpt-5.6-terra",
+          "fill_model": "gpt-6.1-terra",
           "tiers": [
             {
               "tier": "low",
-              "codex_model": "gpt-5.6-terra",
+              "codex_model": "gpt-6.1-terra",
               "profile": "broad",
               "round_cap": 2
             },
             {
               "tier": "med",
-              "codex_model": "gpt-5.6-terra",
+              "codex_model": "gpt-6.1-terra",
               "profile": "broad",
               "round_cap": 3
             },
             {
               "tier": "high",
-              "codex_model": "gpt-5.6-terra",
+              "codex_model": "gpt-6.1-terra",
               "profile": "deep",
               "round_cap": 6
             }
@@ -3592,7 +3592,7 @@
           "pools": {
             "codex": {
               "verdict": "UNDERBURN",
-              "proj": 42,
+              "proj": 41,
               "target": 100,
               "used": 4,
               "day": 1,
@@ -3609,7 +3609,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-06T01:18:36Z",
+          "updated": "2026-12-06T01:29:01Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3623,7 +3623,7 @@
           ]
         }
       },
-      "snapshot_id": "02a9c411e1ebf619"
+      "snapshot_id": "8bbc5b56f59d6a00"
     },
     "outbound": {
       "schema": 1,
@@ -3673,7 +3673,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 17,
+          "ctx_pct": 21,
           "last_commit_at": 1796520075,
           "head": "1f242ca3",
           "subfence": {
@@ -3716,7 +3716,7 @@
           "status": "building",
           "stage": "interviewing",
           "stage_i": 2,
-          "ctx_pct": 14,
+          "ctx_pct": 18,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3861,7 +3861,7 @@
           },
           {
             "role": "discovery.web_codex",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6.1-sol",
             "effort": "high"
           },
           {
@@ -3888,27 +3888,27 @@
           },
           {
             "role": "plan_scrutiny.sol_seed",
-            "model": "gpt-5.6-sol",
-            "effort": "deep"
+            "model": "gpt-6.1-sol",
+            "effort": "high"
           },
           {
             "role": "plan_scrutiny.opener",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6.1-sol",
             "effort": "high"
           },
           {
             "role": "plan_scrutiny.iterate",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6.1-sol",
             "effort": "high"
           },
           {
             "role": "plan_scrutiny.confirm",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6-astra",
             "effort": "high"
           },
           {
             "role": "prebuild_review.codex",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6.1-sol",
             "effort": "high"
           },
           {
@@ -3918,7 +3918,7 @@
           },
           {
             "role": "build.checkpoint_confirm",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6.1-terra",
             "effort": "high"
           },
           {
@@ -3934,15 +3934,15 @@
           },
           {
             "role": "p4.iterate",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6.1-terra",
             "effort": "high",
-            "alternate": "gpt-5.6-sol",
+            "alternate": "gpt-6.1-sol",
             "alt_effort": "high",
-            "alternation": "by round — odd terra · even 5.6-sol"
+            "alternation": "by round — odd gpt-6.1-terra · even 6.1-sol"
           },
           {
             "role": "p4.confirm",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6.1-terra",
             "effort": "xhigh"
           },
           {
@@ -3962,7 +3962,7 @@
           },
           {
             "role": "consult.codex",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6-astra",
             "effort": "xhigh"
           },
           {
@@ -3975,23 +3975,23 @@
         "review": {
           "spark": "gpt-5.3-codex-spark",
           "concurrency_cap": 4,
-          "fill_model": "gpt-5.6-terra",
+          "fill_model": "gpt-6.1-terra",
           "tiers": [
             {
               "tier": "low",
-              "codex_model": "gpt-5.6-terra",
+              "codex_model": "gpt-6.1-terra",
               "profile": "broad",
               "round_cap": 2
             },
             {
               "tier": "med",
-              "codex_model": "gpt-5.6-terra",
+              "codex_model": "gpt-6.1-terra",
               "profile": "broad",
               "round_cap": 3
             },
             {
               "tier": "high",
-              "codex_model": "gpt-5.6-terra",
+              "codex_model": "gpt-6.1-terra",
               "profile": "deep",
               "round_cap": 6
             }
@@ -4003,7 +4003,7 @@
           "pools": {
             "codex": {
               "verdict": "UNDERBURN",
-              "proj": 42,
+              "proj": 41,
               "target": 100,
               "used": 4,
               "day": 1,
@@ -4020,7 +4020,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-06T01:18:36Z",
+          "updated": "2026-12-06T01:29:01Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -4034,7 +4034,7 @@
           ]
         }
       },
-      "snapshot_id": "fbf8cd58a5e68d64"
+      "snapshot_id": "fc1136ffc461c0ef"
     },
     "scriptgen": {
       "schema": 1,
@@ -4139,7 +4139,7 @@
           },
           {
             "role": "discovery.web_codex",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6.1-sol",
             "effort": "high"
           },
           {
@@ -4166,27 +4166,27 @@
           },
           {
             "role": "plan_scrutiny.sol_seed",
-            "model": "gpt-5.6-sol",
-            "effort": "deep"
+            "model": "gpt-6.1-sol",
+            "effort": "high"
           },
           {
             "role": "plan_scrutiny.opener",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6.1-sol",
             "effort": "high"
           },
           {
             "role": "plan_scrutiny.iterate",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6.1-sol",
             "effort": "high"
           },
           {
             "role": "plan_scrutiny.confirm",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6-astra",
             "effort": "high"
           },
           {
             "role": "prebuild_review.codex",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6.1-sol",
             "effort": "high"
           },
           {
@@ -4196,7 +4196,7 @@
           },
           {
             "role": "build.checkpoint_confirm",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6.1-terra",
             "effort": "high"
           },
           {
@@ -4212,15 +4212,15 @@
           },
           {
             "role": "p4.iterate",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6.1-terra",
             "effort": "high",
-            "alternate": "gpt-5.6-sol",
+            "alternate": "gpt-6.1-sol",
             "alt_effort": "high",
-            "alternation": "by round — odd terra · even 5.6-sol"
+            "alternation": "by round — odd gpt-6.1-terra · even 6.1-sol"
           },
           {
             "role": "p4.confirm",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6.1-terra",
             "effort": "xhigh"
           },
           {
@@ -4240,7 +4240,7 @@
           },
           {
             "role": "consult.codex",
-            "model": "gpt-5.6-terra",
+            "model": "gpt-6-astra",
             "effort": "xhigh"
           },
           {
@@ -4253,23 +4253,23 @@
         "review": {
           "spark": "gpt-5.3-codex-spark",
           "concurrency_cap": 4,
-          "fill_model": "gpt-5.6-terra",
+          "fill_model": "gpt-6.1-terra",
           "tiers": [
             {
               "tier": "low",
-              "codex_model": "gpt-5.6-terra",
+              "codex_model": "gpt-6.1-terra",
               "profile": "broad",
               "round_cap": 2
             },
             {
               "tier": "med",
-              "codex_model": "gpt-5.6-terra",
+              "codex_model": "gpt-6.1-terra",
               "profile": "broad",
               "round_cap": 3
             },
             {
               "tier": "high",
-              "codex_model": "gpt-5.6-terra",
+              "codex_model": "gpt-6.1-terra",
               "profile": "deep",
               "round_cap": 6
             }
@@ -4281,7 +4281,7 @@
           "pools": {
             "codex": {
               "verdict": "UNDERBURN",
-              "proj": 42,
+              "proj": 41,
               "target": 100,
               "used": 4,
               "day": 1,
@@ -4298,7 +4298,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-06T01:18:36Z",
+          "updated": "2026-12-06T01:29:01Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -4312,7 +4312,7 @@
           ]
         }
       },
-      "snapshot_id": "20e3530b958e3968"
+      "snapshot_id": "ef8527493666ac3f"
     }
   },
   "pm": {
@@ -4340,22 +4340,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 1096
+        "monitor_last_pass_min": 1102
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 1096
+        "monitor_last_pass_min": 1102
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 1096
+        "monitor_last_pass_min": 1102
       }
     ]
   },
-  "snapshot_id": "1e1757c7a6dd59ee",
-  "published_at": "2026-12-06T01:24:27Z"
+  "snapshot_id": "f3141908dac8b6ac",
+  "published_at": "2026-12-06T01:30:02Z"
 }
