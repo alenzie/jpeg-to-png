@@ -438,7 +438,7 @@
         ],
         "trail": [
           [
-            12.4,
+            12.5,
             0.0
           ]
         ]
@@ -985,7 +985,7 @@
             17.0
           ],
           [
-            14.9,
+            15.0,
             21.0
           ]
         ]
@@ -3667,13 +3667,19 @@
           ]
         }
       },
-      "snapshot_id": "cfcfea445c55a385"
+      "snapshot_id": "6fa32edcd3ededd0"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "ACCT-LEVELS-4-SUSPEND",
+            "kind": "escalate",
+            "raised_at": 1796537138
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3704,8 +3710,8 @@
         {
           "id": "ACCT-LEVELS-4-SUSPEND",
           "status": "building",
-          "stage": "phase-4 review",
-          "stage_i": 5,
+          "stage": "interviewing",
+          "stage_i": 2,
           "ctx_pct": 21,
           "last_commit_at": 1796536901,
           "head": "cc5df65d",
@@ -3742,7 +3748,7 @@
             "build": true,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "ENGINE-LIVE-SETTINGS-MULTITENANT",
@@ -3839,7 +3845,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 48,
+          "ctx_pct": 51,
           "last_commit_at": 1796535380,
           "head": "c0cbd2a4",
           "subfence": {
@@ -4154,7 +4160,7 @@
           ]
         }
       },
-      "snapshot_id": "e937e7b3dd2bc707"
+      "snapshot_id": "29699f0be3fc575d"
     },
     "scriptgen": {
       "schema": 1,
@@ -4432,7 +4438,7 @@
           ]
         }
       },
-      "snapshot_id": "77404b026b7b4228"
+      "snapshot_id": "40016ca9c3f53caa"
     }
   },
   "pm": {
@@ -4460,22 +4466,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 1374
+        "monitor_last_pass_min": 1380
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 1374
+        "monitor_last_pass_min": 1380
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 1374
+        "monitor_last_pass_min": 1380
       }
     ]
   },
-  "snapshot_id": "af25f032944c571d",
-  "published_at": "2026-12-06T06:02:28Z"
+  "snapshot_id": "4a8d5545dab0db93",
+  "published_at": "2026-12-06T06:07:57Z"
 }
