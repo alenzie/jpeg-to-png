@@ -442,7 +442,7 @@
         ],
         "trail": [
           [
-            13.2,
+            13.3,
             0.0
           ]
         ]
@@ -993,7 +993,7 @@
             21.0
           ],
           [
-            15.7,
+            15.8,
             23.0
           ]
         ]
@@ -1961,7 +1961,7 @@
             24.0
           ],
           [
-            1795937346,
+            1795937772,
             26.0
           ],
           [
@@ -2913,7 +2913,7 @@
             11.0
           ],
           [
-            1795937346,
+            1795937772,
             16.0
           ],
           [
@@ -3670,13 +3670,19 @@
           ]
         }
       },
-      "snapshot_id": "62fc21c3040db78d"
+      "snapshot_id": "fe50da5cd302ce04"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "OAUTH-CLAIM-CUSTODY",
+            "kind": "needs-owner",
+            "raised_at": 1796542113
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3709,15 +3715,19 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 26,
-          "last_commit_at": 1796541721,
-          "head": "b711f91c",
+          "ctx_pct": 30,
+          "last_commit_at": 1796542003,
+          "head": "bb61c054",
           "subfence": {
             "done": 1,
             "total": 9
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "bb61c054",
+              "at": 1796542003
+            },
             {
               "sha": "b711f91c",
               "at": 1796541721
@@ -3733,10 +3743,6 @@
             {
               "sha": "efafb972",
               "at": 1796541547
-            },
-            {
-              "sha": "b3c4aafb",
-              "at": 1796541170
             }
           ],
           "fences": {
@@ -3750,9 +3756,9 @@
         {
           "id": "OAUTH-CLAIM-CUSTODY",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
-          "ctx_pct": 24,
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 26,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3767,14 +3773,14 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "WA-CONNECT",
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 29,
+          "ctx_pct": 34,
           "last_commit_at": 1796541279,
           "head": "3e0ce142",
           "subfence": {
@@ -4087,7 +4093,7 @@
           ]
         }
       },
-      "snapshot_id": "125550ad9e248518"
+      "snapshot_id": "da474320c3fcdc87"
     },
     "scriptgen": {
       "schema": 1,
@@ -4360,7 +4366,7 @@
           ]
         }
       },
-      "snapshot_id": "3fbff98d52cc9bcf"
+      "snapshot_id": "9a22d5e11d88f0ba"
     }
   },
   "pm": {
@@ -4388,22 +4394,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 1457
+        "monitor_last_pass_min": 1462
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 1457
+        "monitor_last_pass_min": 1462
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 1457
+        "monitor_last_pass_min": 1462
       }
     ]
   },
-  "snapshot_id": "0b4d419861f04040",
-  "published_at": "2026-12-06T07:24:52Z"
+  "snapshot_id": "465910bb45c05074",
+  "published_at": "2026-12-06T07:30:16Z"
 }
