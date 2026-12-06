@@ -438,7 +438,7 @@
         ],
         "trail": [
           [
-            12.5,
+            12.6,
             0.0
           ]
         ]
@@ -985,7 +985,7 @@
             17.0
           ],
           [
-            15.0,
+            15.1,
             21.0
           ]
         ]
@@ -1953,7 +1953,7 @@
             24.0
           ],
           [
-            1795933085,
+            1795933427,
             24.0
           ],
           [
@@ -2905,7 +2905,7 @@
             11.0
           ],
           [
-            1795933085,
+            1795933427,
             13.0
           ],
           [
@@ -3667,7 +3667,7 @@
           ]
         }
       },
-      "snapshot_id": "72ec217eec5674b0"
+      "snapshot_id": "9a5449664c38c657"
     },
     "outbound": {
       "schema": 1,
@@ -3678,6 +3678,11 @@
             "id": "ACCT-LEVELS-4-SUSPEND",
             "kind": "escalate",
             "raised_at": 1796537138
+          },
+          {
+            "id": "UC-1C-LEVELS",
+            "kind": "escalate",
+            "raised_at": 1796537870
           }
         ]
       },
@@ -3775,50 +3780,21 @@
         {
           "id": "UC-1C-LEVELS",
           "status": "building",
-          "stage": "phase-4 review",
-          "stage_i": 5,
-          "ctx_pct": 24,
-          "last_commit_at": 1796537563,
-          "head": "833772cc",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 28,
+          "last_commit_at": 1796537857,
+          "head": "633690e7",
           "subfence": {
             "done": 9,
             "total": 9
           },
-          "review_rounds": [
-            {
-              "round": 1,
-              "seats": "gpt-6.1-sol high two parallel diff chunk",
-              "must": 1,
-              "should": 2,
-              "could": 0,
-              "nit": 0
-            },
-            {
-              "round": 2,
-              "seats": "gpt-6-astra high",
-              "must": 0,
-              "should": 0,
-              "could": 0,
-              "nit": 0
-            },
-            {
-              "round": 3,
-              "seats": "gpt-6-astra high three parallel diff chu",
-              "must": 0,
-              "should": 3,
-              "could": 0,
-              "nit": 0
-            },
-            {
-              "round": 4,
-              "seats": "gpt-6-astra high three parallel diff chu",
-              "must": 0,
-              "should": 3,
-              "could": 0,
-              "nit": 0
-            }
-          ],
+          "review_rounds": [],
           "commits": [
+            {
+              "sha": "633690e7",
+              "at": 1796537857
+            },
             {
               "sha": "833772cc",
               "at": 1796537563
@@ -3834,10 +3810,6 @@
             {
               "sha": "7a8a2f39",
               "at": 1796536819
-            },
-            {
-              "sha": "63317a69",
-              "at": 1796536795
             }
           ],
           "fences": {
@@ -3846,14 +3818,14 @@
             "build": true,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "WA-CONNECT",
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 52,
+          "ctx_pct": 54,
           "last_commit_at": 1796535380,
           "head": "c0cbd2a4",
           "subfence": {
@@ -4168,7 +4140,7 @@
           ]
         }
       },
-      "snapshot_id": "d98359b94be6624f"
+      "snapshot_id": "930283876e9d26fe"
     },
     "scriptgen": {
       "schema": 1,
@@ -4446,7 +4418,7 @@
           ]
         }
       },
-      "snapshot_id": "52ad3ef7906712ec"
+      "snapshot_id": "6051d075fb262ba3"
     }
   },
   "pm": {
@@ -4474,22 +4446,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 1385
+        "monitor_last_pass_min": 1391
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 1385
+        "monitor_last_pass_min": 1391
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 1385
+        "monitor_last_pass_min": 1391
       }
     ]
   },
-  "snapshot_id": "c262787f48baaea5",
-  "published_at": "2026-12-06T06:13:30Z"
+  "snapshot_id": "1b0d316c0b7a2845",
+  "published_at": "2026-12-06T06:18:57Z"
 }
