@@ -1037,7 +1037,7 @@
             31.0
           ],
           [
-            25.3,
+            25.4,
             32.0
           ]
         ]
@@ -3634,13 +3634,18 @@
           ]
         }
       },
-      "snapshot_id": "5aa95fb49cf57f49"
+      "snapshot_id": "5c3ae8431a86f0d0"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
         "active": true,
         "units": [
+          {
+            "id": "OAUTH-CLAIM-CUSTODY",
+            "kind": "escalate",
+            "raised_at": 1796600223
+          },
           {
             "id": "WA-READY",
             "kind": "needs-owner",
@@ -3677,11 +3682,11 @@
         {
           "id": "OAUTH-CLAIM-CUSTODY",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
-          "ctx_pct": 33,
-          "last_commit_at": 1796599924,
-          "head": "26a16419",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 35,
+          "last_commit_at": 1796600283,
+          "head": "1f3f5fa1",
           "subfence": {
             "done": 0,
             "total": 9
@@ -3689,33 +3694,33 @@
           "review_rounds": [],
           "commits": [
             {
+              "sha": "1f3f5fa1",
+              "at": 1796600283
+            },
+            {
+              "sha": "cad95027",
+              "at": 1796600243
+            },
+            {
+              "sha": "75772476",
+              "at": 1796600239
+            },
+            {
               "sha": "26a16419",
               "at": 1796599924
             },
             {
               "sha": "16b915bc",
               "at": 1796599916
-            },
-            {
-              "sha": "97734e95",
-              "at": 1796599544
-            },
-            {
-              "sha": "652a24fb",
-              "at": 1796599538
-            },
-            {
-              "sha": "5a4ea185",
-              "at": 1796599045
             }
           ],
           "fences": {
-            "plan": false,
+            "plan": true,
             "synth": true,
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "WA-READY",
@@ -4014,7 +4019,7 @@
           ]
         }
       },
-      "snapshot_id": "3d0913d72602acd4"
+      "snapshot_id": "b25c5669a10e5c28"
     },
     "scriptgen": {
       "schema": 1,
@@ -4287,7 +4292,7 @@
           ]
         }
       },
-      "snapshot_id": "ee234fd71cc4d25a"
+      "snapshot_id": "4d647db336cae579"
     }
   },
   "pm": {
@@ -4315,22 +4320,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 2426
+        "monitor_last_pass_min": 2432
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 2426
+        "monitor_last_pass_min": 2432
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 2426
+        "monitor_last_pass_min": 2432
       }
     ]
   },
-  "snapshot_id": "d632f7c85e353ac5",
-  "published_at": "2026-12-06T23:34:15Z"
+  "snapshot_id": "1700e1186bbf6ed4",
+  "published_at": "2026-12-06T23:39:51Z"
 }
