@@ -1193,7 +1193,7 @@
             46.0
           ],
           [
-            39.1,
+            39.2,
             49.0
           ]
         ]
@@ -3802,13 +3802,19 @@
           ]
         }
       },
-      "snapshot_id": "a2df7b9a2e63ce4b"
+      "snapshot_id": "6eb1ebd00ce440a6"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "MERGE-ERASURE-HARDPURGE",
+            "kind": "escalate",
+            "raised_at": 1796683567
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3839,9 +3845,9 @@
         {
           "id": "MERGE-ERASURE-HARDPURGE",
           "status": "building",
-          "stage": "building",
-          "stage_i": 3,
-          "ctx_pct": 4,
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 13,
           "last_commit_at": 1796683402,
           "head": "10dd5543",
           "subfence": {
@@ -3877,7 +3883,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "WA-SEND",
@@ -4173,7 +4179,7 @@
           ]
         }
       },
-      "snapshot_id": "fba76dd1f1c669f5"
+      "snapshot_id": "6d437ae2cd550f75"
     },
     "scriptgen": {
       "schema": 1,
@@ -4446,7 +4452,7 @@
           ]
         }
       },
-      "snapshot_id": "e9363dc8e185a868"
+      "snapshot_id": "f29630c8950dbbb0"
     }
   },
   "pm": {
@@ -4474,22 +4480,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 3817
+        "monitor_last_pass_min": 3822
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 3817
+        "monitor_last_pass_min": 3822
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 3817
+        "monitor_last_pass_min": 3822
       }
     ]
   },
-  "snapshot_id": "ca5b0aeb5dc8f635",
-  "published_at": "2026-12-07T22:44:43Z"
+  "snapshot_id": "24250724d27ae7d0",
+  "published_at": "2026-12-07T22:50:12Z"
 }
