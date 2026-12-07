@@ -12,10 +12,6 @@
         "reset": "01:10 on 12 Dec",
         "spark": [
           [
-            1796058000,
-            538
-          ],
-          [
             1796061600,
             572
           ],
@@ -522,7 +518,7 @@
             40.0
           ],
           [
-            33.7,
+            33.8,
             41.0
           ]
         ]
@@ -538,10 +534,6 @@
         "at": 1796665432,
         "reset": "Dec 11, 8:59pm (America/Los_Angeles)",
         "spark": [
-          [
-            1796058000,
-            28
-          ],
           [
             1796061600,
             27
@@ -1169,7 +1161,7 @@
             44.0
           ],
           [
-            36.2,
+            36.3,
             44.0
           ]
         ]
@@ -1183,10 +1175,6 @@
       "days_to_empty": null,
       "at": 1796665432,
       "spark": [
-        [
-          1796058000,
-          -0.0
-        ],
         [
           1796061600,
           -0.0
@@ -2117,10 +2105,6 @@
             99.0
           ],
           [
-            1796061084,
-            17.0
-          ],
-          [
             1796062062,
             19.0
           ],
@@ -3049,10 +3033,6 @@
             99.0
           ],
           [
-            1796061084,
-            10.0
-          ],
-          [
             1796062062,
             10.0
           ],
@@ -3786,13 +3766,18 @@
           ]
         }
       },
-      "snapshot_id": "7e7e52ba0505a021"
+      "snapshot_id": "2ba32ee37d44d9a9"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
         "active": true,
         "units": [
+          {
+            "id": "SQ-BOOK-CONTROL",
+            "kind": "escalate",
+            "raised_at": 1796666007
+          },
           {
             "id": "WA-SEND",
             "kind": "needs-owner",
@@ -3829,17 +3814,25 @@
         {
           "id": "SQ-BOOK-CONTROL",
           "status": "building",
-          "stage": "phase-4 review",
-          "stage_i": 5,
-          "ctx_pct": 22,
-          "last_commit_at": 1796665406,
-          "head": "44865c5a",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 24,
+          "last_commit_at": 1796665978,
+          "head": "5924c5f2",
           "subfence": {
             "done": 10,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "5924c5f2",
+              "at": 1796665978
+            },
+            {
+              "sha": "80253422",
+              "at": 1796665958
+            },
             {
               "sha": "44865c5a",
               "at": 1796665406
@@ -3851,14 +3844,6 @@
             {
               "sha": "225e5564",
               "at": 1796664649
-            },
-            {
-              "sha": "ce986565",
-              "at": 1796664628
-            },
-            {
-              "sha": "945c6ce9",
-              "at": 1796664033
             }
           ],
           "fences": {
@@ -3867,7 +3852,7 @@
             "build": true,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "WA-SEND",
@@ -4149,7 +4134,7 @@
           ]
         }
       },
-      "snapshot_id": "e062b1863a7d4f04"
+      "snapshot_id": "f96ef77a40ccb75c"
     },
     "scriptgen": {
       "schema": 1,
@@ -4422,7 +4407,7 @@
           ]
         }
       },
-      "snapshot_id": "704aab9ca56172f0"
+      "snapshot_id": "c00856069c5d1691"
     }
   },
   "pm": {
@@ -4450,22 +4435,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 3523
+        "monitor_last_pass_min": 3528
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 3523
+        "monitor_last_pass_min": 3528
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 3523
+        "monitor_last_pass_min": 3528
       }
     ]
   },
-  "snapshot_id": "cd074ae4b9850297",
-  "published_at": "2026-12-07T17:50:39Z"
+  "snapshot_id": "b5ca5d29eae249e1",
+  "published_at": "2026-12-07T17:56:19Z"
 }
