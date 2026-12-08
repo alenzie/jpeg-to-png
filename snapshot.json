@@ -12,10 +12,6 @@
         "reset": "01:10 on 12 Dec",
         "spark": [
           [
-            1796112000,
-            314
-          ],
-          [
             1796115600,
             297
           ],
@@ -562,7 +558,7 @@
             54.0
           ],
           [
-            42.3,
+            42.4,
             54.0
           ]
         ]
@@ -578,10 +574,6 @@
         "at": 1796713982,
         "reset": "Dec 11, 8:59pm (America/Los_Angeles)",
         "spark": [
-          [
-            1796112000,
-            129
-          ],
           [
             1796115600,
             143
@@ -1249,7 +1241,7 @@
             54.0
           ],
           [
-            44.8,
+            44.9,
             54.0
           ]
         ]
@@ -1263,10 +1255,6 @@
       "days_to_empty": null,
       "at": 1796679617,
       "spark": [
-        [
-          1796112000,
-          -0.0
-        ],
         [
           1796115600,
           -0.0
@@ -1693,7 +1681,7 @@
       "codex": {
         "B": [
           [
-            1792830053,
+            1792830802,
             9.0
           ],
           [
@@ -2157,10 +2145,6 @@
             35.0
           ],
           [
-            1796113140,
-            37.0
-          ],
-          [
             1796117201,
             37.0
           ],
@@ -2621,7 +2605,7 @@
       "claude": {
         "B": [
           [
-            1792830053,
+            1792830802,
             7.0
           ],
           [
@@ -3083,10 +3067,6 @@
           [
             1796104801,
             53.0
-          ],
-          [
-            1796113140,
-            58.0
           ],
           [
             1796117201,
@@ -3814,13 +3794,19 @@
           ]
         }
       },
-      "snapshot_id": "0acde58199528f22"
+      "snapshot_id": "50fddf3b67234416"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "WA-SEND",
+            "kind": "escalate",
+            "raised_at": 1796718058
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3853,7 +3839,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 20,
+          "ctx_pct": 24,
           "last_commit_at": 1796717410,
           "head": "affccf6f",
           "subfence": {
@@ -3894,9 +3880,9 @@
         {
           "id": "WA-SEND",
           "status": "building",
-          "stage": "phase-4 review",
-          "stage_i": 5,
-          "ctx_pct": 27,
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 28,
           "last_commit_at": 1796717667,
           "head": "715c659a",
           "subfence": {
@@ -3932,7 +3918,7 @@
             "build": true,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
@@ -4186,7 +4172,7 @@
           ]
         }
       },
-      "snapshot_id": "13ba8345aa2d5e45"
+      "snapshot_id": "ab5bccb8a11a8ec9"
     },
     "scriptgen": {
       "schema": 1,
@@ -4459,7 +4445,7 @@
           ]
         }
       },
-      "snapshot_id": "15fe5cbb2d0ba040"
+      "snapshot_id": "c45e4de3762944fa"
     }
   },
   "pm": {
@@ -4487,22 +4473,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 4388
+        "monitor_last_pass_min": 4393
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 4388
+        "monitor_last_pass_min": 4393
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 4388
+        "monitor_last_pass_min": 4393
       }
     ]
   },
-  "snapshot_id": "717f6b821b633b6d",
-  "published_at": "2026-12-08T08:15:56Z"
+  "snapshot_id": "6c20702e0734e7c2",
+  "published_at": "2026-12-08T08:21:24Z"
 }
