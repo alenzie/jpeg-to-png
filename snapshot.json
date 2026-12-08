@@ -538,7 +538,7 @@
             45.0
           ],
           [
-            37.9,
+            38.0,
             47.0
           ]
         ]
@@ -1201,7 +1201,7 @@
             50.0
           ],
           [
-            40.4,
+            40.5,
             50.0
           ]
         ]
@@ -3790,13 +3790,19 @@
           ]
         }
       },
-      "snapshot_id": "cc1be9905bdab8a8"
+      "snapshot_id": "438c4172b944a286"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "MERGE-ERASURE-HARDPURGE",
+            "kind": "needs-owner",
+            "raised_at": 1796691338
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3827,17 +3833,21 @@
         {
           "id": "MERGE-ERASURE-HARDPURGE",
           "status": "building",
-          "stage": "subfencing",
-          "stage_i": 4,
-          "ctx_pct": 41,
-          "last_commit_at": 1796690890,
-          "head": "79ff77b8",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 43,
+          "last_commit_at": 1796691333,
+          "head": "0eeee74e",
           "subfence": {
             "done": 2,
             "total": 9
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "0eeee74e",
+              "at": 1796691333
+            },
             {
               "sha": "79ff77b8",
               "at": 1796690890
@@ -3853,10 +3863,6 @@
             {
               "sha": "34544efc",
               "at": 1796689010
-            },
-            {
-              "sha": "f31d074e",
-              "at": 1796688357
             }
           ],
           "fences": {
@@ -3865,14 +3871,14 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "WA-SEND",
           "status": "building",
           "stage": "building",
           "stage_i": 3,
-          "ctx_pct": 18,
+          "ctx_pct": 21,
           "last_commit_at": 1796690816,
           "head": "2cdb9b32",
           "subfence": {
@@ -4161,7 +4167,7 @@
           ]
         }
       },
-      "snapshot_id": "34aaadfdba78a323"
+      "snapshot_id": "8bcb048fe816e10b"
     },
     "scriptgen": {
       "schema": 1,
@@ -4434,7 +4440,7 @@
           ]
         }
       },
-      "snapshot_id": "d2c6977c2be56551"
+      "snapshot_id": "b23a57490f771760"
     }
   },
   "pm": {
@@ -4462,22 +4468,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 3944
+        "monitor_last_pass_min": 3950
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 3944
+        "monitor_last_pass_min": 3950
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 3944
+        "monitor_last_pass_min": 3950
       }
     ]
   },
-  "snapshot_id": "d04b0f7b648d60e3",
-  "published_at": "2026-12-08T00:52:18Z"
+  "snapshot_id": "bd1261aafe7a236a",
+  "published_at": "2026-12-08T00:57:45Z"
 }
