@@ -1273,7 +1273,7 @@
             58.0
           ],
           [
-            53.4,
+            53.5,
             60.0
           ]
         ]
@@ -3730,13 +3730,19 @@
           ]
         }
       },
-      "snapshot_id": "71dc660925bc9187"
+      "snapshot_id": "2a26fffdc1295e39"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "MERGE-ERASURE-HARDPURGE",
+            "kind": "needs-owner",
+            "raised_at": 1796770030
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3767,17 +3773,21 @@
         {
           "id": "MERGE-ERASURE-HARDPURGE",
           "status": "building",
-          "stage": "subfencing",
-          "stage_i": 4,
-          "ctx_pct": 46,
-          "last_commit_at": 1796769534,
-          "head": "475e3443",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 47,
+          "last_commit_at": 1796770016,
+          "head": "11e78f11",
           "subfence": {
             "done": 5,
             "total": 9
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "11e78f11",
+              "at": 1796770016
+            },
             {
               "sha": "475e3443",
               "at": 1796769534
@@ -3793,10 +3803,6 @@
             {
               "sha": "8d638053",
               "at": 1796767109
-            },
-            {
-              "sha": "a809c94e",
-              "at": 1796766700
             }
           ],
           "fences": {
@@ -3805,7 +3811,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
@@ -4053,7 +4059,7 @@
           ]
         }
       },
-      "snapshot_id": "2701cb415895e9a8"
+      "snapshot_id": "e2bbf5ed6b388004"
     },
     "scriptgen": {
       "schema": 1,
@@ -4326,7 +4332,7 @@
           ]
         }
       },
-      "snapshot_id": "9080be2bfb0c3824"
+      "snapshot_id": "c16a49f513474058"
     }
   },
   "pm": {
@@ -4354,22 +4360,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 5258
+        "monitor_last_pass_min": 5264
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 5258
+        "monitor_last_pass_min": 5264
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 5258
+        "monitor_last_pass_min": 5264
       }
     ]
   },
-  "snapshot_id": "a32744b6a63da0b3",
-  "published_at": "2026-12-08T22:46:29Z"
+  "snapshot_id": "2d4d7debc62b92ee",
+  "published_at": "2026-12-08T22:52:03Z"
 }
