@@ -590,7 +590,7 @@
             62.0
           ],
           [
-            53.6,
+            53.7,
             63.0
           ]
         ]
@@ -1681,8 +1681,8 @@
       "codex": {
         "B": [
           [
-            1792898201,
-            39.0
+            1792898612,
+            40.0
           ],
           [
             1792909300,
@@ -2589,7 +2589,7 @@
       "claude": {
         "B": [
           [
-            1792898201,
+            1792898612,
             36.0
           ],
           [
@@ -3762,13 +3762,19 @@
           ]
         }
       },
-      "snapshot_id": "e4d43dbeb9012e51"
+      "snapshot_id": "14165a2527193b6f"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "MERGE-ERASURE-HARDPURGE",
+            "kind": "escalate",
+            "raised_at": 1796786095
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3799,17 +3805,25 @@
         {
           "id": "MERGE-ERASURE-HARDPURGE",
           "status": "building",
-          "stage": "subfencing",
-          "stage_i": 4,
-          "ctx_pct": 78,
-          "last_commit_at": 1796785175,
-          "head": "12d7a58f",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 80,
+          "last_commit_at": 1796786081,
+          "head": "0decff47",
           "subfence": {
             "done": 5,
             "total": 9
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "0decff47",
+              "at": 1796786081
+            },
+            {
+              "sha": "aa6c3953",
+              "at": 1796785949
+            },
             {
               "sha": "12d7a58f",
               "at": 1796785175
@@ -3821,14 +3835,6 @@
             {
               "sha": "fb3f464e",
               "at": 1796781793
-            },
-            {
-              "sha": "5080a15c",
-              "at": 1796781623
-            },
-            {
-              "sha": "11e78f11",
-              "at": 1796770016
             }
           ],
           "fences": {
@@ -3837,7 +3843,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
@@ -4085,7 +4091,7 @@
           ]
         }
       },
-      "snapshot_id": "4f237c4be2d551c8"
+      "snapshot_id": "a6b5bf481ebd61c8"
     },
     "scriptgen": {
       "schema": 1,
@@ -4358,7 +4364,7 @@
           ]
         }
       },
-      "snapshot_id": "341a2dbbb6dedb36"
+      "snapshot_id": "4aecfe46f2fbaebb"
     }
   },
   "pm": {
@@ -4386,22 +4392,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 5525
+        "monitor_last_pass_min": 5530
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 5525
+        "monitor_last_pass_min": 5530
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 5525
+        "monitor_last_pass_min": 5530
       }
     ]
   },
-  "snapshot_id": "796ff18d3ae340d4",
-  "published_at": "2026-12-09T03:12:38Z"
+  "snapshot_id": "5515b9218c64afca",
+  "published_at": "2026-12-09T03:18:22Z"
 }
