@@ -12,14 +12,6 @@
         "reset": "01:10 on 12 Dec",
         "spark": [
           [
-            1796194800,
-            113
-          ],
-          [
-            1796198400,
-            126
-          ],
-          [
             1796202000,
             186
           ],
@@ -602,7 +594,7 @@
             65.0
           ],
           [
-            55.8,
+            57.0,
             66.0
           ]
         ]
@@ -618,14 +610,6 @@
         "at": 1796798582,
         "reset": "Dec 11, 9pm (America/Los_Angeles)",
         "spark": [
-          [
-            1796194800,
-            150
-          ],
-          [
-            1796198400,
-            148
-          ],
           [
             1796202000,
             147
@@ -1325,7 +1309,7 @@
             68.0
           ],
           [
-            58.2,
+            59.5,
             68.0
           ]
         ]
@@ -1339,14 +1323,6 @@
       "days_to_empty": null,
       "at": 1796679617,
       "spark": [
-        [
-          1796194800,
-          -0.0
-        ],
-        [
-          1796198400,
-          -0.0
-        ],
         [
           1796202000,
           -0.0
@@ -2147,14 +2123,6 @@
           [
             1796193957,
             2.0
-          ],
-          [
-            1796197556,
-            2.0
-          ],
-          [
-            1796201149,
-            3.0
           ],
           [
             1796203074,
@@ -3053,14 +3021,6 @@
             88.0
           ],
           [
-            1796197556,
-            88.0
-          ],
-          [
-            1796201149,
-            88.0
-          ],
-          [
             1796203074,
             88.0
           ],
@@ -3758,7 +3718,7 @@
           ]
         }
       },
-      "snapshot_id": "380b52962a6505ce"
+      "snapshot_id": "d308a07e1aa55094"
     },
     "outbound": {
       "schema": 1,
@@ -3785,7 +3745,7 @@
           "up": true
         },
         "repl": {
-          "up": true
+          "up": false
         },
         "monitor": {
           "up": false
@@ -3795,8 +3755,10 @@
       "eligible": [
         "ACCT-LEVELS-4-VERIFIED",
         "AUDIT-CHAIN-RETENTION",
+        "CHANNEL-ERASE",
         "WA-FRONTDESK",
-        "WA-HARDEN"
+        "WA-HARDEN",
+        "CONTACT-LINK"
       ],
       "merge_feed": [],
       "decisions": [
@@ -4037,7 +3999,7 @@
           ]
         }
       },
-      "snapshot_id": "a9153b6c8b04de6b"
+      "snapshot_id": "1fc110b589ad69d0"
     },
     "scriptgen": {
       "schema": 1,
@@ -4048,8 +4010,8 @@
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": false,
-        "last_pass_at": 1796454453
+        "monitor_alive": true,
+        "last_pass_at": 1796806635
       },
       "runstate": {
         "auto": false,
@@ -4067,7 +4029,7 @@
           "up": false
         },
         "monitor": {
-          "up": false
+          "up": true
         }
       },
       "units": [],
@@ -4310,7 +4272,7 @@
           ]
         }
       },
-      "snapshot_id": "70b75c30eb3fd5a1"
+      "snapshot_id": "bd352230d934153b"
     }
   },
   "pm": {
@@ -4321,39 +4283,39 @@
         "flowmaster": "attended",
         "scriptgen": "attended"
       },
-      "updated": "2026-11-29T20:19:46Z",
-      "by": "pm-back",
+      "updated": "2026-12-09T08:55:03Z",
+      "by": "pm-restart-governed",
       "semantics": "unattended => picks STAY PARKED (page+wait), gates hold+ring ladder, governor unchanged, no auto-proxy expansion. Flip via /pm signoff | signon. Per-fleet override: fleets.<name>=attended|unattended wins over mode.",
       "note": "owner awake 2026-09-05 14:45 PDT. outbound MERGE-ERASURE resumed at parallel 1 (owner order). L2.5, no auto. fm/sg parked. Codex conservation still in force (49% used, resets Sep 11).",
       "available": true,
-      "available_note": "owner awake, handling interviews"
+      "available_note": ""
     },
     "pm_session": {
-      "lock": "3938451 2026-12-09T06:42:42Z",
+      "lock": "4070585 2026-12-09T08:56:26Z",
       "fresh": true
     },
     "sterling_up": true,
     "fleets": [
       {
         "fleet": "outbound",
-        "repl_up": true,
+        "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 5743
+        "monitor_last_pass_min": 0
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 5743
+        "monitor_last_pass_min": 0
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 5743
+        "monitor_last_pass_min": 0
       }
     ]
   },
-  "snapshot_id": "34d74aa4b8844c18",
-  "published_at": "2026-12-09T06:50:41Z"
+  "snapshot_id": "b057cce223a89de9",
+  "published_at": "2026-12-09T08:57:18Z"
 }
