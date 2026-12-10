@@ -12,10 +12,6 @@
         "reset": "01:10 on 12 Dec",
         "spark": [
           [
-            1796263200,
-            496
-          ],
-          [
             1796266800,
             474
           ],
@@ -654,7 +650,7 @@
             71.0
           ],
           [
-            67.4,
+            67.5,
             71.0
           ]
         ]
@@ -670,10 +666,6 @@
         "at": 1796866783,
         "reset": "Dec 11, 8:59pm (America/Los_Angeles)",
         "spark": [
-          [
-            1796263200,
-            127
-          ],
           [
             1796266800,
             126
@@ -1444,10 +1436,6 @@
       "at": 1796679617,
       "spark": [
         [
-          1796263200,
-          -0.0
-        ],
-        [
           1796266800,
           -0.0
         ],
@@ -2174,10 +2162,6 @@
           ],
           [
             1796257594,
-            64.0
-          ],
-          [
-            1796264827,
             64.0
           ],
           [
@@ -3069,10 +3053,6 @@
             89.0
           ],
           [
-            1796264827,
-            89.0
-          ],
-          [
             1796268394,
             89.0
           ],
@@ -3762,13 +3742,19 @@
           ]
         }
       },
-      "snapshot_id": "f17f065b6e96e258"
+      "snapshot_id": "d084dfaaf21cf4e1"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "WA-FRONTDESK",
+            "kind": "needs-owner",
+            "raised_at": 1796869607
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3799,17 +3785,25 @@
         {
           "id": "WA-FRONTDESK",
           "status": "building",
-          "stage": "subfencing",
-          "stage_i": 4,
-          "ctx_pct": 39,
-          "last_commit_at": 1796866833,
-          "head": "a0a8c2c9",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 40,
+          "last_commit_at": 1796869601,
+          "head": "2e179226",
           "subfence": {
             "done": 3,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "2e179226",
+              "at": 1796869601
+            },
+            {
+              "sha": "e5c97d83",
+              "at": 1796869578
+            },
             {
               "sha": "a0a8c2c9",
               "at": 1796866833
@@ -3821,14 +3815,6 @@
             {
               "sha": "ea0036a9",
               "at": 1796866713
-            },
-            {
-              "sha": "200de33c",
-              "at": 1796866133
-            },
-            {
-              "sha": "bc82f8c0",
-              "at": 1796865641
             }
           ],
           "fences": {
@@ -3837,7 +3823,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
@@ -4085,7 +4071,7 @@
           ]
         }
       },
-      "snapshot_id": "8cc027b208aa51f8"
+      "snapshot_id": "3ac28dcc3d70658c"
     },
     "scriptgen": {
       "schema": 1,
@@ -4358,7 +4344,7 @@
           ]
         }
       },
-      "snapshot_id": "cf97b025a47750f1"
+      "snapshot_id": "2331d33e53fe47fd"
     }
   },
   "pm": {
@@ -4386,22 +4372,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 5
+        "monitor_last_pass_min": 11
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 5
+        "monitor_last_pass_min": 11
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 5
+        "monitor_last_pass_min": 11
       }
     ]
   },
-  "snapshot_id": "1622bce7d66cc239",
-  "published_at": "2026-12-10T02:24:14Z"
+  "snapshot_id": "05249de241048ae1",
+  "published_at": "2026-12-10T02:29:48Z"
 }
