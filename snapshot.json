@@ -702,7 +702,7 @@
             91.0
           ],
           [
-            88.0,
+            88.1,
             93.0
           ]
         ]
@@ -1521,7 +1521,7 @@
             91.0
           ],
           [
-            90.5,
+            90.6,
             92.0
           ]
         ]
@@ -3714,13 +3714,19 @@
           ]
         }
       },
-      "snapshot_id": "842fd5487b59583e"
+      "snapshot_id": "8a89fcbc2563562c"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "CONTACT-LINK",
+            "kind": "escalate",
+            "raised_at": 1796994327
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3753,15 +3759,19 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 39,
-          "last_commit_at": 1796993945,
-          "head": "47752621",
+          "ctx_pct": 43,
+          "last_commit_at": 1796994232,
+          "head": "d9945812",
           "subfence": {
             "done": 4,
             "total": 8
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "d9945812",
+              "at": 1796994232
+            },
             {
               "sha": "47752621",
               "at": 1796993945
@@ -3777,10 +3787,6 @@
             {
               "sha": "0b79a758",
               "at": 1796992131
-            },
-            {
-              "sha": "5ffb9ee1",
-              "at": 1796991795
             }
           ],
           "fences": {
@@ -3794,17 +3800,25 @@
         {
           "id": "CONTACT-LINK",
           "status": "building",
-          "stage": "subfencing",
-          "stage_i": 4,
-          "ctx_pct": 18,
-          "last_commit_at": 1796993542,
-          "head": "ccfa635b",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 19,
+          "last_commit_at": 1796994312,
+          "head": "4105a509",
           "subfence": {
             "done": 3,
             "total": 9
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "4105a509",
+              "at": 1796994312
+            },
+            {
+              "sha": "f6648ad2",
+              "at": 1796994271
+            },
             {
               "sha": "ccfa635b",
               "at": 1796993542
@@ -3816,14 +3830,6 @@
             {
               "sha": "856e3417",
               "at": 1796991681
-            },
-            {
-              "sha": "d8d5dec4",
-              "at": 1796991618
-            },
-            {
-              "sha": "3dcb60e8",
-              "at": 1796987747
             }
           ],
           "fences": {
@@ -3832,7 +3838,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
@@ -4080,7 +4086,7 @@
           ]
         }
       },
-      "snapshot_id": "a887d2a096739d39"
+      "snapshot_id": "4ac0e668b4cec9e4"
     },
     "scriptgen": {
       "schema": 1,
@@ -4353,7 +4359,7 @@
           ]
         }
       },
-      "snapshot_id": "f0f7051dd0e8ac84"
+      "snapshot_id": "2337dbe813fa25f2"
     }
   },
   "pm": {
@@ -4381,22 +4387,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 4
+        "monitor_last_pass_min": 9
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 4
+        "monitor_last_pass_min": 9
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 4
+        "monitor_last_pass_min": 9
       }
     ]
   },
-  "snapshot_id": "07d1f9ecfa4d76da",
-  "published_at": "2026-12-11T13:02:33Z"
+  "snapshot_id": "028de20b64e818f2",
+  "published_at": "2026-12-11T13:07:56Z"
 }
