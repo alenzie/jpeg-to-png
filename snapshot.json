@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 93,
-        "used": 78,
-        "at": 1796968125,
+        "projected": 94,
+        "used": 79,
+        "at": 1796968565,
         "reset": "01:10 on 12 Dec",
         "spark": [
           [
@@ -657,9 +657,9 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": 95,
-        "used": 82,
-        "at": 1796968125,
+        "projected": 96,
+        "used": 83,
+        "at": 1796968565,
         "reset": "Dec 11, 9pm (America/Los_Angeles)",
         "spark": [
           [
@@ -3523,24 +3523,24 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 93,
+              "proj": 94,
               "target": 100,
-              "used": 78,
+              "used": 79,
               "day": 6,
               "active": null,
               "wall": false
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": 95,
+              "proj": 96,
               "target": 100,
-              "used": 82,
+              "used": 83,
               "day": 7,
               "active": null,
               "wall": false
             }
           },
-          "updated": "2026-12-11T05:48:45Z",
+          "updated": "2026-12-11T05:56:06Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3554,19 +3554,13 @@
           ]
         }
       },
-      "snapshot_id": "221fd19829240588"
+      "snapshot_id": "6c2ecd3c2099fb14"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": true,
-        "units": [
-          {
-            "id": "CHANNEL-ERASE",
-            "kind": "needs-owner",
-            "raised_at": 1796964749
-          }
-        ]
+        "active": false,
+        "units": []
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3597,9 +3591,9 @@
         {
           "id": "CHANNEL-ERASE",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 30,
+          "stage": "planning",
+          "stage_i": 1,
+          "ctx_pct": 33,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3614,22 +3608,30 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "WA-FRONTDESK",
           "status": "building",
           "stage": "phase-4 review",
           "stage_i": 5,
-          "ctx_pct": 31,
-          "last_commit_at": 1796968091,
-          "head": "2633ce39",
+          "ctx_pct": 32,
+          "last_commit_at": 1796968769,
+          "head": "f17a7c4d",
           "subfence": {
             "done": 9,
             "total": 9
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "f17a7c4d",
+              "at": 1796968769
+            },
+            {
+              "sha": "b1a0018a",
+              "at": 1796968634
+            },
             {
               "sha": "2633ce39",
               "at": 1796968091
@@ -3641,14 +3643,6 @@
             {
               "sha": "b76132e5",
               "at": 1796967374
-            },
-            {
-              "sha": "c1539383",
-              "at": 1796967356
-            },
-            {
-              "sha": "77d7cc20",
-              "at": 1796966741
             }
           ],
           "fences": {
@@ -3873,24 +3867,24 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 93,
+              "proj": 94,
               "target": 100,
-              "used": 78,
+              "used": 79,
               "day": 6,
               "active": null,
               "wall": false
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": 95,
+              "proj": 96,
               "target": 100,
-              "used": 82,
+              "used": 83,
               "day": 7,
               "active": null,
               "wall": false
             }
           },
-          "updated": "2026-12-11T05:48:45Z",
+          "updated": "2026-12-11T05:56:06Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3904,7 +3898,7 @@
           ]
         }
       },
-      "snapshot_id": "013bc2e8e324d3ba"
+      "snapshot_id": "177e0d1055a3930f"
     },
     "scriptgen": {
       "schema": 1,
@@ -4146,24 +4140,24 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 93,
+              "proj": 94,
               "target": 100,
-              "used": 78,
+              "used": 79,
               "day": 6,
               "active": null,
               "wall": false
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": 95,
+              "proj": 96,
               "target": 100,
-              "used": 82,
+              "used": 83,
               "day": 7,
               "active": null,
               "wall": false
             }
           },
-          "updated": "2026-12-11T05:48:45Z",
+          "updated": "2026-12-11T05:56:06Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -4177,7 +4171,7 @@
           ]
         }
       },
-      "snapshot_id": "d8b03aaa411c2e89"
+      "snapshot_id": "cf66ded8b567dc8e"
     }
   },
   "pm": {
@@ -4205,22 +4199,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 21
+        "monitor_last_pass_min": 26
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 21
+        "monitor_last_pass_min": 26
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 21
+        "monitor_last_pass_min": 26
       }
     ]
   },
-  "snapshot_id": "acbf4d34fcb90ce6",
-  "published_at": "2026-12-11T05:55:19Z"
+  "snapshot_id": "a5a4791b8910d388",
+  "published_at": "2026-12-11T06:00:41Z"
 }
