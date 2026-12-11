@@ -3767,8 +3767,14 @@
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "CONTACT-LINK",
+            "kind": "needs-owner",
+            "raised_at": 1796999497
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3801,15 +3807,19 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 17,
-          "last_commit_at": 1796999172,
-          "head": "97067cf8",
+          "ctx_pct": 20,
+          "last_commit_at": 1796999428,
+          "head": "88bef68e",
           "subfence": {
             "done": 5,
             "total": 8
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "88bef68e",
+              "at": 1796999428
+            },
             {
               "sha": "97067cf8",
               "at": 1796999172
@@ -3825,10 +3835,6 @@
             {
               "sha": "d5db3f42",
               "at": 1796998684
-            },
-            {
-              "sha": "616c5f7a",
-              "at": 1796997759
             }
           ],
           "fences": {
@@ -3842,17 +3848,21 @@
         {
           "id": "CONTACT-LINK",
           "status": "building",
-          "stage": "subfencing",
-          "stage_i": 4,
-          "ctx_pct": 59,
-          "last_commit_at": 1796999226,
-          "head": "f6d485d1",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 60,
+          "last_commit_at": 1796999479,
+          "head": "a5eec91c",
           "subfence": {
             "done": 5,
             "total": 9
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "a5eec91c",
+              "at": 1796999479
+            },
             {
               "sha": "f6d485d1",
               "at": 1796999226
@@ -3868,10 +3878,6 @@
             {
               "sha": "28219133",
               "at": 1796998418
-            },
-            {
-              "sha": "e562029d",
-              "at": 1796997493
             }
           ],
           "fences": {
@@ -3880,7 +3886,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
@@ -4128,7 +4134,7 @@
           ]
         }
       },
-      "snapshot_id": "57c32049877135ef"
+      "snapshot_id": "77fce610f18eb3cf"
     },
     "scriptgen": {
       "schema": 1,
@@ -4429,22 +4435,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 1
+        "monitor_last_pass_min": 6
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 1
+        "monitor_last_pass_min": 6
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 1
+        "monitor_last_pass_min": 6
       }
     ]
   },
-  "snapshot_id": "800c2aa334554241",
-  "published_at": "2026-12-11T14:29:34Z"
+  "snapshot_id": "497eedaf7ef47357",
+  "published_at": "2026-12-11T14:34:57Z"
 }
