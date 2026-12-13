@@ -486,7 +486,7 @@
             14.0
           ],
           [
-            12.6,
+            12.7,
             16.0
           ]
         ]
@@ -504,7 +504,7 @@
         "spark": [
           [
             1796529600,
-            120
+            119
           ],
           [
             1796533200,
@@ -1597,7 +1597,7 @@
             3.0
           ],
           [
-            1796532650,
+            1796533185,
             12.0
           ],
           [
@@ -2481,7 +2481,7 @@
             7.0
           ],
           [
-            1796532650,
+            1796533185,
             17.0
           ],
           [
@@ -3168,7 +3168,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-13T04:41:32Z",
+          "updated": "2026-12-13T04:46:29Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3182,13 +3182,19 @@
           ]
         }
       },
-      "snapshot_id": "77745b04cb59f2b6"
+      "snapshot_id": "d81bcbee485a4f62"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "HANDOFF-CORE",
+            "kind": "needs-owner",
+            "raised_at": 1797137363
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3221,15 +3227,23 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 27,
-          "last_commit_at": 1797136921,
-          "head": "8539626f",
+          "ctx_pct": 28,
+          "last_commit_at": 1797137446,
+          "head": "5063fcdc",
           "subfence": {
             "done": 1,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "5063fcdc",
+              "at": 1797137446
+            },
+            {
+              "sha": "940a880a",
+              "at": 1797137273
+            },
             {
               "sha": "8539626f",
               "at": 1797136921
@@ -3241,14 +3255,6 @@
             {
               "sha": "7fd1ac29",
               "at": 1797135756
-            },
-            {
-              "sha": "32f7b2c1",
-              "at": 1797135230
-            },
-            {
-              "sha": "aa9798db",
-              "at": 1797135214
             }
           ],
           "fences": {
@@ -3262,17 +3268,25 @@
         {
           "id": "HANDOFF-CORE",
           "status": "building",
-          "stage": "building",
-          "stage_i": 3,
-          "ctx_pct": 75,
-          "last_commit_at": 1797134919,
-          "head": "f2e50b80",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 78,
+          "last_commit_at": 1797137413,
+          "head": "409153f1",
           "subfence": {
             "done": 0,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "409153f1",
+              "at": 1797137413
+            },
+            {
+              "sha": "ecd4f556",
+              "at": 1797137350
+            },
             {
               "sha": "f2e50b80",
               "at": 1797134919
@@ -3284,14 +3298,6 @@
             {
               "sha": "dbb2a2b2",
               "at": 1797134203
-            },
-            {
-              "sha": "666462ea",
-              "at": 1797132438
-            },
-            {
-              "sha": "99b2bf28",
-              "at": 1797131546
             }
           ],
           "fences": {
@@ -3300,14 +3306,14 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "WA-HARDEN",
           "status": "building",
           "stage": "building",
           "stage_i": 3,
-          "ctx_pct": 42,
+          "ctx_pct": 45,
           "last_commit_at": 1797136859,
           "head": "a0150cac",
           "subfence": {
@@ -3575,7 +3581,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-13T04:41:32Z",
+          "updated": "2026-12-13T04:46:29Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3589,7 +3595,7 @@
           ]
         }
       },
-      "snapshot_id": "ed45f06de4f02cce"
+      "snapshot_id": "bd06f6831be5a377"
     },
     "scriptgen": {
       "schema": 1,
@@ -3848,7 +3854,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-13T04:41:32Z",
+          "updated": "2026-12-13T04:46:29Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3862,7 +3868,7 @@
           ]
         }
       },
-      "snapshot_id": "cca89fcf33072bed"
+      "snapshot_id": "8d34694e236b7d87"
     }
   },
   "pm": {
@@ -3890,22 +3896,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 39
+        "monitor_last_pass_min": 45
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 39
+        "monitor_last_pass_min": 45
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 39
+        "monitor_last_pass_min": 45
       }
     ]
   },
-  "snapshot_id": "648540c66b4219c4",
-  "published_at": "2026-12-13T04:46:15Z"
+  "snapshot_id": "275375ac00f0064b",
+  "published_at": "2026-12-13T04:51:44Z"
 }
