@@ -12,10 +12,6 @@
         "reset": "23:35 on 18 Dec",
         "spark": [
           [
-            1796551200,
-            159
-          ],
-          [
             1796554800,
             163
           ],
@@ -510,7 +506,7 @@
             25.0
           ],
           [
-            16.0,
+            16.1,
             26.0
           ]
         ]
@@ -526,10 +522,6 @@
         "at": 1797156374,
         "reset": "Dec 18, 9pm (America/Los_Angeles)",
         "spark": [
-          [
-            1796551200,
-            159
-          ],
           [
             1796554800,
             157
@@ -1033,7 +1025,7 @@
             26.0
           ],
           [
-            17.5,
+            17.6,
             27.0
           ]
         ]
@@ -1047,10 +1039,6 @@
       "days_to_empty": null,
       "at": 1796679617,
       "spark": [
-        [
-          1796551200,
-          -0.0
-        ],
         [
           1796554800,
           -0.0
@@ -1615,10 +1603,6 @@
           [
             1796536842,
             19.0
-          ],
-          [
-            1796552998,
-            24.0
           ],
           [
             1796554800,
@@ -2497,10 +2481,6 @@
             21.0
           ],
           [
-            1796552998,
-            28.0
-          ],
-          [
             1796554800,
             28.0
           ],
@@ -3198,13 +3178,19 @@
           ]
         }
       },
-      "snapshot_id": "cf8ba70d9cd68971"
+      "snapshot_id": "62013673efe03431"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "WA-HARDEN",
+            "kind": "needs-owner",
+            "raised_at": 1797157852
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3237,7 +3223,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 49,
+          "ctx_pct": 51,
           "last_commit_at": 1797156400,
           "head": "95be8c09",
           "subfence": {
@@ -3278,9 +3264,9 @@
         {
           "id": "WA-HARDEN",
           "status": "building",
-          "stage": "subfencing",
-          "stage_i": 4,
-          "ctx_pct": 33,
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 34,
           "last_commit_at": 1797157110,
           "head": "d1997e56",
           "subfence": {
@@ -3316,7 +3302,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
@@ -3561,7 +3547,7 @@
           ]
         }
       },
-      "snapshot_id": "776803f0093baba0"
+      "snapshot_id": "c4a478197729dd80"
     },
     "scriptgen": {
       "schema": 1,
@@ -3834,7 +3820,7 @@
           ]
         }
       },
-      "snapshot_id": "394bbf0c887f6276"
+      "snapshot_id": "003b2c13baf37b4c"
     }
   },
   "pm": {
@@ -3862,22 +3848,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 21
+        "monitor_last_pass_min": 27
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 21
+        "monitor_last_pass_min": 27
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 21
+        "monitor_last_pass_min": 27
       }
     ]
   },
-  "snapshot_id": "104e797cbba960ab",
-  "published_at": "2026-12-13T10:28:21Z"
+  "snapshot_id": "2981705d18814086",
+  "published_at": "2026-12-13T10:33:45Z"
 }
