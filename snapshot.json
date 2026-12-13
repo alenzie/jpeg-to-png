@@ -498,7 +498,7 @@
             20.0
           ],
           [
-            14.3,
+            14.4,
             21.0
           ]
         ]
@@ -2930,7 +2930,7 @@
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": true,
+        "monitor_alive": false,
         "last_pass_at": 1797145709
       },
       "runstate": {
@@ -2949,7 +2949,7 @@
           "up": false
         },
         "monitor": {
-          "up": true
+          "up": false
         }
       },
       "units": [],
@@ -3172,7 +3172,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-13T07:37:16Z",
+          "updated": "2026-12-13T07:38:54Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3186,7 +3186,7 @@
           ]
         }
       },
-      "snapshot_id": "b4434a326b93355f"
+      "snapshot_id": "3926eb131cb965fc"
     },
     "outbound": {
       "schema": 1,
@@ -3197,13 +3197,18 @@
             "id": "HANDOFF-CORE",
             "kind": "needs-owner",
             "raised_at": 1797137363
+          },
+          {
+            "id": "WA-HARDEN",
+            "kind": "needs-owner",
+            "raised_at": 1797147667
           }
         ]
       },
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": true,
+        "monitor_alive": false,
         "last_pass_at": 1797145712
       },
       "runstate": {
@@ -3222,7 +3227,7 @@
           "up": true
         },
         "monitor": {
-          "up": true
+          "up": false
         }
       },
       "units": [
@@ -3231,7 +3236,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 48,
+          "ctx_pct": 11,
           "last_commit_at": 1797147513,
           "head": "90ca6056",
           "subfence": {
@@ -3315,17 +3320,21 @@
         {
           "id": "WA-HARDEN",
           "status": "building",
-          "stage": "subfencing",
-          "stage_i": 4,
+          "stage": "interviewing",
+          "stage_i": 2,
           "ctx_pct": 53,
-          "last_commit_at": 1797146192,
-          "head": "3864f288",
+          "last_commit_at": 1797147631,
+          "head": "cd723d7a",
           "subfence": {
             "done": 3,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "cd723d7a",
+              "at": 1797147631
+            },
             {
               "sha": "3864f288",
               "at": 1797146192
@@ -3341,10 +3350,6 @@
             {
               "sha": "70588e1f",
               "at": 1797144248
-            },
-            {
-              "sha": "30e490bc",
-              "at": 1797144024
             }
           ],
           "fences": {
@@ -3353,7 +3358,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
@@ -3585,7 +3590,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-13T07:37:16Z",
+          "updated": "2026-12-13T07:38:54Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3599,7 +3604,7 @@
           ]
         }
       },
-      "snapshot_id": "101e595ab7facc87"
+      "snapshot_id": "e32a719178fa841d"
     },
     "scriptgen": {
       "schema": 1,
@@ -3610,7 +3615,7 @@
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": true,
+        "monitor_alive": false,
         "last_pass_at": 1797145708
       },
       "runstate": {
@@ -3629,7 +3634,7 @@
           "up": false
         },
         "monitor": {
-          "up": true
+          "up": false
         }
       },
       "units": [],
@@ -3858,7 +3863,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-13T07:38:51Z",
+          "updated": "2026-12-13T07:38:54Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3872,7 +3877,7 @@
           ]
         }
       },
-      "snapshot_id": "63f6ed46cd0f6528"
+      "snapshot_id": "b5e87de67e2ded7e"
     }
   },
   "pm": {
@@ -3900,22 +3905,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 30
+        "monitor_last_pass_min": 35
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 30
+        "monitor_last_pass_min": 35
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 30
+        "monitor_last_pass_min": 35
       }
     ]
   },
-  "snapshot_id": "d3419a14bfd6beed",
-  "published_at": "2026-12-13T07:38:52Z"
+  "snapshot_id": "d2f9dd7c400bd890",
+  "published_at": "2026-12-13T07:44:19Z"
 }
