@@ -470,7 +470,7 @@
             8.0
           ],
           [
-            10.9,
+            11.0,
             10.0
           ]
         ]
@@ -3150,13 +3150,19 @@
           ]
         }
       },
-      "snapshot_id": "66b5bafd38673e45"
+      "snapshot_id": "5ef9255d71aca89a"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "AUDIT-CHAIN-RETENTION",
+            "kind": "needs-owner",
+            "raised_at": 1797127120
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3187,9 +3193,9 @@
         {
           "id": "AUDIT-CHAIN-RETENTION",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
-          "ctx_pct": 28,
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 29,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3204,14 +3210,14 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "HANDOFF-CORE",
           "status": "building",
           "stage": "building",
           "stage_i": 3,
-          "ctx_pct": 15,
+          "ctx_pct": 20,
           "last_commit_at": 1797126597,
           "head": "11c301e9",
           "subfence": {
@@ -3536,7 +3542,7 @@
           ]
         }
       },
-      "snapshot_id": "3bbbcfce14fc10d7"
+      "snapshot_id": "e1668bb0c6a0a97c"
     },
     "scriptgen": {
       "schema": 1,
@@ -3809,7 +3815,7 @@
           ]
         }
       },
-      "snapshot_id": "b06c76ec0db8d169"
+      "snapshot_id": "9aa8b48a34323cf7"
     }
   },
   "pm": {
@@ -3837,22 +3843,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 50
+        "monitor_last_pass_min": 56
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 50
+        "monitor_last_pass_min": 56
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 50
+        "monitor_last_pass_min": 56
       }
     ]
   },
-  "snapshot_id": "d3f2b6fcfae13e0b",
-  "published_at": "2026-12-13T01:57:13Z"
+  "snapshot_id": "cd2d591e12917d8e",
+  "published_at": "2026-12-13T02:02:44Z"
 }
