@@ -6,14 +6,14 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 104,
+        "projected": 103,
         "used": 11,
-        "at": 1797124791,
+        "at": 1797125236,
         "reset": "23:35 on 18 Dec",
         "spark": [
           [
             1796518800,
-            41
+            51
           ],
           [
             1796522400,
@@ -474,7 +474,7 @@
             8.0
           ],
           [
-            10.6,
+            10.7,
             10.0
           ]
         ]
@@ -485,14 +485,14 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": 132,
+        "projected": 131,
         "used": 16,
-        "at": 1797124791,
-        "reset": "Dec 18, 9pm (America/Los_Angeles)",
+        "at": 1797125236,
+        "reset": "Dec 18, 8:59pm (America/Los_Angeles)",
         "spark": [
           [
             1796518800,
-            66
+            73
           ],
           [
             1796522400,
@@ -961,7 +961,7 @@
             12.0
           ],
           [
-            12.1,
+            12.2,
             15.0
           ]
         ]
@@ -1585,8 +1585,8 @@
             3.0
           ],
           [
-            1796520540,
-            4.0
+            1796520998,
+            5.0
           ],
           [
             1796523192,
@@ -2469,8 +2469,8 @@
             7.0
           ],
           [
-            1796520540,
-            8.0
+            1796520998,
+            9.0
           ],
           [
             1796523192,
@@ -3139,7 +3139,7 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 104,
+              "proj": 103,
               "target": 100,
               "used": 11,
               "day": 1,
@@ -3148,7 +3148,7 @@
             },
             "claude": {
               "verdict": "OVERBURN",
-              "proj": 132,
+              "proj": 131,
               "target": 100,
               "used": 16,
               "day": 1,
@@ -3156,7 +3156,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-13T01:22:23Z",
+          "updated": "2026-12-13T01:27:17Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3170,7 +3170,7 @@
           ]
         }
       },
-      "snapshot_id": "64ab620535a81b1a"
+      "snapshot_id": "62d113ef567900ff"
     },
     "outbound": {
       "schema": 1,
@@ -3205,19 +3205,45 @@
       },
       "units": [
         {
+          "id": "AUDIT-CHAIN-RETENTION",
+          "status": "building",
+          "stage": "planning",
+          "stage_i": 1,
+          "ctx_pct": 17,
+          "last_commit_at": null,
+          "head": null,
+          "subfence": {
+            "done": 0,
+            "total": null
+          },
+          "review_rounds": [],
+          "commits": [],
+          "fences": {
+            "plan": false,
+            "synth": false,
+            "build": false,
+            "review": false
+          },
+          "gate_open": false
+        },
+        {
           "id": "HANDOFF-CORE",
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 27,
-          "last_commit_at": 1797124769,
-          "head": "fd1ebfc3",
+          "ctx_pct": 30,
+          "last_commit_at": 1797125221,
+          "head": "da1e9c39",
           "subfence": {
             "done": 0,
             "total": null
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "da1e9c39",
+              "at": 1797125221
+            },
             {
               "sha": "fd1ebfc3",
               "at": 1797124769
@@ -3233,10 +3259,6 @@
             {
               "sha": "46927eb5",
               "at": 1797123136
-            },
-            {
-              "sha": "88707e09",
-              "at": 1797122743
             }
           ],
           "fences": {
@@ -3252,7 +3274,7 @@
           "status": "building",
           "stage": "building",
           "stage_i": 3,
-          "ctx_pct": 6,
+          "ctx_pct": 13,
           "last_commit_at": 1797124931,
           "head": "531c0f4f",
           "subfence": {
@@ -3293,7 +3315,6 @@
       ],
       "eligible": [
         "ACCT-LEVELS-4-VERIFIED",
-        "AUDIT-CHAIN-RETENTION",
         "STOP-REGISTRY"
       ],
       "merge_feed": [],
@@ -3504,7 +3525,7 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 104,
+              "proj": 103,
               "target": 100,
               "used": 11,
               "day": 1,
@@ -3513,7 +3534,7 @@
             },
             "claude": {
               "verdict": "OVERBURN",
-              "proj": 132,
+              "proj": 131,
               "target": 100,
               "used": 16,
               "day": 1,
@@ -3521,7 +3542,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-13T01:22:23Z",
+          "updated": "2026-12-13T01:27:17Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3535,7 +3556,7 @@
           ]
         }
       },
-      "snapshot_id": "2957be3820cd111f"
+      "snapshot_id": "88001e826d7298a4"
     },
     "scriptgen": {
       "schema": 1,
@@ -3777,7 +3798,7 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 104,
+              "proj": 103,
               "target": 100,
               "used": 11,
               "day": 1,
@@ -3786,7 +3807,7 @@
             },
             "claude": {
               "verdict": "OVERBURN",
-              "proj": 132,
+              "proj": 131,
               "target": 100,
               "used": 16,
               "day": 1,
@@ -3794,7 +3815,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-13T01:22:23Z",
+          "updated": "2026-12-13T01:27:17Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3808,7 +3829,7 @@
           ]
         }
       },
-      "snapshot_id": "8c5f47ae4c39fbf2"
+      "snapshot_id": "83510cbea852c416"
     }
   },
   "pm": {
@@ -3836,22 +3857,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 17
+        "monitor_last_pass_min": 22
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 17
+        "monitor_last_pass_min": 22
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 17
+        "monitor_last_pass_min": 22
       }
     ]
   },
-  "snapshot_id": "929735e70dfb3a2f",
-  "published_at": "2026-12-13T01:23:43Z"
+  "snapshot_id": "d1544066f03c8430",
+  "published_at": "2026-12-13T01:29:12Z"
 }
