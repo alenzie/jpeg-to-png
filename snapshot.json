@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 185,
+        "projected": 184,
         "used": 39,
-        "at": 1797188775,
+        "at": 1797189179,
         "reset": "23:35 on 18 Dec",
         "spark": [
           [
@@ -571,8 +571,8 @@
         "mult": "20x",
         "projected": 176,
         "used": 40,
-        "at": 1797188775,
-        "reset": "Dec 18, 9pm (America/Los_Angeles)",
+        "at": 1797189179,
+        "reset": "Dec 18, 8:59pm (America/Los_Angeles)",
         "spark": [
           [
             1796587200,
@@ -1129,7 +1129,7 @@
             39.0
           ],
           [
-            22.7,
+            22.8,
             40.0
           ]
         ]
@@ -3310,13 +3310,19 @@
           ]
         }
       },
-      "snapshot_id": "94cb484ad4c1f5da"
+      "snapshot_id": "bb3c4d1c16475dbc"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "WA-HARDEN",
+            "kind": "needs-owner",
+            "raised_at": 1797189342
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3349,7 +3355,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 20,
+          "ctx_pct": 21,
           "last_commit_at": 1797188680,
           "head": "a7711c10",
           "subfence": {
@@ -3390,17 +3396,21 @@
         {
           "id": "WA-HARDEN",
           "status": "building",
-          "stage": "phase-4 review",
-          "stage_i": 5,
-          "ctx_pct": 23,
-          "last_commit_at": 1797188477,
-          "head": "785b1288",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 25,
+          "last_commit_at": 1797189175,
+          "head": "f1fbf21e",
           "subfence": {
             "done": 10,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "f1fbf21e",
+              "at": 1797189175
+            },
             {
               "sha": "785b1288",
               "at": 1797188477
@@ -3416,10 +3426,6 @@
             {
               "sha": "569bf6cf",
               "at": 1797187493
-            },
-            {
-              "sha": "c4451a32",
-              "at": 1797185689
             }
           ],
           "fences": {
@@ -3428,7 +3434,7 @@
             "build": true,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
@@ -3673,7 +3679,7 @@
           ]
         }
       },
-      "snapshot_id": "89b1ae25f46d8484"
+      "snapshot_id": "7d807d8cf9c3d4a1"
     },
     "scriptgen": {
       "schema": 1,
@@ -3946,7 +3952,7 @@
           ]
         }
       },
-      "snapshot_id": "ed8da5df6f6bb602"
+      "snapshot_id": "207340934c9c9141"
     }
   },
   "pm": {
@@ -3974,22 +3980,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 4
+        "monitor_last_pass_min": 10
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 4
+        "monitor_last_pass_min": 10
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 4
+        "monitor_last_pass_min": 10
       }
     ]
   },
-  "snapshot_id": "9c7bde06c32caa5f",
-  "published_at": "2026-12-13T19:11:06Z"
+  "snapshot_id": "6ecdf1c3836a3e3f",
+  "published_at": "2026-12-13T19:16:38Z"
 }
