@@ -1105,7 +1105,7 @@
             36.0
           ],
           [
-            21.6,
+            21.7,
             37.0
           ]
         ]
@@ -3274,19 +3274,13 @@
           ]
         }
       },
-      "snapshot_id": "87ca979c259539be"
+      "snapshot_id": "40f87dc4d6a94f23"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": true,
-        "units": [
-          {
-            "id": "HANDOFF-CORE",
-            "kind": "needs-owner",
-            "raised_at": 1797182152
-          }
-        ]
+        "active": false,
+        "units": []
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3317,9 +3311,9 @@
         {
           "id": "HANDOFF-CORE",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 79,
+          "stage": "subfencing",
+          "stage_i": 4,
+          "ctx_pct": 86,
           "last_commit_at": 1797182122,
           "head": "9c57b79e",
           "subfence": {
@@ -3355,22 +3349,26 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "WA-HARDEN",
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 22,
-          "last_commit_at": 1797181703,
-          "head": "d5213760",
+          "ctx_pct": 28,
+          "last_commit_at": 1797182499,
+          "head": "1d9b7efd",
           "subfence": {
             "done": 9,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "1d9b7efd",
+              "at": 1797182499
+            },
             {
               "sha": "d5213760",
               "at": 1797181703
@@ -3386,10 +3384,6 @@
             {
               "sha": "5e8dbecc",
               "at": 1797181203
-            },
-            {
-              "sha": "ecc5501e",
-              "at": 1797179392
             }
           ],
           "fences": {
@@ -3643,7 +3637,7 @@
           ]
         }
       },
-      "snapshot_id": "5ab6a96f2d652e6c"
+      "snapshot_id": "3970f80310993eba"
     },
     "scriptgen": {
       "schema": 1,
@@ -3916,7 +3910,7 @@
           ]
         }
       },
-      "snapshot_id": "f77486a234b7340b"
+      "snapshot_id": "d65aae4d302de545"
     }
   },
   "pm": {
@@ -3944,22 +3938,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 70
+        "monitor_last_pass_min": 75
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 70
+        "monitor_last_pass_min": 75
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 70
+        "monitor_last_pass_min": 75
       }
     ]
   },
-  "snapshot_id": "83b5c4716be873fe",
-  "published_at": "2026-12-13T17:17:00Z"
+  "snapshot_id": "08f723a1e530f4ef",
+  "published_at": "2026-12-13T17:22:23Z"
 }
