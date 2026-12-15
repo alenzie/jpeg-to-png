@@ -3214,8 +3214,14 @@
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "PHONE-STAFF-LEGS",
+            "kind": "needs-owner",
+            "raised_at": 1797357026
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3248,7 +3254,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 53,
+          "ctx_pct": 54,
           "last_commit_at": 1797356759,
           "head": "754c314c",
           "subfence": {
@@ -3289,17 +3295,25 @@
         {
           "id": "PHONE-STAFF-LEGS",
           "status": "building",
-          "stage": "subfencing",
-          "stage_i": 4,
-          "ctx_pct": 23,
-          "last_commit_at": 1797356695,
-          "head": "5b72f2cf",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 24,
+          "last_commit_at": 1797357019,
+          "head": "68d44356",
           "subfence": {
             "done": 2,
             "total": 9
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "68d44356",
+              "at": 1797357019
+            },
+            {
+              "sha": "b62861b3",
+              "at": 1797356859
+            },
             {
               "sha": "5b72f2cf",
               "at": 1797356695
@@ -3311,14 +3325,6 @@
             {
               "sha": "994de2b5",
               "at": 1797354950
-            },
-            {
-              "sha": "95eda5b2",
-              "at": 1797354842
-            },
-            {
-              "sha": "1f49c08f",
-              "at": 1797354586
             }
           ],
           "fences": {
@@ -3327,14 +3333,14 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "SERVICE-VISIT-BOOKING",
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 15,
+          "ctx_pct": 23,
           "last_commit_at": 1797356671,
           "head": "b0df30f7",
           "subfence": {
@@ -3641,7 +3647,7 @@
           ]
         }
       },
-      "snapshot_id": "d828a214553dee81"
+      "snapshot_id": "e6b86dfff9ab6a2d"
     },
     "scriptgen": {
       "schema": 1,
@@ -3942,22 +3948,22 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 204
+        "monitor_last_pass_min": 209
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 204
+        "monitor_last_pass_min": 209
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 204
+        "monitor_last_pass_min": 209
       }
     ]
   },
-  "snapshot_id": "33a91b2aeef6fb69",
-  "published_at": "2026-12-15T17:47:50Z"
+  "snapshot_id": "32cb6703e77dcaa8",
+  "published_at": "2026-12-15T17:53:11Z"
 }
