@@ -1045,7 +1045,7 @@
             66.0
           ],
           [
-            47.5,
+            47.6,
             67.0
           ]
         ]
@@ -2834,7 +2834,7 @@
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
         "monitor_alive": true,
-        "last_pass_at": 1797338897
+        "last_pass_at": 1797339409
       },
       "runstate": {
         "auto": false,
@@ -2861,7 +2861,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 22,
+          "ctx_pct": 25,
           "last_commit_at": 1797337732,
           "head": "dce92bdd",
           "subfence": {
@@ -3135,19 +3135,25 @@
           ]
         }
       },
-      "snapshot_id": "b0c516a9a189a3df"
+      "snapshot_id": "e1cf495aaeeee16e"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "SERVICE-VISIT-BOOKING",
+            "kind": "needs-owner",
+            "raised_at": 1797339388
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
         "monitor_alive": true,
-        "last_pass_at": 1797338899
+        "last_pass_at": 1797339410
       },
       "runstate": {
         "auto": false,
@@ -3174,15 +3180,19 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 10,
-          "last_commit_at": 1797338967,
-          "head": "f669eba6",
+          "ctx_pct": 13,
+          "last_commit_at": 1797339314,
+          "head": "330482b8",
           "subfence": {
             "done": 3,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "330482b8",
+              "at": 1797339314
+            },
             {
               "sha": "f669eba6",
               "at": 1797338967
@@ -3198,10 +3208,6 @@
             {
               "sha": "58a46e94",
               "at": 1797337449
-            },
-            {
-              "sha": "13672bf3",
-              "at": 1797336952
             }
           ],
           "fences": {
@@ -3217,7 +3223,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 8,
+          "ctx_pct": 16,
           "last_commit_at": 1797338984,
           "head": "34da710f",
           "subfence": {
@@ -3258,17 +3264,25 @@
         {
           "id": "SERVICE-VISIT-BOOKING",
           "status": "building",
-          "stage": "subfencing",
-          "stage_i": 4,
-          "ctx_pct": 38,
-          "last_commit_at": 1797338831,
-          "head": "482cfecf",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 39,
+          "last_commit_at": 1797339366,
+          "head": "3342e8cd",
           "subfence": {
             "done": 3,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "3342e8cd",
+              "at": 1797339366
+            },
+            {
+              "sha": "28f492c6",
+              "at": 1797339346
+            },
             {
               "sha": "482cfecf",
               "at": 1797338831
@@ -3280,14 +3294,6 @@
             {
               "sha": "16be1218",
               "at": 1797337439
-            },
-            {
-              "sha": "79dc3ae6",
-              "at": 1797337138
-            },
-            {
-              "sha": "f689f621",
-              "at": 1797336812
             }
           ],
           "fences": {
@@ -3296,7 +3302,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
@@ -3567,7 +3573,7 @@
           ]
         }
       },
-      "snapshot_id": "416c7689b559a9d3"
+      "snapshot_id": "230d065bb049fc7e"
     },
     "scriptgen": {
       "schema": 1,
@@ -3579,7 +3585,7 @@
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
         "monitor_alive": true,
-        "last_pass_at": 1797338896
+        "last_pass_at": 1797339408
       },
       "runstate": {
         "auto": false,
@@ -3840,7 +3846,7 @@
           ]
         }
       },
-      "snapshot_id": "646c2e0a7aec9f1b"
+      "snapshot_id": "7a56ea7e25002d17"
     }
   },
   "pm": {
@@ -3868,22 +3874,22 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 3
+        "monitor_last_pass_min": 0
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 3
+        "monitor_last_pass_min": 0
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 3
+        "monitor_last_pass_min": 0
       }
     ]
   },
-  "snapshot_id": "030457178a4b93e8",
-  "published_at": "2026-12-15T12:51:52Z"
+  "snapshot_id": "1df3f4c502773368",
+  "published_at": "2026-12-15T12:57:12Z"
 }
