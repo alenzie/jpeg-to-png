@@ -2791,8 +2791,14 @@
     "flowmaster": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "EVENTS-REVIEW",
+            "kind": "escalate",
+            "raised_at": 1797327963
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -2823,17 +2829,21 @@
         {
           "id": "EVENTS-REVIEW",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
-          "ctx_pct": 36,
-          "last_commit_at": 1797327619,
-          "head": "f0f0f429",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 37,
+          "last_commit_at": 1797327953,
+          "head": "de08400f",
           "subfence": {
             "done": 0,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "de08400f",
+              "at": 1797327953
+            },
             {
               "sha": "f0f0f429",
               "at": 1797327619
@@ -2849,10 +2859,6 @@
             {
               "sha": "0413f3c7",
               "at": 1797326352
-            },
-            {
-              "sha": "0e8d96c4",
-              "at": 1797325760
             }
           ],
           "fences": {
@@ -2861,7 +2867,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
@@ -3099,7 +3105,7 @@
           ]
         }
       },
-      "snapshot_id": "3ff0d8f7a2ee0ebd"
+      "snapshot_id": "f95d9f4e429e22e6"
     },
     "outbound": {
       "schema": 1,
@@ -3144,7 +3150,7 @@
           "status": "building",
           "stage": "interviewing",
           "stage_i": 2,
-          "ctx_pct": 30,
+          "ctx_pct": 13,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3166,7 +3172,7 @@
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 16,
+          "ctx_pct": 18,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3495,7 +3501,7 @@
           ]
         }
       },
-      "snapshot_id": "aa46b548db58df21"
+      "snapshot_id": "d5cf4b872e79a7f5"
     },
     "scriptgen": {
       "schema": 1,
@@ -3796,22 +3802,22 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 56
+        "monitor_last_pass_min": 61
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 56
+        "monitor_last_pass_min": 61
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 56
+        "monitor_last_pass_min": 61
       }
     ]
   },
-  "snapshot_id": "b39ca19e7e51d798",
-  "published_at": "2026-12-15T09:43:32Z"
+  "snapshot_id": "b722ac343df67002",
+  "published_at": "2026-12-15T09:48:50Z"
 }
