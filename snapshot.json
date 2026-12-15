@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 134,
-        "used": 7,
-        "at": 1797332274,
+        "projected": 151,
+        "used": 8,
+        "at": 1797332838,
         "reset": "18:11 on 21 Dec",
         "spark": [
           [
@@ -402,6 +402,10 @@
           [
             1797328800,
             108
+          ],
+          [
+            1797332400,
+            151
           ]
         ],
         "trail": [
@@ -417,9 +421,9 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": 140,
-        "used": 65,
-        "at": 1797332274,
+        "projected": 142,
+        "used": 66,
+        "at": 1797332838,
         "reset": "Dec 18, 9pm (America/Los_Angeles)",
         "spark": [
           [
@@ -821,6 +825,10 @@
           [
             1797328800,
             135
+          ],
+          [
+            1797332400,
+            142
           ]
         ],
         "trail": [
@@ -1029,8 +1037,12 @@
             59.0
           ],
           [
-            46.5,
+            46.0,
             62.0
+          ],
+          [
+            46.5,
+            66.0
           ]
         ]
       }
@@ -1910,6 +1922,10 @@
           [
             1797328811,
             5.0
+          ],
+          [
+            1797332838,
+            8.0
           ]
         ]
       },
@@ -2786,6 +2802,10 @@
           [
             1797328811,
             62.0
+          ],
+          [
+            1797332838,
+            66.0
           ]
         ]
       }
@@ -2829,7 +2849,7 @@
           "status": "building",
           "stage": "building",
           "stage_i": 3,
-          "ctx_pct": 13,
+          "ctx_pct": 15,
           "last_commit_at": 1797332250,
           "head": "d3a40180",
           "subfence": {
@@ -3072,24 +3092,24 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 134,
+              "proj": 151,
               "target": 100,
-              "used": 7,
+              "used": 8,
               "day": 1,
               "active": "C2",
               "wall": false
             },
             "claude": {
               "verdict": "OVERBURN",
-              "proj": 140,
+              "proj": 142,
               "target": 100,
-              "used": 65,
+              "used": 66,
               "day": 4,
               "active": null,
               "wall": false
             }
           },
-          "updated": "2026-12-15T11:00:11Z",
+          "updated": "2026-12-15T11:07:49Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3103,19 +3123,13 @@
           ]
         }
       },
-      "snapshot_id": "68a99aab45b3d81f"
+      "snapshot_id": "7f241da6f44492fa"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": true,
-        "units": [
-          {
-            "id": "PHONE-STAFF-LEGS",
-            "kind": "needs-owner",
-            "raised_at": 1797332074
-          }
-        ]
+        "active": false,
+        "units": []
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3146,17 +3160,25 @@
         {
           "id": "MSG12-V45-CONTINUATION",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
-          "ctx_pct": 41,
-          "last_commit_at": 1797332309,
-          "head": "800dfb68",
+          "stage": "building",
+          "stage_i": 3,
+          "ctx_pct": 11,
+          "last_commit_at": 1797332823,
+          "head": "beae50c4",
           "subfence": {
             "done": 0,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "beae50c4",
+              "at": 1797332823
+            },
+            {
+              "sha": "7879ec45",
+              "at": 1797332756
+            },
             {
               "sha": "800dfb68",
               "at": 1797332309
@@ -3168,18 +3190,10 @@
             {
               "sha": "ccf3c609",
               "at": 1797331877
-            },
-            {
-              "sha": "1dde579e",
-              "at": 1797331367
-            },
-            {
-              "sha": "54e3c101",
-              "at": 1797330848
             }
           ],
           "fences": {
-            "plan": false,
+            "plan": true,
             "synth": true,
             "build": false,
             "review": false
@@ -3189,9 +3203,9 @@
         {
           "id": "PHONE-STAFF-LEGS",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 10,
+          "stage": "building",
+          "stage_i": 3,
+          "ctx_pct": 18,
           "last_commit_at": 1797331409,
           "head": "7ccac0a1",
           "subfence": {
@@ -3227,22 +3241,26 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "SERVICE-VISIT-BOOKING",
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 22,
-          "last_commit_at": 1797332346,
-          "head": "4e4e747a",
+          "ctx_pct": 24,
+          "last_commit_at": 1797332743,
+          "head": "5649acd6",
           "subfence": {
             "done": 1,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "5649acd6",
+              "at": 1797332743
+            },
             {
               "sha": "4e4e747a",
               "at": 1797332346
@@ -3258,10 +3276,6 @@
             {
               "sha": "edfc5cf2",
               "at": 1797329981
-            },
-            {
-              "sha": "7645df3b",
-              "at": 1797329230
             }
           ],
           "fences": {
@@ -3510,24 +3524,24 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 134,
+              "proj": 151,
               "target": 100,
-              "used": 7,
+              "used": 8,
               "day": 1,
               "active": "C2",
               "wall": false
             },
             "claude": {
               "verdict": "OVERBURN",
-              "proj": 140,
+              "proj": 142,
               "target": 100,
-              "used": 65,
+              "used": 66,
               "day": 4,
               "active": null,
               "wall": false
             }
           },
-          "updated": "2026-12-15T11:00:11Z",
+          "updated": "2026-12-15T11:07:49Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3541,7 +3555,7 @@
           ]
         }
       },
-      "snapshot_id": "8ca717ece0dd6beb"
+      "snapshot_id": "323a28a8549f9750"
     },
     "scriptgen": {
       "schema": 1,
@@ -3783,24 +3797,24 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 134,
+              "proj": 151,
               "target": 100,
-              "used": 7,
+              "used": 8,
               "day": 1,
               "active": "C2",
               "wall": false
             },
             "claude": {
               "verdict": "OVERBURN",
-              "proj": 140,
+              "proj": 142,
               "target": 100,
-              "used": 65,
+              "used": 66,
               "day": 4,
               "active": null,
               "wall": false
             }
           },
-          "updated": "2026-12-15T11:00:11Z",
+          "updated": "2026-12-15T11:07:49Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3814,23 +3828,23 @@
           ]
         }
       },
-      "snapshot_id": "068a868196d6dbb5"
+      "snapshot_id": "76f8cd30fa35f3ad"
     }
   },
   "pm": {
     "attendance": {
-      "mode": "attended",
+      "mode": "unattended",
       "fleets": {
         "outbound": "attended",
         "flowmaster": "attended",
         "scriptgen": "attended"
       },
-      "updated": "2026-12-13T18:54:50Z",
-      "by": "pm-back",
+      "updated": "2026-12-15T11:05:47Z",
+      "by": "pm-owner-auto-unattended",
       "semantics": "unattended => picks STAY PARKED (page+wait), gates hold+ring ladder, governor unchanged, no auto-proxy expansion. Flip via /pm signoff | signon. Per-fleet override: fleets.<name>=attended|unattended wins over mode.",
       "note": "owner awake 2026-09-05 14:45 PDT. outbound MERGE-ERASURE resumed at parallel 1 (owner order). L2.5, no auto. fm/sg parked. Codex conservation still in force (49% used, resets Sep 11).",
-      "available": true,
-      "available_note": ""
+      "available": false,
+      "available_note": "owner asleep; /pm auto, drive in-flight to merge"
     },
     "pm_session": {
       "lock": "1908554 2026-12-15T10:59:40Z",
@@ -3842,22 +3856,22 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 1
+        "monitor_last_pass_min": 7
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 1
+        "monitor_last_pass_min": 7
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 1
+        "monitor_last_pass_min": 7
       }
     ]
   },
-  "snapshot_id": "c788a5806e65db84",
-  "published_at": "2026-12-15T11:04:13Z"
+  "snapshot_id": "6b69be9dfece35ad",
+  "published_at": "2026-12-15T11:09:44Z"
 }
