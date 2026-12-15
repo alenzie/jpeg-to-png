@@ -2791,14 +2791,8 @@
     "flowmaster": {
       "schema": 1,
       "gate_alert": {
-        "active": true,
-        "units": [
-          {
-            "id": "EVENTS-REVIEW",
-            "kind": "escalate",
-            "raised_at": 1797327963
-          }
-        ]
+        "active": false,
+        "units": []
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -2829,17 +2823,21 @@
         {
           "id": "EVENTS-REVIEW",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 37,
-          "last_commit_at": 1797327953,
-          "head": "de08400f",
+          "stage": "planning",
+          "stage_i": 1,
+          "ctx_pct": 38,
+          "last_commit_at": 1797328542,
+          "head": "86b9e541",
           "subfence": {
             "done": 0,
-            "total": 10
+            "total": 9
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "86b9e541",
+              "at": 1797328542
+            },
             {
               "sha": "de08400f",
               "at": 1797327953
@@ -2855,10 +2853,6 @@
             {
               "sha": "82fc9bc9",
               "at": 1797326919
-            },
-            {
-              "sha": "0413f3c7",
-              "at": 1797326352
             }
           ],
           "fences": {
@@ -2867,7 +2861,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         }
       ],
       "eligible": [
@@ -3091,7 +3085,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-15T09:54:06Z",
+          "updated": "2026-12-15T09:55:51Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3105,19 +3099,13 @@
           ]
         }
       },
-      "snapshot_id": "b25f7cea4231c900"
+      "snapshot_id": "cf74bb2e73645cac"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": true,
-        "units": [
-          {
-            "id": "MSG12-V45-CONTINUATION",
-            "kind": "needs-owner",
-            "raised_at": 1797323791
-          }
-        ]
+        "active": false,
+        "units": []
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3148,8 +3136,8 @@
         {
           "id": "MSG12-V45-CONTINUATION",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
+          "stage": "planning",
+          "stage_i": 1,
           "ctx_pct": 13,
           "last_commit_at": null,
           "head": null,
@@ -3165,25 +3153,46 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "PHONE-STAFF-LEGS",
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 21,
-          "last_commit_at": null,
-          "head": null,
+          "ctx_pct": 27,
+          "last_commit_at": 1797328439,
+          "head": "a3c7786b",
           "subfence": {
             "done": 0,
             "total": null
           },
           "review_rounds": [],
-          "commits": [],
+          "commits": [
+            {
+              "sha": "a3c7786b",
+              "at": 1797328439
+            },
+            {
+              "sha": "9743509b",
+              "at": 1797327455
+            },
+            {
+              "sha": "e5ccb956",
+              "at": 1797327359
+            },
+            {
+              "sha": "ab85ebf7",
+              "at": 1797327278
+            },
+            {
+              "sha": "154723aa",
+              "at": 1797323911
+            }
+          ],
           "fences": {
             "plan": false,
-            "synth": false,
+            "synth": true,
             "build": false,
             "review": false
           },
@@ -3487,7 +3496,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-15T09:53:10Z",
+          "updated": "2026-12-15T09:55:51Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3501,7 +3510,7 @@
           ]
         }
       },
-      "snapshot_id": "d6f2555edbe58267"
+      "snapshot_id": "22272c0a1bb82f2c"
     },
     "scriptgen": {
       "schema": 1,
@@ -3760,7 +3769,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-15T09:54:06Z",
+          "updated": "2026-12-15T09:55:51Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3774,7 +3783,7 @@
           ]
         }
       },
-      "snapshot_id": "dc8564672c88d039"
+      "snapshot_id": "5bff7bce660abb57"
     }
   },
   "pm": {
@@ -3802,22 +3811,22 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 66
+        "monitor_last_pass_min": 72
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 66
+        "monitor_last_pass_min": 72
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 66
+        "monitor_last_pass_min": 72
       }
     ]
   },
-  "snapshot_id": "0de3386e84693f1d",
-  "published_at": "2026-12-15T09:54:12Z"
+  "snapshot_id": "54010012f639268b",
+  "published_at": "2026-12-15T09:59:34Z"
 }
