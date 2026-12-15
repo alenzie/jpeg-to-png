@@ -1009,7 +1009,7 @@
             52.0
           ],
           [
-            44.2,
+            44.3,
             54.0
           ]
         ]
@@ -2767,8 +2767,14 @@
     "flowmaster": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "EVENTS-REVIEW",
+            "kind": "needs-owner",
+            "raised_at": 1797319375
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -2799,9 +2805,9 @@
         {
           "id": "EVENTS-REVIEW",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
-          "ctx_pct": 27,
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 33,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -2816,7 +2822,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
@@ -3054,7 +3060,7 @@
           ]
         }
       },
-      "snapshot_id": "78613ae53a451f14"
+      "snapshot_id": "dfb9bd1afbb18daa"
     },
     "outbound": {
       "schema": 1,
@@ -3352,7 +3358,7 @@
           ]
         }
       },
-      "snapshot_id": "3c7f44ba7635b796"
+      "snapshot_id": "76a59e0ba2b48ea4"
     },
     "scriptgen": {
       "schema": 1,
@@ -3625,7 +3631,7 @@
           ]
         }
       },
-      "snapshot_id": "940925ae918a95c4"
+      "snapshot_id": "b12abef47b5c98b6"
     }
   },
   "pm": {
@@ -3653,22 +3659,22 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 811
+        "monitor_last_pass_min": 816
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 811
+        "monitor_last_pass_min": 816
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 781
+        "monitor_last_pass_min": 786
       }
     ]
   },
-  "snapshot_id": "cae91b36b8b8f7fa",
-  "published_at": "2026-12-15T07:18:45Z"
+  "snapshot_id": "14d49d2ce2f9c625",
+  "published_at": "2026-12-15T07:24:06Z"
 }
