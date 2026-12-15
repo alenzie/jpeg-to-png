@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 276,
+        "projected": 253,
         "used": 22,
-        "at": 1797348961,
+        "at": 1797353298,
         "reset": "18:11 on 21 Dec",
         "spark": [
           [
@@ -410,6 +410,10 @@
           [
             1797346800,
             270
+          ],
+          [
+            1797350400,
+            253
           ]
         ],
         "trail": [
@@ -425,9 +429,9 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": 146,
+        "projected": 144,
         "used": 72,
-        "at": 1797348961,
+        "at": 1797353298,
         "reset": "Dec 18, 9pm (America/Los_Angeles)",
         "spark": [
           [
@@ -837,6 +841,10 @@
           [
             1797346800,
             147
+          ],
+          [
+            1797350400,
+            144
           ]
         ],
         "trail": [
@@ -1065,7 +1073,11 @@
             70.0
           ],
           [
-            49.8,
+            49.0,
+            72.0
+          ],
+          [
+            49.9,
             72.0
           ]
         ]
@@ -1958,6 +1970,10 @@
           [
             1797347803,
             21.0
+          ],
+          [
+            1797353298,
+            22.0
           ]
         ]
       },
@@ -2846,6 +2862,10 @@
           [
             1797347803,
             72.0
+          ],
+          [
+            1797353298,
+            72.0
           ]
         ]
       }
@@ -2855,14 +2875,8 @@
     "flowmaster": {
       "schema": 1,
       "gate_alert": {
-        "active": true,
-        "units": [
-          {
-            "id": "EVENTS-REVIEW",
-            "kind": "needs-owner",
-            "raised_at": 1797346981
-          }
-        ]
+        "active": false,
+        "units": []
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -2893,17 +2907,21 @@
         {
           "id": "EVENTS-REVIEW",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
+          "stage": "subfencing",
+          "stage_i": 4,
           "ctx_pct": 24,
-          "last_commit_at": 1797346965,
-          "head": "0f5deba2",
+          "last_commit_at": 1797353312,
+          "head": "c1b4dec7",
           "subfence": {
             "done": 8,
             "total": 9
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "c1b4dec7",
+              "at": 1797353312
+            },
             {
               "sha": "0f5deba2",
               "at": 1797346965
@@ -2919,10 +2937,6 @@
             {
               "sha": "4895c766",
               "at": 1797346378
-            },
-            {
-              "sha": "f88824e3",
-              "at": 1797346079
             }
           ],
           "fences": {
@@ -2931,7 +2945,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         }
       ],
       "eligible": [
@@ -3169,29 +3183,13 @@
           ]
         }
       },
-      "snapshot_id": "7a63505ed59ed04f"
+      "snapshot_id": "727387fd027be7d4"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": true,
-        "units": [
-          {
-            "id": "MSG12-V45-CONTINUATION",
-            "kind": "needs-owner",
-            "raised_at": 1797349550
-          },
-          {
-            "id": "PHONE-STAFF-LEGS",
-            "kind": "needs-owner",
-            "raised_at": 1797347272
-          },
-          {
-            "id": "SERVICE-VISIT-BOOKING",
-            "kind": "needs-owner",
-            "raised_at": 1797349667
-          }
-        ]
+        "active": false,
+        "units": []
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3222,8 +3220,8 @@
         {
           "id": "MSG12-V45-CONTINUATION",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
+          "stage": "subfencing",
+          "stage_i": 4,
           "ctx_pct": 29,
           "last_commit_at": 1797349544,
           "head": "8fe7c56f",
@@ -3260,14 +3258,14 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "PHONE-STAFF-LEGS",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 83,
+          "stage": "subfencing",
+          "stage_i": 4,
+          "ctx_pct": 84,
           "last_commit_at": 1797347326,
           "head": "e07a7449",
           "subfence": {
@@ -3303,22 +3301,26 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "SERVICE-VISIT-BOOKING",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
+          "stage": "subfencing",
+          "stage_i": 4,
           "ctx_pct": 29,
-          "last_commit_at": 1797349649,
-          "head": "50e42dd1",
+          "last_commit_at": 1797353311,
+          "head": "f4b9ffcf",
           "subfence": {
             "done": 8,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "f4b9ffcf",
+              "at": 1797353311
+            },
             {
               "sha": "50e42dd1",
               "at": 1797349649
@@ -3334,10 +3336,6 @@
             {
               "sha": "cc80d24a",
               "at": 1797348933
-            },
-            {
-              "sha": "3a91ba56",
-              "at": 1797348757
             }
           ],
           "fences": {
@@ -3346,7 +3344,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         }
       ],
       "eligible": [
@@ -3617,7 +3615,7 @@
           ]
         }
       },
-      "snapshot_id": "807596ea4c6d552b"
+      "snapshot_id": "e816ab77d8e1d019"
     },
     "scriptgen": {
       "schema": 1,
@@ -3890,7 +3888,7 @@
           ]
         }
       },
-      "snapshot_id": "bea237b3662e1080"
+      "snapshot_id": "82dacc27f313c13c"
     }
   },
   "pm": {
@@ -3909,7 +3907,7 @@
       "available_note": "owner asleep; /pm auto, drive in-flight to merge"
     },
     "pm_session": {
-      "lock": "175013 2026-12-15T14:47:08Z",
+      "lock": "898368 2026-12-15T16:47:13Z",
       "fresh": true
     },
     "sterling_up": true,
@@ -3918,22 +3916,22 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 139
+        "monitor_last_pass_min": 145
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 139
+        "monitor_last_pass_min": 145
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 139
+        "monitor_last_pass_min": 145
       }
     ]
   },
-  "snapshot_id": "48534e571a8134d6",
-  "published_at": "2026-12-15T16:43:24Z"
+  "snapshot_id": "2a4c4239b1a3931d",
+  "published_at": "2026-12-15T16:48:47Z"
 }
