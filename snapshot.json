@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 300,
-        "used": 34,
-        "at": 1797369171,
+        "projected": 289,
+        "used": 36,
+        "at": 1797375996,
         "reset": "18:11 on 21 Dec",
         "spark": [
           [
@@ -418,11 +418,15 @@
           [
             1797368400,
             293
+          ],
+          [
+            1797375600,
+            289
           ]
         ],
         "trail": [
           [
-            12.4,
+            12.5,
             0.0
           ]
         ]
@@ -433,10 +437,10 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": 145,
+        "projected": 142,
         "used": 76,
-        "at": 1797369171,
-        "reset": "Dec 18, 8:59pm (America/Los_Angeles)",
+        "at": 1797375996,
+        "reset": "Dec 18, 9pm (America/Los_Angeles)",
         "spark": [
           [
             1796774400,
@@ -853,6 +857,10 @@
           [
             1797368400,
             145
+          ],
+          [
+            1797375600,
+            142
           ]
         ],
         "trail": [
@@ -1105,7 +1113,11 @@
             75.0
           ],
           [
-            53.6,
+            52.0,
+            76.0
+          ],
+          [
+            53.7,
             76.0
           ]
         ]
@@ -2010,6 +2022,10 @@
           [
             1797368816,
             33.0
+          ],
+          [
+            1797375996,
+            36.0
           ]
         ]
       },
@@ -2910,6 +2926,10 @@
           [
             1797368816,
             76.0
+          ],
+          [
+            1797375996,
+            76.0
           ]
         ]
       }
@@ -2925,8 +2945,8 @@
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": false,
-        "last_pass_at": 1797368154
+        "monitor_alive": true,
+        "last_pass_at": 1797375905
       },
       "runstate": {
         "auto": false,
@@ -2944,7 +2964,7 @@
           "up": true
         },
         "monitor": {
-          "up": false
+          "up": true
         }
       },
       "units": [],
@@ -3184,30 +3204,19 @@
           ]
         }
       },
-      "snapshot_id": "8748ca0486fe630e"
+      "snapshot_id": "9ae09f604ece3c92"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": true,
-        "units": [
-          {
-            "id": "MSG12-V45-CONTINUATION",
-            "kind": "escalate",
-            "raised_at": 1797369550
-          },
-          {
-            "id": "PHONE-STAFF-LEGS",
-            "kind": "needs-owner",
-            "raised_at": 1797369491
-          }
-        ]
+        "active": false,
+        "units": []
       },
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": false,
-        "last_pass_at": 1797368156
+        "monitor_alive": true,
+        "last_pass_at": 1797375908
       },
       "runstate": {
         "auto": false,
@@ -3225,24 +3234,28 @@
           "up": false
         },
         "monitor": {
-          "up": false
+          "up": true
         }
       },
       "units": [
         {
           "id": "MSG12-V45-CONTINUATION",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 24,
-          "last_commit_at": 1797369526,
-          "head": "44b5af95",
+          "stage": "phase-4 review",
+          "stage_i": 5,
+          "ctx_pct": 25,
+          "last_commit_at": 1797376190,
+          "head": "262ee367",
           "subfence": {
             "done": 9,
             "total": 9
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "262ee367",
+              "at": 1797376190
+            },
             {
               "sha": "44b5af95",
               "at": 1797369526
@@ -3258,10 +3271,6 @@
             {
               "sha": "85c32d0c",
               "at": 1797369093
-            },
-            {
-              "sha": "7f439fb2",
-              "at": 1797368782
             }
           ],
           "fences": {
@@ -3270,22 +3279,26 @@
             "build": true,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "PHONE-STAFF-LEGS",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 12,
-          "last_commit_at": 1797369485,
-          "head": "289a5fdd",
+          "stage": "subfencing",
+          "stage_i": 4,
+          "ctx_pct": 19,
+          "last_commit_at": 1797375944,
+          "head": "be800986",
           "subfence": {
             "done": 5,
             "total": 9
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "be800986",
+              "at": 1797375944
+            },
             {
               "sha": "289a5fdd",
               "at": 1797369485
@@ -3301,10 +3314,6 @@
             {
               "sha": "983ce7e3",
               "at": 1797369135
-            },
-            {
-              "sha": "f61ec286",
-              "at": 1797369055
             }
           ],
           "fences": {
@@ -3313,7 +3322,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         }
       ],
       "eligible": [
@@ -3591,7 +3600,7 @@
           ]
         }
       },
-      "snapshot_id": "11e960a107fe0f14"
+      "snapshot_id": "751e6d0354c05fdd"
     },
     "scriptgen": {
       "schema": 1,
@@ -3864,7 +3873,7 @@
           ]
         }
       },
-      "snapshot_id": "ac9605e77dacfa49"
+      "snapshot_id": "3a049cc9e9f875a2"
     }
   },
   "pm": {
@@ -3883,8 +3892,8 @@
       "available_note": "owner back"
     },
     "pm_session": {
-      "lock": "1897017 2026-12-15T18:47:06Z",
-      "fresh": false
+      "lock": "3490163 2026-12-15T23:06:16Z",
+      "fresh": true
     },
     "sterling_up": true,
     "fleets": [
@@ -3892,22 +3901,22 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 0
+        "monitor_last_pass_min": 5
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 0
+        "monitor_last_pass_min": 5
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 0
+        "monitor_last_pass_min": 5
       }
     ]
   },
-  "snapshot_id": "22f47f1f4ded3131",
-  "published_at": "2026-12-15T23:05:09Z"
+  "snapshot_id": "591f8821a9b9bcbb",
+  "published_at": "2026-12-15T23:10:29Z"
 }
