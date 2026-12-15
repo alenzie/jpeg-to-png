@@ -8,7 +8,7 @@
         "tier": "Pro",
         "projected": 0,
         "used": 0,
-        "at": 1797318894,
+        "at": 1797321901,
         "reset": "18:11 on 21 Dec",
         "spark": [
           [
@@ -398,6 +398,10 @@
           [
             1797318000,
             0
+          ],
+          [
+            1797321600,
+            0
           ]
         ],
         "trail": [
@@ -413,10 +417,10 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": 124,
+        "projected": 123,
         "used": 55,
-        "at": 1797318894,
-        "reset": "Dec 18, 9pm (America/Los_Angeles)",
+        "at": 1797321901,
+        "reset": "Dec 18, 8:59pm (America/Los_Angeles)",
         "spark": [
           [
             1796716800,
@@ -813,6 +817,10 @@
           [
             1797318000,
             123
+          ],
+          [
+            1797321600,
+            123
           ]
         ],
         "trail": [
@@ -1009,8 +1017,12 @@
             52.0
           ],
           [
-            44.7,
+            44.0,
             54.0
+          ],
+          [
+            44.7,
+            55.0
           ]
         ]
       }
@@ -1886,6 +1898,10 @@
           [
             1797318011,
             0.0
+          ],
+          [
+            1797321901,
+            0.0
           ]
         ]
       },
@@ -2758,6 +2774,10 @@
           [
             1797318011,
             54.0
+          ],
+          [
+            1797321901,
+            55.0
           ]
         ]
       }
@@ -2779,8 +2799,8 @@
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": false,
-        "last_pass_at": 1797270448
+        "monitor_alive": true,
+        "last_pass_at": 1797321972
       },
       "runstate": {
         "auto": false,
@@ -2798,7 +2818,7 @@
           "up": true
         },
         "monitor": {
-          "up": false
+          "up": true
         }
       },
       "units": [
@@ -3038,7 +3058,7 @@
             },
             "claude": {
               "verdict": "OVERBURN",
-              "proj": 124,
+              "proj": 123,
               "target": 100,
               "used": 55,
               "day": 4,
@@ -3046,7 +3066,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-15T07:14:54Z",
+          "updated": "2026-12-15T08:06:01Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3060,7 +3080,7 @@
           ]
         }
       },
-      "snapshot_id": "41e40e261c2b9cbd"
+      "snapshot_id": "69cba057b4c1ab88"
     },
     "outbound": {
       "schema": 1,
@@ -3071,12 +3091,12 @@
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": false,
-        "last_pass_at": 1797270448
+        "monitor_alive": true,
+        "last_pass_at": 1797321974
       },
       "runstate": {
         "auto": false,
-        "parallel": 1,
+        "parallel": 3,
         "pickconfirm": true
       },
       "daemons": {
@@ -3090,15 +3110,89 @@
           "up": false
         },
         "monitor": {
-          "up": false
+          "up": true
         }
       },
-      "units": [],
+      "units": [
+        {
+          "id": "MSG12-V45-CONTINUATION",
+          "status": "proposed",
+          "stage": "planning",
+          "stage_i": 1,
+          "ctx_pct": 0,
+          "last_commit_at": null,
+          "head": null,
+          "subfence": {
+            "done": 0,
+            "total": null
+          },
+          "review_rounds": [],
+          "commits": [],
+          "fences": {
+            "plan": false,
+            "synth": false,
+            "build": false,
+            "review": false
+          },
+          "gate_open": false
+        },
+        {
+          "id": "PHONE-STAFF-LEGS",
+          "status": "proposed",
+          "stage": "planning",
+          "stage_i": 1,
+          "ctx_pct": 0,
+          "last_commit_at": null,
+          "head": null,
+          "subfence": {
+            "done": 0,
+            "total": null
+          },
+          "review_rounds": [],
+          "commits": [],
+          "fences": {
+            "plan": false,
+            "synth": false,
+            "build": false,
+            "review": false
+          },
+          "gate_open": false
+        },
+        {
+          "id": "SERVICE-VISIT-BOOKING",
+          "status": "proposed",
+          "stage": "planning",
+          "stage_i": 1,
+          "ctx_pct": 0,
+          "last_commit_at": null,
+          "head": null,
+          "subfence": {
+            "done": 0,
+            "total": null
+          },
+          "review_rounds": [],
+          "commits": [],
+          "fences": {
+            "plan": false,
+            "synth": false,
+            "build": false,
+            "review": false
+          },
+          "gate_open": false
+        }
+      ],
       "eligible": [
+        "SERVICE-VISIT-BOOKING",
+        "CALL-REVIEW",
+        "VOICE-SPANISH",
+        "PHONE-STAFF-LEGS",
         "ACCT-LEVELS-4-VERIFIED",
         "STOP-REGISTRY",
+        "INBOX-TEAM",
+        "MSG12-V45-CONTINUATION",
         "STAFF-TEXT",
-        "CONTACT-CLAIM"
+        "CONTACT-CLAIM",
+        "CONTACT-FIELDS"
       ],
       "merge_feed": [
         {
@@ -3336,7 +3430,7 @@
             },
             "claude": {
               "verdict": "OVERBURN",
-              "proj": 124,
+              "proj": 123,
               "target": 100,
               "used": 55,
               "day": 4,
@@ -3344,7 +3438,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-15T07:14:54Z",
+          "updated": "2026-12-15T08:06:01Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3358,7 +3452,7 @@
           ]
         }
       },
-      "snapshot_id": "fcf7d1a76dccf469"
+      "snapshot_id": "fa62ab4b85cbdc13"
     },
     "scriptgen": {
       "schema": 1,
@@ -3369,8 +3463,8 @@
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": false,
-        "last_pass_at": 1797272248
+        "monitor_alive": true,
+        "last_pass_at": 1797321971
       },
       "runstate": {
         "auto": false,
@@ -3388,7 +3482,7 @@
           "up": false
         },
         "monitor": {
-          "up": false
+          "up": true
         }
       },
       "units": [],
@@ -3609,7 +3703,7 @@
             },
             "claude": {
               "verdict": "OVERBURN",
-              "proj": 124,
+              "proj": 123,
               "target": 100,
               "used": 55,
               "day": 4,
@@ -3617,7 +3711,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-15T07:14:54Z",
+          "updated": "2026-12-15T08:06:01Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3631,7 +3725,7 @@
           ]
         }
       },
-      "snapshot_id": "9cbcc48034aa2eec"
+      "snapshot_id": "e09a3aae299fc3c9"
     }
   },
   "pm": {
@@ -3650,8 +3744,8 @@
       "available_note": ""
     },
     "pm_session": {
-      "lock": "",
-      "fresh": false
+      "lock": "398971 2026-12-15T08:06:05Z",
+      "fresh": true
     },
     "sterling_up": true,
     "fleets": [
@@ -3659,22 +3753,22 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 853
+        "monitor_last_pass_min": 0
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 853
+        "monitor_last_pass_min": 0
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 823
+        "monitor_last_pass_min": 0
       }
     ]
   },
-  "snapshot_id": "d5a1a5833449e331",
-  "published_at": "2026-12-15T08:01:25Z"
+  "snapshot_id": "65804c51f214e3e8",
+  "published_at": "2026-12-15T08:06:48Z"
 }
