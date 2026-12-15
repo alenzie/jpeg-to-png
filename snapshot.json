@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 69,
+        "projected": 68,
         "used": 3,
-        "at": 1797326943,
+        "at": 1797327351,
         "reset": "18:11 on 21 Dec",
         "spark": [
           [
@@ -419,7 +419,7 @@
         "mult": "20x",
         "projected": 134,
         "used": 61,
-        "at": 1797326943,
+        "at": 1797327351,
         "reset": "Dec 18, 9pm (America/Los_Angeles)",
         "spark": [
           [
@@ -2825,15 +2825,19 @@
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 33,
-          "last_commit_at": 1797326919,
-          "head": "82fc9bc9",
+          "ctx_pct": 35,
+          "last_commit_at": 1797327330,
+          "head": "69823b7d",
           "subfence": {
             "done": 0,
             "total": null
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "69823b7d",
+              "at": 1797327330
+            },
             {
               "sha": "82fc9bc9",
               "at": 1797326919
@@ -2849,10 +2853,6 @@
             {
               "sha": "1770e71b",
               "at": 1797325687
-            },
-            {
-              "sha": "ef6f027a",
-              "at": 1797324401
             }
           ],
           "fences": {
@@ -3068,7 +3068,7 @@
           "pools": {
             "codex": {
               "verdict": "UNDERBURN",
-              "proj": 69,
+              "proj": 68,
               "target": 100,
               "used": 3,
               "day": 1,
@@ -3085,7 +3085,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-15T09:29:04Z",
+          "updated": "2026-12-15T09:35:52Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3099,7 +3099,7 @@
           ]
         }
       },
-      "snapshot_id": "e6eab6ff7259e5cc"
+      "snapshot_id": "4f3d0d72cc575f11"
     },
     "outbound": {
       "schema": 1,
@@ -3110,11 +3110,6 @@
             "id": "MSG12-V45-CONTINUATION",
             "kind": "needs-owner",
             "raised_at": 1797323791
-          },
-          {
-            "id": "PHONE-STAFF-LEGS",
-            "kind": "needs-owner",
-            "raised_at": 1797323911
           }
         ]
       },
@@ -3169,9 +3164,9 @@
         {
           "id": "PHONE-STAFF-LEGS",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 32,
+          "stage": "planning",
+          "stage_i": 1,
+          "ctx_pct": 16,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3186,25 +3181,46 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "SERVICE-VISIT-BOOKING",
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 43,
-          "last_commit_at": null,
-          "head": null,
+          "ctx_pct": 16,
+          "last_commit_at": 1797327242,
+          "head": "06179059",
           "subfence": {
             "done": 0,
             "total": null
           },
           "review_rounds": [],
-          "commits": [],
+          "commits": [
+            {
+              "sha": "06179059",
+              "at": 1797327242
+            },
+            {
+              "sha": "91a37b5f",
+              "at": 1797327144
+            },
+            {
+              "sha": "06111ad9",
+              "at": 1797326472
+            },
+            {
+              "sha": "e4c4ab7a",
+              "at": 1797325909
+            },
+            {
+              "sha": "ff3b2b9a",
+              "at": 1797325840
+            }
+          ],
           "fences": {
             "plan": false,
-            "synth": false,
+            "synth": true,
             "build": false,
             "review": false
           },
@@ -3448,7 +3464,7 @@
           "pools": {
             "codex": {
               "verdict": "UNDERBURN",
-              "proj": 69,
+              "proj": 68,
               "target": 100,
               "used": 3,
               "day": 1,
@@ -3465,7 +3481,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-15T09:29:04Z",
+          "updated": "2026-12-15T09:35:52Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3479,7 +3495,7 @@
           ]
         }
       },
-      "snapshot_id": "f06f441da846339b"
+      "snapshot_id": "603f714dae48af50"
     },
     "scriptgen": {
       "schema": 1,
@@ -3721,7 +3737,7 @@
           "pools": {
             "codex": {
               "verdict": "UNDERBURN",
-              "proj": 69,
+              "proj": 68,
               "target": 100,
               "used": 3,
               "day": 1,
@@ -3738,7 +3754,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-15T09:29:04Z",
+          "updated": "2026-12-15T09:35:52Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3752,7 +3768,7 @@
           ]
         }
       },
-      "snapshot_id": "f6758e4baab9b139"
+      "snapshot_id": "f159fb49a43cc509"
     }
   },
   "pm": {
@@ -3780,22 +3796,22 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 45
+        "monitor_last_pass_min": 50
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 45
+        "monitor_last_pass_min": 50
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 45
+        "monitor_last_pass_min": 50
       }
     ]
   },
-  "snapshot_id": "0a39a501245edeef",
-  "published_at": "2026-12-15T09:32:42Z"
+  "snapshot_id": "a1e64a1bc1584deb",
+  "published_at": "2026-12-15T09:38:06Z"
 }
