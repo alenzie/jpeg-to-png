@@ -430,7 +430,7 @@
         ],
         "trail": [
           [
-            10.9,
+            11.0,
             0.0
           ]
         ]
@@ -3212,13 +3212,19 @@
           ]
         }
       },
-      "snapshot_id": "818146f7ebbff58e"
+      "snapshot_id": "ee8f7826f7ac77fa"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "PHONE-STAFF-LEGS",
+            "kind": "needs-owner",
+            "raised_at": 1797366631
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3251,15 +3257,19 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 36,
-          "last_commit_at": 1797366220,
-          "head": "c65cb957",
+          "ctx_pct": 38,
+          "last_commit_at": 1797366868,
+          "head": "71cc92c0",
           "subfence": {
             "done": 9,
             "total": 9
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "71cc92c0",
+              "at": 1797366868
+            },
             {
               "sha": "c65cb957",
               "at": 1797366220
@@ -3275,16 +3285,12 @@
             {
               "sha": "bf21fc97",
               "at": 1797365401
-            },
-            {
-              "sha": "8eda7b72",
-              "at": 1797365383
             }
           ],
           "fences": {
             "plan": true,
             "synth": true,
-            "build": false,
+            "build": true,
             "review": false
           },
           "gate_open": false
@@ -3292,17 +3298,21 @@
         {
           "id": "PHONE-STAFF-LEGS",
           "status": "building",
-          "stage": "subfencing",
-          "stage_i": 4,
-          "ctx_pct": 26,
-          "last_commit_at": 1797365488,
-          "head": "e7b0023d",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 27,
+          "last_commit_at": 1797366614,
+          "head": "56d3c4f6",
           "subfence": {
             "done": 4,
             "total": 9
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "56d3c4f6",
+              "at": 1797366614
+            },
             {
               "sha": "e7b0023d",
               "at": 1797365488
@@ -3318,10 +3328,6 @@
             {
               "sha": "06d61aab",
               "at": 1797364733
-            },
-            {
-              "sha": "3764d473",
-              "at": 1797364587
             }
           ],
           "fences": {
@@ -3330,7 +3336,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
@@ -3608,7 +3614,7 @@
           ]
         }
       },
-      "snapshot_id": "f30c6c307e9c64fe"
+      "snapshot_id": "d6208a98ad3549c7"
     },
     "scriptgen": {
       "schema": 1,
@@ -3881,7 +3887,7 @@
           ]
         }
       },
-      "snapshot_id": "d5e245ac498973b4"
+      "snapshot_id": "1c05e3e24b39e065"
     }
   },
   "pm": {
@@ -3909,22 +3915,22 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 3
+        "monitor_last_pass_min": 9
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 3
+        "monitor_last_pass_min": 9
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 3
+        "monitor_last_pass_min": 9
       }
     ]
   },
-  "snapshot_id": "0934b618d2566eb9",
-  "published_at": "2026-12-15T20:29:47Z"
+  "snapshot_id": "b2fee4b84c0054ce",
+  "published_at": "2026-12-15T20:35:09Z"
 }
