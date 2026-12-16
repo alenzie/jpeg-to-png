@@ -6,15 +6,11 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 262,
-        "used": 50,
-        "at": 1797416245,
+        "projected": 265,
+        "used": 51,
+        "at": 1797416920,
         "reset": "18:11 on 21 Dec",
         "spark": [
-          [
-            1796810400,
-            116
-          ],
           [
             1796814000,
             115
@@ -435,13 +431,9 @@
         "mult": "20x",
         "projected": 141,
         "used": 85,
-        "at": 1797416245,
+        "at": 1797416920,
         "reset": "Dec 18, 8:59pm (America/Los_Angeles)",
         "spark": [
-          [
-            1796810400,
-            119
-          ],
           [
             1796814000,
             118
@@ -1636,10 +1628,6 @@
             66.0
           ],
           [
-            1796812005,
-            67.0
-          ],
-          [
             1796815609,
             67.0
           ],
@@ -2544,10 +2532,6 @@
             68.0
           ],
           [
-            1796812005,
-            72.0
-          ],
-          [
             1796815609,
             72.0
           ],
@@ -3227,9 +3211,9 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 262,
+              "proj": 265,
               "target": 100,
-              "used": 50,
+              "used": 51,
               "day": 2,
               "active": "C2",
               "wall": false
@@ -3244,7 +3228,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-16T10:21:06Z",
+          "updated": "2026-12-16T10:29:04Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3258,7 +3242,7 @@
           ]
         }
       },
-      "snapshot_id": "ba1e9ad603cd52e4"
+      "snapshot_id": "83525cdea74549e6"
     },
     "outbound": {
       "schema": 1,
@@ -3274,6 +3258,11 @@
             "id": "STOP-REGISTRY",
             "kind": "needs-owner",
             "raised_at": 1797415649
+          },
+          {
+            "id": "VISIT-LOGISTICS",
+            "kind": "needs-owner",
+            "raised_at": 1797416664
           }
         ]
       },
@@ -3308,18 +3297,39 @@
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 37,
-          "last_commit_at": null,
-          "head": null,
+          "ctx_pct": 43,
+          "last_commit_at": 1797416868,
+          "head": "40cb3981",
           "subfence": {
             "done": 0,
             "total": null
           },
           "review_rounds": [],
-          "commits": [],
+          "commits": [
+            {
+              "sha": "40cb3981",
+              "at": 1797416868
+            },
+            {
+              "sha": "ce52621b",
+              "at": 1797416856
+            },
+            {
+              "sha": "f333ac75",
+              "at": 1797416762
+            },
+            {
+              "sha": "d954847e",
+              "at": 1797416399
+            },
+            {
+              "sha": "b63a5ac4",
+              "at": 1797415507
+            }
+          ],
           "fences": {
             "plan": false,
-            "synth": false,
+            "synth": true,
             "build": false,
             "review": false
           },
@@ -3414,9 +3424,9 @@
         {
           "id": "VISIT-LOGISTICS",
           "status": "building",
-          "stage": "building",
-          "stage_i": 3,
-          "ctx_pct": 10,
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 11,
           "last_commit_at": 1797416439,
           "head": "9d3a0bd5",
           "subfence": {
@@ -3452,7 +3462,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
@@ -3704,9 +3714,9 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 262,
+              "proj": 265,
               "target": 100,
-              "used": 50,
+              "used": 51,
               "day": 2,
               "active": "C2",
               "wall": false
@@ -3721,7 +3731,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-16T10:21:06Z",
+          "updated": "2026-12-16T10:29:04Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3735,7 +3745,7 @@
           ]
         }
       },
-      "snapshot_id": "b6281b5b2ce6b2db"
+      "snapshot_id": "103f0d8a2ff8d929"
     },
     "scriptgen": {
       "schema": 1,
@@ -3977,9 +3987,9 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 262,
+              "proj": 265,
               "target": 100,
-              "used": 50,
+              "used": 51,
               "day": 2,
               "active": "C2",
               "wall": false
@@ -3994,7 +4004,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-16T10:21:06Z",
+          "updated": "2026-12-16T10:29:04Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -4008,7 +4018,7 @@
           ]
         }
       },
-      "snapshot_id": "28da31136f6c91b1"
+      "snapshot_id": "37aaf5a98fa6cee6"
     }
   },
   "pm": {
@@ -4036,22 +4046,22 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 70
+        "monitor_last_pass_min": 75
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 70
+        "monitor_last_pass_min": 75
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 70
+        "monitor_last_pass_min": 75
       }
     ]
   },
-  "snapshot_id": "918837fcddee109e",
-  "published_at": "2026-12-16T10:23:53Z"
+  "snapshot_id": "574db49693022dca",
+  "published_at": "2026-12-16T10:29:19Z"
 }
