@@ -2943,8 +2943,14 @@
     "flowmaster": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "FM-BACKLOG-PACK",
+            "kind": "needs-owner",
+            "raised_at": 1797411960
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -2975,9 +2981,9 @@
         {
           "id": "FM-BACKLOG-PACK",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
-          "ctx_pct": 24,
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 26,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -2992,7 +2998,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [],
@@ -3228,7 +3234,7 @@
           ]
         }
       },
-      "snapshot_id": "8a14eb855e7bad85"
+      "snapshot_id": "b8e37bffb921e7ee"
     },
     "outbound": {
       "schema": 1,
@@ -3974,22 +3980,22 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 141
+        "monitor_last_pass_min": 146
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 141
+        "monitor_last_pass_min": 146
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 141
+        "monitor_last_pass_min": 146
       }
     ]
   },
-  "snapshot_id": "82168d1144196776",
-  "published_at": "2026-12-16T09:03:09Z"
+  "snapshot_id": "d9816d0ce32f60ed",
+  "published_at": "2026-12-16T09:08:29Z"
 }
