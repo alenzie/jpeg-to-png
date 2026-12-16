@@ -418,7 +418,7 @@
         ],
         "trail": [
           [
-            20.4,
+            20.5,
             0.0
           ]
         ]
@@ -2967,13 +2967,19 @@
     "flowmaster": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "FM-BACKLOG-PACK",
+            "kind": "escalate",
+            "raised_at": 1797424072
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": true,
+        "monitor_alive": false,
         "last_pass_at": 1797422085
       },
       "runstate": {
@@ -2992,16 +2998,16 @@
           "up": true
         },
         "monitor": {
-          "up": true
+          "up": false
         }
       },
       "units": [
         {
           "id": "FM-BACKLOG-PACK",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
-          "ctx_pct": 44,
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 45,
           "last_commit_at": 1797424057,
           "head": "b0a70613",
           "subfence": {
@@ -3037,7 +3043,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [],
@@ -3273,7 +3279,7 @@
           ]
         }
       },
-      "snapshot_id": "7f1bc9e95353ab1a"
+      "snapshot_id": "2c52ab3b182a31cd"
     },
     "outbound": {
       "schema": 1,
@@ -3290,7 +3296,7 @@
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": true,
+        "monitor_alive": false,
         "last_pass_at": 1797422086
       },
       "runstate": {
@@ -3309,7 +3315,7 @@
           "up": false
         },
         "monitor": {
-          "up": true
+          "up": false
         }
       },
       "units": [
@@ -3358,37 +3364,37 @@
         },
         {
           "id": "PHONE-STAFF-LEGS",
-          "status": "building",
-          "stage": "merge+cleanup",
-          "stage_i": 6,
-          "ctx_pct": 17,
-          "last_commit_at": 1797422161,
-          "head": "24397e43",
+          "status": "done",
+          "stage": "done",
+          "stage_i": 7,
+          "ctx_pct": 18,
+          "last_commit_at": 1797077229,
+          "head": "5a191d34",
           "subfence": {
             "done": 9,
-            "total": 9
+            "total": null
           },
           "review_rounds": [],
           "commits": [
             {
-              "sha": "24397e43",
-              "at": 1797422161
+              "sha": "5a191d34",
+              "at": 1797077229
             },
             {
-              "sha": "8f375d5b",
-              "at": 1797414152
+              "sha": "0015a6ae",
+              "at": 1797076947
             },
             {
-              "sha": "3277a966",
-              "at": 1797413828
+              "sha": "3fc66608",
+              "at": 1797076390
             },
             {
-              "sha": "de49ec26",
-              "at": 1797413824
+              "sha": "aaefed90",
+              "at": 1797074348
             },
             {
-              "sha": "890f39a3",
-              "at": 1797413807
+              "sha": "67312c62",
+              "at": 1796977409
             }
           ],
           "fences": {
@@ -3490,6 +3496,8 @@
         "VISIT-REMINDERS",
         "CALL-REVIEW",
         "VOICE-SPANISH",
+        "PHONE-APP-CALLING",
+        "PHONE-LINE-CONTROLS",
         "ACCT-LEVELS-4-VERIFIED",
         "STAFF-TEXT",
         "TEXT-EXTRAS",
@@ -3766,7 +3774,7 @@
           ]
         }
       },
-      "snapshot_id": "f06deecfd52d1382"
+      "snapshot_id": "589dae79c8890490"
     },
     "scriptgen": {
       "schema": 1,
@@ -3777,7 +3785,7 @@
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": true,
+        "monitor_alive": false,
         "last_pass_at": 1797422083
       },
       "runstate": {
@@ -3796,7 +3804,7 @@
           "up": false
         },
         "monitor": {
-          "up": true
+          "up": false
         }
       },
       "units": [],
@@ -4039,7 +4047,7 @@
           ]
         }
       },
-      "snapshot_id": "64673ee9c22dd2b6"
+      "snapshot_id": "7c9f74b0bddd4cdb"
     }
   },
   "pm": {
@@ -4067,22 +4075,22 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 33
+        "monitor_last_pass_min": 38
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 33
+        "monitor_last_pass_min": 38
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 33
+        "monitor_last_pass_min": 38
       }
     ]
   },
-  "snapshot_id": "d22e993462d7c7ab",
-  "published_at": "2026-12-16T12:27:55Z"
+  "snapshot_id": "6fa654753689d65f",
+  "published_at": "2026-12-16T12:33:25Z"
 }
