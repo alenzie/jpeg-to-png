@@ -2925,7 +2925,7 @@
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": true,
+        "monitor_alive": false,
         "last_pass_at": 1797403323
       },
       "runstate": {
@@ -2944,7 +2944,7 @@
           "up": true
         },
         "monitor": {
-          "up": true
+          "up": false
         }
       },
       "units": [],
@@ -3184,18 +3184,24 @@
           ]
         }
       },
-      "snapshot_id": "1a07cedc67ecee11"
+      "snapshot_id": "872a487475a4cab8"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "STOP-REGISTRY",
+            "kind": "needs-owner",
+            "raised_at": 1797405440
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": true,
+        "monitor_alive": false,
         "last_pass_at": 1797403324
       },
       "runstate": {
@@ -3214,7 +3220,7 @@
           "up": false
         },
         "monitor": {
-          "up": true
+          "up": false
         }
       },
       "units": [
@@ -3223,15 +3229,19 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 59,
-          "last_commit_at": 1797404519,
-          "head": "afadaf02",
+          "ctx_pct": 60,
+          "last_commit_at": 1797405542,
+          "head": "3e289d75",
           "subfence": {
             "done": 9,
             "total": 9
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "3e289d75",
+              "at": 1797405542
+            },
             {
               "sha": "afadaf02",
               "at": 1797404519
@@ -3247,10 +3257,6 @@
             {
               "sha": "6354ab6b",
               "at": 1797403400
-            },
-            {
-              "sha": "67f563be",
-              "at": 1797403246
             }
           ],
           "fences": {
@@ -3264,9 +3270,9 @@
         {
           "id": "STOP-REGISTRY",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
-          "ctx_pct": 29,
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 31,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3281,7 +3287,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
@@ -3567,7 +3573,7 @@
           ]
         }
       },
-      "snapshot_id": "2aaab3c9d48c13a8"
+      "snapshot_id": "a044eadf0002cdd1"
     },
     "scriptgen": {
       "schema": 1,
@@ -3578,7 +3584,7 @@
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": true,
+        "monitor_alive": false,
         "last_pass_at": 1797403322
       },
       "runstate": {
@@ -3597,7 +3603,7 @@
           "up": false
         },
         "monitor": {
-          "up": true
+          "up": false
         }
       },
       "units": [],
@@ -3840,7 +3846,7 @@
           ]
         }
       },
-      "snapshot_id": "26d3aa35a755bed9"
+      "snapshot_id": "1faef6d124ae18bf"
     }
   },
   "pm": {
@@ -3868,22 +3874,22 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 32
+        "monitor_last_pass_min": 37
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 32
+        "monitor_last_pass_min": 37
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 32
+        "monitor_last_pass_min": 37
       }
     ]
   },
-  "snapshot_id": "695cffbd22d40af5",
-  "published_at": "2026-12-16T07:14:22Z"
+  "snapshot_id": "ba8a9e84dbd494e8",
+  "published_at": "2026-12-16T07:19:49Z"
 }
