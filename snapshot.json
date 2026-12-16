@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 258,
+        "projected": 256,
         "used": 45,
-        "at": 1797406394,
+        "at": 1797406995,
         "reset": "18:11 on 21 Dec",
         "spark": [
           [
@@ -431,7 +431,7 @@
         "mult": "20x",
         "projected": 133,
         "used": 78,
-        "at": 1797406394,
+        "at": 1797406995,
         "reset": "Dec 18, 8:59pm (America/Los_Angeles)",
         "spark": [
           [
@@ -3173,7 +3173,7 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 258,
+              "proj": 256,
               "target": 100,
               "used": 45,
               "day": 2,
@@ -3190,7 +3190,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-16T07:37:25Z",
+          "updated": "2026-12-16T07:43:16Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3204,13 +3204,18 @@
           ]
         }
       },
-      "snapshot_id": "dc02d3e3f1b3a1e9"
+      "snapshot_id": "3dfd0980da5a7c47"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
         "active": true,
         "units": [
+          {
+            "id": "PHONE-STAFF-LEGS",
+            "kind": "escalate",
+            "raised_at": 1797406938
+          },
           {
             "id": "STOP-REGISTRY",
             "kind": "needs-owner",
@@ -3247,24 +3252,45 @@
         {
           "id": "PHONE-STAFF-LEGS",
           "status": "building",
-          "stage": "building",
-          "stage_i": 3,
-          "ctx_pct": 27,
-          "last_commit_at": null,
-          "head": null,
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 28,
+          "last_commit_at": 1797406954,
+          "head": "edd3154f",
           "subfence": {
-            "done": 0,
-            "total": null
+            "done": 9,
+            "total": 9
           },
           "review_rounds": [],
-          "commits": [],
+          "commits": [
+            {
+              "sha": "edd3154f",
+              "at": 1797406954
+            },
+            {
+              "sha": "28a1dc03",
+              "at": 1797406942
+            },
+            {
+              "sha": "f4621dba",
+              "at": 1797406919
+            },
+            {
+              "sha": "8e4f7fa5",
+              "at": 1797406638
+            },
+            {
+              "sha": "bed49e6e",
+              "at": 1797406632
+            }
+          ],
           "fences": {
             "plan": true,
             "synth": true,
             "build": true,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "STOP-REGISTRY",
@@ -3541,7 +3567,7 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 258,
+              "proj": 256,
               "target": 100,
               "used": 45,
               "day": 2,
@@ -3558,7 +3584,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-16T07:37:25Z",
+          "updated": "2026-12-16T07:43:16Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3572,7 +3598,7 @@
           ]
         }
       },
-      "snapshot_id": "8a410396ffc72ca6"
+      "snapshot_id": "0e0b540adf0d7bb4"
     },
     "scriptgen": {
       "schema": 1,
@@ -3814,7 +3840,7 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 258,
+              "proj": 256,
               "target": 100,
               "used": 45,
               "day": 2,
@@ -3831,7 +3857,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-16T07:37:25Z",
+          "updated": "2026-12-16T07:43:16Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3845,7 +3871,7 @@
           ]
         }
       },
-      "snapshot_id": "1fca6135941bcad2"
+      "snapshot_id": "653ba27e7f9e716a"
     }
   },
   "pm": {
@@ -3873,22 +3899,22 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 60
+        "monitor_last_pass_min": 65
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 60
+        "monitor_last_pass_min": 65
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 60
+        "monitor_last_pass_min": 65
       }
     ]
   },
-  "snapshot_id": "fc092344e9c3c5b8",
-  "published_at": "2026-12-16T07:42:17Z"
+  "snapshot_id": "9b9e8926e1f3950b",
+  "published_at": "2026-12-16T07:47:36Z"
 }
