@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 258,
+        "projected": 254,
         "used": 51,
-        "at": 1797420313,
+        "at": 1797422060,
         "reset": "18:11 on 21 Dec",
         "spark": [
           [
@@ -418,7 +418,7 @@
         ],
         "trail": [
           [
-            20.0,
+            20.1,
             0.0
           ]
         ]
@@ -429,10 +429,10 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": 141,
+        "projected": 140,
         "used": 86,
-        "at": 1797420313,
-        "reset": "Dec 18, 8:59pm (America/Los_Angeles)",
+        "at": 1797422060,
+        "reset": "Dec 18, 9pm (America/Los_Angeles)",
         "spark": [
           [
             1796817600,
@@ -1133,7 +1133,7 @@
             83.0
           ],
           [
-            61.2,
+            61.3,
             85.0
           ]
         ]
@@ -2955,20 +2955,14 @@
     "flowmaster": {
       "schema": 1,
       "gate_alert": {
-        "active": true,
-        "units": [
-          {
-            "id": "FM-BACKLOG-PACK",
-            "kind": "needs-owner",
-            "raised_at": 1797411960
-          }
-        ]
+        "active": false,
+        "units": []
       },
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": false,
-        "last_pass_at": 1797412415
+        "monitor_alive": true,
+        "last_pass_at": 1797422085
       },
       "runstate": {
         "auto": false,
@@ -2986,16 +2980,16 @@
           "up": true
         },
         "monitor": {
-          "up": false
+          "up": true
         }
       },
       "units": [
         {
           "id": "FM-BACKLOG-PACK",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 27,
+          "stage": "planning",
+          "stage_i": 1,
+          "ctx_pct": 29,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3010,7 +3004,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         }
       ],
       "eligible": [],
@@ -3215,7 +3209,7 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 258,
+              "proj": 254,
               "target": 100,
               "used": 51,
               "day": 2,
@@ -3224,7 +3218,7 @@
             },
             "claude": {
               "verdict": "OVERBURN",
-              "proj": 141,
+              "proj": 140,
               "target": 100,
               "used": 86,
               "day": 5,
@@ -3232,7 +3226,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-16T11:25:13Z",
+          "updated": "2026-12-16T11:54:17Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3246,7 +3240,7 @@
           ]
         }
       },
-      "snapshot_id": "fcf9fe5477542d68"
+      "snapshot_id": "3274408e8184b000"
     },
     "outbound": {
       "schema": 1,
@@ -3254,32 +3248,17 @@
         "active": true,
         "units": [
           {
-            "id": "INBOX-TEAM",
-            "kind": "escalate",
-            "raised_at": 1797419907
-          },
-          {
-            "id": "PHONE-STAFF-LEGS",
-            "kind": "escalate",
-            "raised_at": 1797414293
-          },
-          {
             "id": "STOP-REGISTRY",
             "kind": "needs-owner",
             "raised_at": 1797415649
-          },
-          {
-            "id": "VISIT-LOGISTICS",
-            "kind": "needs-owner",
-            "raised_at": 1797416664
           }
         ]
       },
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": false,
-        "last_pass_at": 1797412416
+        "monitor_alive": true,
+        "last_pass_at": 1797422086
       },
       "runstate": {
         "auto": false,
@@ -3297,16 +3276,16 @@
           "up": false
         },
         "monitor": {
-          "up": false
+          "up": true
         }
       },
       "units": [
         {
           "id": "INBOX-TEAM",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 22,
+          "stage": "building",
+          "stage_i": 3,
+          "ctx_pct": 4,
           "last_commit_at": 1797420667,
           "head": "3010cd32",
           "subfence": {
@@ -3342,13 +3321,13 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "PHONE-STAFF-LEGS",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
+          "stage": "merge+cleanup",
+          "stage_i": 6,
           "ctx_pct": 14,
           "last_commit_at": 1797414152,
           "head": "8f375d5b",
@@ -3385,7 +3364,7 @@
             "build": true,
             "review": true
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "STOP-REGISTRY",
@@ -3433,14 +3412,14 @@
         {
           "id": "VISIT-LOGISTICS",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 11,
+          "stage": "building",
+          "stage_i": 3,
+          "ctx_pct": 13,
           "last_commit_at": 1797416439,
           "head": "9d3a0bd5",
           "subfence": {
             "done": 0,
-            "total": 10
+            "total": 9
           },
           "review_rounds": [],
           "commits": [
@@ -3471,7 +3450,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         }
       ],
       "eligible": [
@@ -3723,7 +3702,7 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 258,
+              "proj": 254,
               "target": 100,
               "used": 51,
               "day": 2,
@@ -3732,7 +3711,7 @@
             },
             "claude": {
               "verdict": "OVERBURN",
-              "proj": 141,
+              "proj": 140,
               "target": 100,
               "used": 86,
               "day": 5,
@@ -3740,7 +3719,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-16T11:25:13Z",
+          "updated": "2026-12-16T11:54:17Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3754,7 +3733,7 @@
           ]
         }
       },
-      "snapshot_id": "8bd40db8490debf7"
+      "snapshot_id": "5beb487332783a1e"
     },
     "scriptgen": {
       "schema": 1,
@@ -3765,8 +3744,8 @@
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": false,
-        "last_pass_at": 1797412413
+        "monitor_alive": true,
+        "last_pass_at": 1797422083
       },
       "runstate": {
         "auto": false,
@@ -3784,7 +3763,7 @@
           "up": false
         },
         "monitor": {
-          "up": false
+          "up": true
         }
       },
       "units": [],
@@ -3996,7 +3975,7 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 258,
+              "proj": 254,
               "target": 100,
               "used": 51,
               "day": 2,
@@ -4005,7 +3984,7 @@
             },
             "claude": {
               "verdict": "OVERBURN",
-              "proj": 141,
+              "proj": 140,
               "target": 100,
               "used": 86,
               "day": 5,
@@ -4013,7 +3992,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-16T11:25:13Z",
+          "updated": "2026-12-16T11:54:17Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -4027,7 +4006,7 @@
           ]
         }
       },
-      "snapshot_id": "ab89a9fb153a9d1b"
+      "snapshot_id": "9db3d8ce695dd850"
     }
   },
   "pm": {
@@ -4046,8 +4025,8 @@
       "available_note": "owner back"
     },
     "pm_session": {
-      "lock": "1996538 2026-12-16T08:47:04Z",
-      "fresh": false
+      "lock": "3289529 2026-12-16T11:54:52Z",
+      "fresh": true
     },
     "sterling_up": true,
     "fleets": [
@@ -4055,22 +4034,22 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 156
+        "monitor_last_pass_min": 0
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 156
+        "monitor_last_pass_min": 0
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 156
+        "monitor_last_pass_min": 0
       }
     ]
   },
-  "snapshot_id": "a6ed75f82fbaa478",
-  "published_at": "2026-12-16T11:50:01Z"
+  "snapshot_id": "ca5a705036be9087",
+  "published_at": "2026-12-16T11:55:28Z"
 }
