@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 201,
+        "projected": 199,
         "used": 61,
-        "at": 1797483906,
+        "at": 1797485801,
         "reset": "18:11 on 21 Dec",
         "spark": [
           [
@@ -413,9 +413,9 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": 129,
+        "projected": 128,
         "used": 92,
-        "at": 1797483906,
+        "at": 1797485801,
         "reset": "Dec 18, 9pm (America/Los_Angeles)",
         "spark": [
           [
@@ -2957,8 +2957,8 @@
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": false,
-        "last_pass_at": 1797475649
+        "monitor_alive": true,
+        "last_pass_at": 1797485786
       },
       "runstate": {
         "auto": false,
@@ -2976,7 +2976,7 @@
           "up": true
         },
         "monitor": {
-          "up": false
+          "up": true
         }
       },
       "units": [
@@ -3257,25 +3257,19 @@
           ]
         }
       },
-      "snapshot_id": "765cae466d5279a0"
+      "snapshot_id": "ee98381d9fe80067"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": true,
-        "units": [
-          {
-            "id": "VISIT-LOGISTICS",
-            "kind": "escalate",
-            "raised_at": 1797484007
-          }
-        ]
+        "active": false,
+        "units": []
       },
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": false,
-        "last_pass_at": 1797475651
+        "monitor_alive": true,
+        "last_pass_at": 1797485789
       },
       "runstate": {
         "auto": false,
@@ -3293,7 +3287,7 @@
           "up": true
         },
         "monitor": {
-          "up": false
+          "up": true
         }
       },
       "units": [
@@ -3345,7 +3339,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 75,
+          "ctx_pct": 76,
           "last_commit_at": 1797483472,
           "head": "b9c1a1b5",
           "subfence": {
@@ -3386,9 +3380,9 @@
         {
           "id": "VISIT-LOGISTICS",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 15,
+          "stage": "merge+cleanup",
+          "stage_i": 6,
+          "ctx_pct": 18,
           "last_commit_at": 1797483768,
           "head": "9d2ac44f",
           "subfence": {
@@ -3424,7 +3418,7 @@
             "build": true,
             "review": true
           },
-          "gate_open": true
+          "gate_open": false
         }
       ],
       "eligible": [
@@ -3440,6 +3434,12 @@
         "CONTACT-FIELDS"
       ],
       "merge_feed": [
+        {
+          "pr": 470,
+          "unit": "VISIT-LOGISTICS",
+          "merged_at": 1797485556,
+          "sha": "5e46278b"
+        },
         {
           "pr": 469,
           "unit": "PHONE-STAFF-LEGS",
@@ -3463,12 +3463,6 @@
           "unit": "INBOX-ALL",
           "merged_at": 1797230769,
           "sha": "171d13cf"
-        },
-        {
-          "pr": 465,
-          "unit": "HANDOFF-CORE",
-          "merged_at": 1797200904,
-          "sha": "12c706fe"
         }
       ],
       "decisions": [
@@ -3709,7 +3703,7 @@
           ]
         }
       },
-      "snapshot_id": "56db331240dd0f62"
+      "snapshot_id": "7dc46c8cee092d62"
     },
     "scriptgen": {
       "schema": 1,
@@ -3720,8 +3714,8 @@
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": false,
-        "last_pass_at": 1797475648
+        "monitor_alive": true,
+        "last_pass_at": 1797485785
       },
       "runstate": {
         "auto": false,
@@ -3739,7 +3733,7 @@
           "up": false
         },
         "monitor": {
-          "up": false
+          "up": true
         }
       },
       "units": [],
@@ -3982,7 +3976,7 @@
           ]
         }
       },
-      "snapshot_id": "be3dc9f4283f2b0f"
+      "snapshot_id": "721f5bf798208d2e"
     }
   },
   "pm": {
@@ -4001,8 +3995,8 @@
       "available_note": "owner back"
     },
     "pm_session": {
-      "lock": "3160236 2026-12-17T02:47:06Z",
-      "fresh": false
+      "lock": "284522 2026-12-17T05:36:00Z",
+      "fresh": true
     },
     "sterling_up": true,
     "fleets": [
@@ -4010,22 +4004,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 165
+        "monitor_last_pass_min": 2
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 165
+        "monitor_last_pass_min": 2
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 165
+        "monitor_last_pass_min": 2
       }
     ]
   },
-  "snapshot_id": "8da94ffb6868b1d2",
-  "published_at": "2026-12-17T05:32:57Z"
+  "snapshot_id": "f160d7b2ba24d1dd",
+  "published_at": "2026-12-17T05:38:30Z"
 }
