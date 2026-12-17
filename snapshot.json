@@ -3198,20 +3198,14 @@
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": true,
-        "units": [
-          {
-            "id": "STOP-REGISTRY",
-            "kind": "needs-owner",
-            "raised_at": 1797471415
-          }
-        ]
+        "active": false,
+        "units": []
       },
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": false,
-        "last_pass_at": 1797425269
+        "monitor_alive": true,
+        "last_pass_at": 1797473003
       },
       "runstate": {
         "auto": false,
@@ -3229,7 +3223,7 @@
           "up": true
         },
         "monitor": {
-          "up": false
+          "up": true
         }
       },
       "units": [
@@ -3279,9 +3273,9 @@
         {
           "id": "STOP-REGISTRY",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 64,
+          "stage": "subfencing",
+          "stage_i": 4,
+          "ctx_pct": 68,
           "last_commit_at": 1797471395,
           "head": "9e6efe77",
           "subfence": {
@@ -3317,14 +3311,14 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "VISIT-LOGISTICS",
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 40,
+          "ctx_pct": 42,
           "last_commit_at": 1797472740,
           "head": "c01ec0bd",
           "subfence": {
@@ -3645,7 +3639,7 @@
           ]
         }
       },
-      "snapshot_id": "6e7d6f8ce67e8bba"
+      "snapshot_id": "29015e16765f4c4f"
     },
     "scriptgen": {
       "schema": 1,
@@ -3918,7 +3912,7 @@
           ]
         }
       },
-      "snapshot_id": "25feae4ee12fa0bf"
+      "snapshot_id": "fea981fb0fe78a5a"
     }
   },
   "pm": {
@@ -3946,22 +3940,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 0
+        "monitor_last_pass_min": 5
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 0
+        "monitor_last_pass_min": 5
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 0
+        "monitor_last_pass_min": 5
       }
     ]
   },
-  "snapshot_id": "6982cff008a9b4e3",
-  "published_at": "2026-12-17T02:03:31Z"
+  "snapshot_id": "b3fd76bea89568e2",
+  "published_at": "2026-12-17T02:08:58Z"
 }
