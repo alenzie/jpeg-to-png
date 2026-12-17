@@ -398,7 +398,7 @@
         ],
         "trail": [
           [
-            32.9,
+            33.0,
             0.0
           ]
         ]
@@ -1137,7 +1137,7 @@
             92.0
           ],
           [
-            74.1,
+            74.2,
             93.0
           ]
         ]
@@ -1652,7 +1652,7 @@
             73.0
           ],
           [
-            1796895117,
+            1796895726,
             76.0
           ],
           [
@@ -2552,7 +2552,7 @@
             79.0
           ],
           [
-            1796895117,
+            1796895726,
             81.0
           ],
           [
@@ -3257,13 +3257,19 @@
           ]
         }
       },
-      "snapshot_id": "189fca4fc51ea5c6"
+      "snapshot_id": "45525f46751a4cea"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "STOP-REGISTRY",
+            "kind": "needs-owner",
+            "raised_at": 1797499952
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3337,17 +3343,25 @@
         {
           "id": "STOP-REGISTRY",
           "status": "building",
-          "stage": "subfencing",
-          "stage_i": 4,
-          "ctx_pct": 40,
-          "last_commit_at": 1797499704,
-          "head": "33c41473",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 43,
+          "last_commit_at": 1797499945,
+          "head": "8261ef63",
           "subfence": {
             "done": 2,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "8261ef63",
+              "at": 1797499945
+            },
+            {
+              "sha": "50dbb3e9",
+              "at": 1797499867
+            },
             {
               "sha": "33c41473",
               "at": 1797499704
@@ -3359,14 +3373,6 @@
             {
               "sha": "6864d623",
               "at": 1797499434
-            },
-            {
-              "sha": "c35b63b4",
-              "at": 1797499270
-            },
-            {
-              "sha": "ec8222ac",
-              "at": 1797499137
             }
           ],
           "fences": {
@@ -3375,7 +3381,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
@@ -3660,7 +3666,7 @@
           ]
         }
       },
-      "snapshot_id": "cbbd171920dd7815"
+      "snapshot_id": "c063cfeff432c6d7"
     },
     "scriptgen": {
       "schema": 1,
@@ -3933,7 +3939,7 @@
           ]
         }
       },
-      "snapshot_id": "baca8d3a2cb89fdf"
+      "snapshot_id": "e673cb7e51fbc724"
     }
   },
   "pm": {
@@ -3961,22 +3967,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 48
+        "monitor_last_pass_min": 54
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 48
+        "monitor_last_pass_min": 54
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 48
+        "monitor_last_pass_min": 54
       }
     ]
   },
-  "snapshot_id": "2dcc869b8a1787d9",
-  "published_at": "2026-12-17T09:29:24Z"
+  "snapshot_id": "56d63fc4cca61e25",
+  "published_at": "2026-12-17T09:34:49Z"
 }
