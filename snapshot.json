@@ -8,7 +8,7 @@
         "tier": "Pro",
         "projected": 189,
         "used": 84,
-        "at": 1797569651,
+        "at": 1797570121,
         "reset": "18:11 on 21 Dec",
         "spark": [
           [
@@ -414,6 +414,10 @@
           [
             1797566400,
             188
+          ],
+          [
+            1797570000,
+            189
           ]
         ],
         "trail": [
@@ -434,8 +438,12 @@
             81.0
           ],
           [
-            44.5,
+            44.0,
             83.0
+          ],
+          [
+            44.6,
+            84.0
           ]
         ]
       }
@@ -447,7 +455,7 @@
         "mult": "20x",
         "projected": 111,
         "used": 95,
-        "at": 1797569651,
+        "at": 1797570121,
         "reset": "Dec 18, 9pm (America/Los_Angeles)",
         "spark": [
           [
@@ -861,6 +869,10 @@
           [
             1797566400,
             111
+          ],
+          [
+            1797570000,
+            111
           ]
         ],
         "trail": [
@@ -1229,7 +1241,11 @@
             95.0
           ],
           [
-            85.7,
+            85.0,
+            95.0
+          ],
+          [
+            85.8,
             95.0
           ]
         ]
@@ -2158,6 +2174,10 @@
           [
             1797567450,
             83.0
+          ],
+          [
+            1797570121,
+            84.0
           ]
         ]
       },
@@ -3082,6 +3102,10 @@
           [
             1797567450,
             95.0
+          ],
+          [
+            1797570121,
+            95.0
           ]
         ]
       }
@@ -3097,7 +3121,7 @@
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": true,
+        "monitor_alive": false,
         "last_pass_at": 1797568005
       },
       "runstate": {
@@ -3116,7 +3140,7 @@
           "up": true
         },
         "monitor": {
-          "up": true
+          "up": false
         }
       },
       "units": [
@@ -3383,7 +3407,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-18T04:56:17Z",
+          "updated": "2026-12-18T05:02:01Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3397,18 +3421,24 @@
           ]
         }
       },
-      "snapshot_id": "abcd769fc9bccbd5"
+      "snapshot_id": "124d523ab952edc9"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "STOP-REGISTRY",
+            "kind": "escalate",
+            "raised_at": 1797570185
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": true,
+        "monitor_alive": false,
         "last_pass_at": 1797568006
       },
       "runstate": {
@@ -3427,7 +3457,7 @@
           "up": true
         },
         "monitor": {
-          "up": true
+          "up": false
         }
       },
       "units": [
@@ -3477,17 +3507,21 @@
         {
           "id": "STOP-REGISTRY",
           "status": "building",
-          "stage": "subfencing",
-          "stage_i": 4,
-          "ctx_pct": 12,
-          "last_commit_at": 1797569766,
-          "head": "80015a5d",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 17,
+          "last_commit_at": 1797570176,
+          "head": "3bb3417b",
           "subfence": {
             "done": 3,
             "total": 6
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "3bb3417b",
+              "at": 1797570176
+            },
             {
               "sha": "80015a5d",
               "at": 1797569766
@@ -3503,10 +3537,6 @@
             {
               "sha": "d7c423e7",
               "at": 1797569453
-            },
-            {
-              "sha": "f35c553a",
-              "at": 1797569180
             }
           ],
           "fences": {
@@ -3515,7 +3545,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
@@ -3786,7 +3816,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-18T04:56:17Z",
+          "updated": "2026-12-18T05:02:01Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3800,7 +3830,7 @@
           ]
         }
       },
-      "snapshot_id": "8e9f13b89c61cccc"
+      "snapshot_id": "a679855de570b8ff"
     },
     "scriptgen": {
       "schema": 1,
@@ -3811,7 +3841,7 @@
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": true,
+        "monitor_alive": false,
         "last_pass_at": 1797568004
       },
       "runstate": {
@@ -3830,7 +3860,7 @@
           "up": false
         },
         "monitor": {
-          "up": true
+          "up": false
         }
       },
       "units": [],
@@ -4059,7 +4089,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-18T04:56:17Z",
+          "updated": "2026-12-18T05:02:01Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -4073,7 +4103,7 @@
           ]
         }
       },
-      "snapshot_id": "3996724ed6fcd3de"
+      "snapshot_id": "2023b7aac6d766a1"
     }
   },
   "pm": {
@@ -4101,22 +4131,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 32
+        "monitor_last_pass_min": 38
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 32
+        "monitor_last_pass_min": 38
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 32
+        "monitor_last_pass_min": 38
       }
     ]
   },
-  "snapshot_id": "19783095cb62ed9b",
-  "published_at": "2026-12-18T04:59:29Z"
+  "snapshot_id": "ecb7e01febbaab4b",
+  "published_at": "2026-12-18T05:04:47Z"
 }
