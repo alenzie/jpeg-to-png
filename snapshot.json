@@ -685,7 +685,7 @@
             5.0
           ],
           [
-            25.5,
+            25.6,
             6.0
           ]
         ]
@@ -695,10 +695,6 @@
     "history": {
       "codex": {
         "B": [
-          [
-            1793922978,
-            26.0
-          ],
           [
             1793923529,
             26.0
@@ -1551,10 +1547,6 @@
       },
       "claude": {
         "B": [
-          [
-            1793922978,
-            36.0
-          ],
           [
             1793923529,
             37.0
@@ -2668,13 +2660,24 @@
           ]
         }
       },
-      "snapshot_id": "8d28eaefc71bd847"
+      "snapshot_id": "cb30a8f9ff3c1afa"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "CONTACT-CLAIM",
+            "kind": "needs-owner",
+            "raised_at": 1797811047
+          },
+          {
+            "id": "PHONE-APP-CALLING",
+            "kind": "needs-owner",
+            "raised_at": 1797810951
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -2684,7 +2687,7 @@
       },
       "runstate": {
         "auto": false,
-        "parallel": 4,
+        "parallel": 5,
         "pickconfirm": true
       },
       "daemons": {
@@ -2705,9 +2708,9 @@
         {
           "id": "CONTACT-CLAIM",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
-          "ctx_pct": 31,
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 33,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -2722,14 +2725,14 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "PHONE-APP-CALLING",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
-          "ctx_pct": 30,
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 33,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -2744,14 +2747,14 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "VISIT-REMINDERS",
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 28,
+          "ctx_pct": 30,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3044,7 +3047,7 @@
           ]
         }
       },
-      "snapshot_id": "bf3f9ea66487fca5"
+      "snapshot_id": "899e3c6776fb8939"
     },
     "scriptgen": {
       "schema": 1,
@@ -3312,7 +3315,7 @@
           ]
         }
       },
-      "snapshot_id": "aa78209091a547e7"
+      "snapshot_id": "0695fac1e601af41"
     }
   },
   "pm": {
@@ -3340,22 +3343,22 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 7
+        "monitor_last_pass_min": 12
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 7
+        "monitor_last_pass_min": 12
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 7
+        "monitor_last_pass_min": 12
       }
     ]
   },
-  "snapshot_id": "8c5157b7bf7246b5",
-  "published_at": "2026-12-20T23:53:37Z"
+  "snapshot_id": "5e317b5ff81fa783",
+  "published_at": "2026-12-20T23:58:55Z"
 }
