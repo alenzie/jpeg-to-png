@@ -704,7 +704,7 @@
       "codex": {
         "B": [
           [
-            1793920778,
+            1793921153,
             25.0
           ],
           [
@@ -1564,8 +1564,8 @@
       "claude": {
         "B": [
           [
-            1793920778,
-            35.0
+            1793921153,
+            36.0
           ],
           [
             1793923529,
@@ -2427,13 +2427,19 @@
     "flowmaster": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "FM-BACKLOG-PACK",
+            "kind": "escalate",
+            "raised_at": 1797808567
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": true,
+        "monitor_alive": false,
         "last_pass_at": 1797806474
       },
       "runstate": {
@@ -2452,24 +2458,28 @@
           "up": true
         },
         "monitor": {
-          "up": true
+          "up": false
         }
       },
       "units": [
         {
           "id": "FM-BACKLOG-PACK",
           "status": "building",
-          "stage": "phase-4 review",
-          "stage_i": 5,
+          "stage": "interviewing",
+          "stage_i": 2,
           "ctx_pct": 35,
-          "last_commit_at": 1797808518,
-          "head": "ce5ead6c",
+          "last_commit_at": 1797808571,
+          "head": "434f573b",
           "subfence": {
             "done": 10,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "434f573b",
+              "at": 1797808571
+            },
             {
               "sha": "ce5ead6c",
               "at": 1797808518
@@ -2485,10 +2495,6 @@
             {
               "sha": "175c52af",
               "at": 1797808299
-            },
-            {
-              "sha": "e4c78127",
-              "at": 1797808165
             }
           ],
           "fences": {
@@ -2497,7 +2503,7 @@
             "build": true,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [],
@@ -2582,13 +2588,8 @@
           {
             "role": "coplan.codex",
             "model": "gpt-6-astra",
-            "effort": "xhigh",
+            "effort": "high",
             "non_degradable": true
-          },
-          {
-            "role": "plan_scrutiny.sol_seed",
-            "model": "gpt-6.1-sol",
-            "effort": "high"
           },
           {
             "role": "plan_scrutiny.opener",
@@ -2662,12 +2663,12 @@
           {
             "role": "consult.codex",
             "model": "gpt-6-astra",
-            "effort": "xhigh"
+            "effort": "high"
           },
           {
             "role": "consult.sol",
             "model": "gpt-6-astra",
-            "effort": "xhigh",
+            "effort": "high",
             "note": "SOL research consult at ENHANCE for consult-flagged units (sol-counsel · sol-security · sol-policy); SOL_CONSULT.md committed pre-plan-lock"
           }
         ],
@@ -2733,18 +2734,24 @@
           ]
         }
       },
-      "snapshot_id": "afd796e81bf300ad"
+      "snapshot_id": "c00f70079693bee7"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "INBOX-TEAM",
+            "kind": "escalate",
+            "raised_at": 1797808629
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": true,
+        "monitor_alive": false,
         "last_pass_at": 1797806474
       },
       "runstate": {
@@ -2763,24 +2770,28 @@
           "up": true
         },
         "monitor": {
-          "up": true
+          "up": false
         }
       },
       "units": [
         {
           "id": "INBOX-TEAM",
           "status": "building",
-          "stage": "phase-4 review",
-          "stage_i": 5,
-          "ctx_pct": 16,
-          "last_commit_at": 1797808194,
-          "head": "395c9da5",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 19,
+          "last_commit_at": 1797808650,
+          "head": "dd4f3cad",
           "subfence": {
             "done": 8,
             "total": 8
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "dd4f3cad",
+              "at": 1797808650
+            },
             {
               "sha": "395c9da5",
               "at": 1797808194
@@ -2796,10 +2807,6 @@
             {
               "sha": "bc055230",
               "at": 1797807907
-            },
-            {
-              "sha": "548560a3",
-              "at": 1797807881
             }
           ],
           "fences": {
@@ -2808,14 +2815,14 @@
             "build": true,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "STOP-REGISTRY",
           "status": "building",
           "stage": "phase-4 review",
           "stage_i": 5,
-          "ctx_pct": 12,
+          "ctx_pct": 15,
           "last_commit_at": 1797808444,
           "head": "08b25795",
           "subfence": {
@@ -3011,13 +3018,8 @@
           {
             "role": "coplan.codex",
             "model": "gpt-6-astra",
-            "effort": "xhigh",
+            "effort": "high",
             "non_degradable": true
-          },
-          {
-            "role": "plan_scrutiny.sol_seed",
-            "model": "gpt-6.1-sol",
-            "effort": "high"
           },
           {
             "role": "plan_scrutiny.opener",
@@ -3091,12 +3093,12 @@
           {
             "role": "consult.codex",
             "model": "gpt-6-astra",
-            "effort": "xhigh"
+            "effort": "high"
           },
           {
             "role": "consult.sol",
             "model": "gpt-6-astra",
-            "effort": "xhigh",
+            "effort": "high",
             "note": "SOL research consult at ENHANCE for consult-flagged units (sol-counsel · sol-security · sol-policy); SOL_CONSULT.md committed pre-plan-lock"
           }
         ],
@@ -3162,7 +3164,7 @@
           ]
         }
       },
-      "snapshot_id": "a0d124e59c997d55"
+      "snapshot_id": "b0de90887f29b8d9"
     },
     "scriptgen": {
       "schema": 1,
@@ -3173,7 +3175,7 @@
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": true,
+        "monitor_alive": false,
         "last_pass_at": 1797806473
       },
       "runstate": {
@@ -3192,7 +3194,7 @@
           "up": false
         },
         "monitor": {
-          "up": true
+          "up": false
         }
       },
       "units": [],
@@ -3284,13 +3286,8 @@
           {
             "role": "coplan.codex",
             "model": "gpt-6-astra",
-            "effort": "xhigh",
+            "effort": "high",
             "non_degradable": true
-          },
-          {
-            "role": "plan_scrutiny.sol_seed",
-            "model": "gpt-6.1-sol",
-            "effort": "high"
           },
           {
             "role": "plan_scrutiny.opener",
@@ -3364,12 +3361,12 @@
           {
             "role": "consult.codex",
             "model": "gpt-6-astra",
-            "effort": "xhigh"
+            "effort": "high"
           },
           {
             "role": "consult.sol",
             "model": "gpt-6-astra",
-            "effort": "xhigh",
+            "effort": "high",
             "note": "SOL research consult at ENHANCE for consult-flagged units (sol-counsel · sol-security · sol-policy); SOL_CONSULT.md committed pre-plan-lock"
           }
         ],
@@ -3435,7 +3432,7 @@
           ]
         }
       },
-      "snapshot_id": "26a0e9b67dce4ce1"
+      "snapshot_id": "a37aafbd42f22830"
     }
   },
   "pm": {
@@ -3463,22 +3460,22 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 34
+        "monitor_last_pass_min": 40
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 34
+        "monitor_last_pass_min": 40
       },
       {
         "fleet": "scriptgen",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 34
+        "monitor_last_pass_min": 40
       }
     ]
   },
-  "snapshot_id": "175e23d59a27853c",
-  "published_at": "2026-12-20T23:16:07Z"
+  "snapshot_id": "f2525735e1e4856e",
+  "published_at": "2026-12-20T23:21:24Z"
 }
