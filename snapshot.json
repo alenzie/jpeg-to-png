@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 133,
+        "projected": 132,
         "used": 20,
-        "at": 1797854317,
+        "at": 1797854707,
         "reset": "02:42 on 27 Dec",
         "spark": [
           [
@@ -334,6 +334,10 @@
           [
             1797850800,
             131
+          ],
+          [
+            1797854400,
+            132
           ]
         ],
         "trail": [
@@ -351,7 +355,7 @@
         "mult": "20x",
         "projected": 134,
         "used": 44,
-        "at": 1797854317,
+        "at": 1797854707,
         "reset": "Dec 25, 9pm (America/Los_Angeles)",
         "spark": [
           [
@@ -673,6 +677,10 @@
           [
             1797850800,
             124
+          ],
+          [
+            1797854400,
+            134
           ]
         ],
         "trail": [
@@ -749,8 +757,12 @@
             39.0
           ],
           [
-            32.8,
+            32.0,
             40.0
+          ],
+          [
+            32.8,
+            44.0
           ]
         ]
       }
@@ -760,7 +772,7 @@
       "codex": {
         "B": [
           [
-            1793966542,
+            1793967013,
             36.0
           ],
           [
@@ -1614,13 +1626,17 @@
           [
             1797851205,
             19.0
+          ],
+          [
+            1797854707,
+            20.0
           ]
         ]
       },
       "claude": {
         "B": [
           [
-            1793966542,
+            1793967013,
             70.0
           ],
           [
@@ -2474,6 +2490,10 @@
           [
             1797851205,
             40.0
+          ],
+          [
+            1797854707,
+            44.0
           ]
         ]
       }
@@ -2511,8 +2531,33 @@
           "up": true
         }
       },
-      "units": [],
-      "eligible": [],
+      "units": [
+        {
+          "id": "REVIEW-MODE-PACK",
+          "status": "proposed",
+          "stage": "planning",
+          "stage_i": 1,
+          "ctx_pct": 16,
+          "last_commit_at": null,
+          "head": null,
+          "subfence": {
+            "done": 0,
+            "total": null
+          },
+          "review_rounds": [],
+          "commits": [],
+          "fences": {
+            "plan": false,
+            "synth": false,
+            "build": false,
+            "review": false
+          },
+          "gate_open": false
+        }
+      ],
+      "eligible": [
+        "REVIEW-MODE-PACK"
+      ],
       "merge_feed": [
         {
           "pr": 141,
@@ -2709,7 +2754,7 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 133,
+              "proj": 132,
               "target": 100,
               "used": 20,
               "day": 2,
@@ -2726,7 +2771,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-21T12:01:40Z",
+          "updated": "2026-12-21T12:05:08Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -2740,13 +2785,19 @@
           ]
         }
       },
-      "snapshot_id": "b6a12f5698daa266"
+      "snapshot_id": "0605b26e6086d230"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "IG-MESSENGER-TRUTH",
+            "kind": "needs-owner",
+            "raised_at": 1797854790
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -2779,7 +2830,7 @@
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 19,
+          "ctx_pct": 20,
           "last_commit_at": 1797854283,
           "head": "651c00af",
           "subfence": {
@@ -2820,9 +2871,9 @@
         {
           "id": "IG-MESSENGER-TRUTH",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
-          "ctx_pct": 27,
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 29,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -2837,14 +2888,14 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "MSG12-V45-SURFACES",
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 0,
+          "ctx_pct": 21,
           "last_commit_at": 1797854491,
           "head": "5fd61e2e",
           "subfence": {
@@ -3171,7 +3222,7 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 133,
+              "proj": 132,
               "target": 100,
               "used": 20,
               "day": 2,
@@ -3188,7 +3239,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-21T12:01:40Z",
+          "updated": "2026-12-21T12:05:08Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3202,7 +3253,7 @@
           ]
         }
       },
-      "snapshot_id": "c36c97797059437a"
+      "snapshot_id": "20586450c2fc7d99"
     }
   },
   "pm": {
@@ -3229,16 +3280,16 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 12
+        "monitor_last_pass_min": 17
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 12
+        "monitor_last_pass_min": 17
       }
     ]
   },
-  "snapshot_id": "67f5b6dad521af45",
-  "published_at": "2026-12-21T12:02:04Z"
+  "snapshot_id": "30a60d8084f4b165",
+  "published_at": "2026-12-21T12:07:24Z"
 }
