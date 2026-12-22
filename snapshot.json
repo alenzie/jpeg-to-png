@@ -378,7 +378,7 @@
         ],
         "trail": [
           [
-            23.7,
+            23.8,
             0.0
           ]
         ]
@@ -889,7 +889,7 @@
             63.0
           ],
           [
-            41.4,
+            41.5,
             65.0
           ]
         ]
@@ -2960,18 +2960,13 @@
           ]
         }
       },
-      "snapshot_id": "9eb39eed4023c832"
+      "snapshot_id": "78761d91bde5eb31"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
         "active": true,
         "units": [
-          {
-            "id": "CARD-RAIL-GOLIVE",
-            "kind": "escalate",
-            "raised_at": 1797905847
-          },
           {
             "id": "PHONE-LINE-CONTROLS",
             "kind": "escalate",
@@ -3008,17 +3003,46 @@
         {
           "id": "CARD-RAIL-GOLIVE",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
+          "stage": "phase-4 review",
+          "stage_i": 5,
           "ctx_pct": 27,
-          "last_commit_at": 1797905847,
-          "head": "df7ce9ae",
+          "last_commit_at": 1797907030,
+          "head": "e061910f",
           "subfence": {
             "done": 9,
             "total": 9
           },
-          "review_rounds": [],
+          "review_rounds": [
+            {
+              "round": 2,
+              "seats": "gpt-6.1-solhigh",
+              "must": 2,
+              "should": 0,
+              "could": 0,
+              "nit": 0
+            },
+            {
+              "round": 3,
+              "seats": "gpt-6.1-solhigh",
+              "must": 0,
+              "should": 0,
+              "could": 1,
+              "nit": 0
+            },
+            {
+              "round": 4,
+              "seats": "gpt-6-astrahigh final",
+              "must": 1,
+              "should": 0,
+              "could": 0,
+              "nit": 0
+            }
+          ],
           "commits": [
+            {
+              "sha": "e061910f",
+              "at": 1797907030
+            },
             {
               "sha": "df7ce9ae",
               "at": 1797905847
@@ -3034,19 +3058,15 @@
             {
               "sha": "ad800be9",
               "at": 1797904605
-            },
-            {
-              "sha": "d512e507",
-              "at": 1797904131
             }
           ],
           "fences": {
             "plan": true,
             "synth": true,
             "build": true,
-            "review": false
+            "review": true
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "MENU-BRANCH-SPANISH",
@@ -3096,7 +3116,7 @@
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 27,
+          "ctx_pct": 30,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3203,6 +3223,8 @@
       "eligible": [
         "CALL-REVIEW",
         "CONCURRENCY-SPINE",
+        "HELP-CENTER",
+        "STATUS-PAGE",
         "ACCT-LEVELS-4-VERIFIED",
         "STOP-RESTART-THREAD",
         "TEXT-EXTRAS"
@@ -3472,7 +3494,7 @@
           ]
         }
       },
-      "snapshot_id": "b86fcf8acc471ea7"
+      "snapshot_id": "f7b95c52403031b5"
     }
   },
   "pm": {
@@ -3499,16 +3521,16 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 76
+        "monitor_last_pass_min": 81
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 76
+        "monitor_last_pass_min": 81
       }
     ]
   },
-  "snapshot_id": "1632942add008e2a",
-  "published_at": "2026-12-22T02:33:46Z"
+  "snapshot_id": "6314e1c99c324c7a",
+  "published_at": "2026-12-22T02:39:09Z"
 }
