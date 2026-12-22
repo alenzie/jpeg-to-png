@@ -338,7 +338,7 @@
         ],
         "trail": [
           [
-            34.7,
+            34.8,
             0.0
           ]
         ]
@@ -2828,18 +2828,13 @@
           ]
         }
       },
-      "snapshot_id": "b3e4ff9ba2bae3a1"
+      "snapshot_id": "1c8130c2606994ce"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
         "active": true,
         "units": [
-          {
-            "id": "MENU-BRANCH-SPANISH",
-            "kind": "escalate",
-            "raised_at": 1797973228
-          },
           {
             "id": "PHONE-LINE-CONTROLS",
             "kind": "escalate",
@@ -2881,17 +2876,38 @@
         {
           "id": "MENU-BRANCH-SPANISH",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 24,
-          "last_commit_at": 1797973218,
-          "head": "67c9f2ae",
+          "stage": "phase-4 review",
+          "stage_i": 5,
+          "ctx_pct": 25,
+          "last_commit_at": 1797973266,
+          "head": "d800342a",
           "subfence": {
             "done": 8,
             "total": 8
           },
-          "review_rounds": [],
+          "review_rounds": [
+            {
+              "round": 1,
+              "seats": "gpt-6.1-sol high + lead read",
+              "must": 2,
+              "should": 3,
+              "could": 0,
+              "nit": 0
+            },
+            {
+              "round": 2,
+              "seats": "gpt-6.1-sol high",
+              "must": 0,
+              "should": 1,
+              "could": 1,
+              "nit": 0
+            }
+          ],
           "commits": [
+            {
+              "sha": "d800342a",
+              "at": 1797973266
+            },
             {
               "sha": "67c9f2ae",
               "at": 1797973218
@@ -2907,10 +2923,6 @@
             {
               "sha": "daf9d123",
               "at": 1797972170
-            },
-            {
-              "sha": "fe1c0405",
-              "at": 1797972054
             }
           ],
           "fences": {
@@ -2919,14 +2931,14 @@
             "build": true,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "PHONE-APP-PACK",
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 32,
+          "ctx_pct": 37,
           "last_commit_at": 1797973051,
           "head": "c39f286c",
           "subfence": {
@@ -3325,7 +3337,7 @@
           ]
         }
       },
-      "snapshot_id": "40e9e5103211f4ae"
+      "snapshot_id": "b84ef9f37bcab903"
     }
   },
   "pm": {
@@ -3352,16 +3364,16 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 12
+        "monitor_last_pass_min": 17
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 12
+        "monitor_last_pass_min": 17
       }
     ]
   },
-  "snapshot_id": "b292dec67a404615",
-  "published_at": "2026-12-22T21:00:52Z"
+  "snapshot_id": "73b2f0df5b814d7c",
+  "published_at": "2026-12-22T21:06:19Z"
 }
