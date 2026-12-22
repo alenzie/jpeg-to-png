@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 172,
+        "projected": 171,
         "used": 41,
-        "at": 1797907650,
+        "at": 1797908026,
         "reset": "02:42 on 27 Dec",
         "spark": [
           [
@@ -389,9 +389,9 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": 159,
-        "used": 66,
-        "at": 1797907650,
+        "projected": 161,
+        "used": 67,
+        "at": 1797908026,
         "reset": "Dec 25, 9pm (America/Los_Angeles)",
         "spark": [
           [
@@ -2929,7 +2929,7 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 172,
+              "proj": 171,
               "target": 100,
               "used": 41,
               "day": 2,
@@ -2938,15 +2938,15 @@
             },
             "claude": {
               "verdict": "OVERBURN",
-              "proj": 159,
+              "proj": 161,
               "target": 100,
-              "used": 66,
+              "used": 67,
               "day": 3,
               "active": null,
               "wall": false
             }
           },
-          "updated": "2026-12-22T02:50:00Z",
+          "updated": "2026-12-22T02:54:54Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -2960,7 +2960,7 @@
           ]
         }
       },
-      "snapshot_id": "5bccbc24f144ae5e"
+      "snapshot_id": "d5f24a957ef2a231"
     },
     "outbound": {
       "schema": 1,
@@ -3003,41 +3003,16 @@
         {
           "id": "CARD-RAIL-GOLIVE",
           "status": "building",
-          "stage": "phase-4 review",
-          "stage_i": 5,
-          "ctx_pct": 27,
+          "stage": "merge+cleanup",
+          "stage_i": 6,
+          "ctx_pct": 13,
           "last_commit_at": 1797907030,
           "head": "e061910f",
           "subfence": {
             "done": 9,
             "total": 9
           },
-          "review_rounds": [
-            {
-              "round": 2,
-              "seats": "gpt-6.1-solhigh",
-              "must": 2,
-              "should": 0,
-              "could": 0,
-              "nit": 0
-            },
-            {
-              "round": 3,
-              "seats": "gpt-6.1-solhigh",
-              "must": 0,
-              "should": 0,
-              "could": 1,
-              "nit": 0
-            },
-            {
-              "round": 4,
-              "seats": "gpt-6-astrahigh final",
-              "must": 1,
-              "should": 0,
-              "could": 0,
-              "nit": 0
-            }
-          ],
+          "review_rounds": [],
           "commits": [
             {
               "sha": "e061910f",
@@ -3116,7 +3091,7 @@
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 40,
+          "ctx_pct": 41,
           "last_commit_at": 1797907798,
           "head": "7fc8be0d",
           "subfence": {
@@ -3200,17 +3175,29 @@
         {
           "id": "STAFF-TEXT-AI-PACK",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
-          "ctx_pct": 10,
-          "last_commit_at": 1797907732,
-          "head": "4f9c4bd5",
+          "stage": "building",
+          "stage_i": 3,
+          "ctx_pct": 24,
+          "last_commit_at": 1797907997,
+          "head": "c9d58f60",
           "subfence": {
             "done": 0,
-            "total": null
+            "total": 11
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "c9d58f60",
+              "at": 1797907997
+            },
+            {
+              "sha": "7647e914",
+              "at": 1797907959
+            },
+            {
+              "sha": "5c889600",
+              "at": 1797907925
+            },
             {
               "sha": "4f9c4bd5",
               "at": 1797907732
@@ -3218,22 +3205,10 @@
             {
               "sha": "108a82ea",
               "at": 1797907662
-            },
-            {
-              "sha": "52fa1ee6",
-              "at": 1797907557
-            },
-            {
-              "sha": "ed6229b8",
-              "at": 1797907343
-            },
-            {
-              "sha": "5ec4b34b",
-              "at": 1797907335
             }
           ],
           "fences": {
-            "plan": false,
+            "plan": true,
             "synth": true,
             "build": false,
             "review": false
@@ -3484,7 +3459,7 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 172,
+              "proj": 171,
               "target": 100,
               "used": 41,
               "day": 2,
@@ -3493,15 +3468,15 @@
             },
             "claude": {
               "verdict": "OVERBURN",
-              "proj": 159,
+              "proj": 161,
               "target": 100,
-              "used": 66,
+              "used": 67,
               "day": 3,
               "active": null,
               "wall": false
             }
           },
-          "updated": "2026-12-22T02:50:00Z",
+          "updated": "2026-12-22T02:54:54Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3515,7 +3490,7 @@
           ]
         }
       },
-      "snapshot_id": "03100080a8de8b66"
+      "snapshot_id": "a8f9539dabfe5a67"
     }
   },
   "pm": {
@@ -3542,16 +3517,16 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 2
+        "monitor_last_pass_min": 8
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 2
+        "monitor_last_pass_min": 8
       }
     ]
   },
-  "snapshot_id": "7110c1109e1496e9",
-  "published_at": "2026-12-22T02:50:11Z"
+  "snapshot_id": "9d2e5c5d5b604c26",
+  "published_at": "2026-12-22T02:55:46Z"
 }
