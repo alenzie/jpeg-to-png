@@ -8,7 +8,7 @@
         "tier": "Pro",
         "projected": 145,
         "used": 59,
-        "at": 1798009083,
+        "at": 1798010268,
         "reset": "02:42 on 27 Dec",
         "spark": [
           [
@@ -354,11 +354,15 @@
           [
             1798005600,
             144
+          ],
+          [
+            1798009200,
+            145
           ]
         ],
         "trail": [
           [
-            40.8,
+            40.9,
             0.0
           ]
         ]
@@ -369,9 +373,9 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": 127,
+        "projected": 126,
         "used": 74,
-        "at": 1798009083,
+        "at": 1798010268,
         "reset": "Dec 25, 9pm (America/Los_Angeles)",
         "spark": [
           [
@@ -713,6 +717,10 @@
           [
             1798005600,
             128
+          ],
+          [
+            1798009200,
+            126
           ]
         ],
         "trail": [
@@ -909,7 +917,11 @@
             74.0
           ],
           [
-            58.5,
+            58.0,
+            74.0
+          ],
+          [
+            58.6,
             74.0
           ]
         ]
@@ -920,7 +932,7 @@
       "codex": {
         "B": [
           [
-            1794122300,
+            1794123014,
             72.0
           ],
           [
@@ -1798,13 +1810,17 @@
           [
             1798006674,
             58.0
+          ],
+          [
+            1798010268,
+            59.0
           ]
         ]
       },
       "claude": {
         "B": [
           [
-            1794122300,
+            1794123014,
             29.0
           ],
           [
@@ -2682,6 +2698,10 @@
           [
             1798006674,
             74.0
+          ],
+          [
+            1798010268,
+            74.0
           ]
         ]
       }
@@ -2948,24 +2968,13 @@
           ]
         }
       },
-      "snapshot_id": "25c78268356487ee"
+      "snapshot_id": "355afaad74a94c29"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": true,
-        "units": [
-          {
-            "id": "HELP-STATUS-PACK",
-            "kind": "escalate",
-            "raised_at": 1798003820
-          },
-          {
-            "id": "PHONE-LINE-CONTROLS",
-            "kind": "escalate",
-            "raised_at": 1798008080
-          }
-        ]
+        "active": false,
+        "units": []
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -2996,8 +3005,8 @@
         {
           "id": "HELP-STATUS-PACK",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
+          "stage": "phase-4 review",
+          "stage_i": 5,
           "ctx_pct": 25,
           "last_commit_at": 1798003879,
           "head": "46efb097",
@@ -3005,7 +3014,56 @@
             "done": 10,
             "total": 10
           },
-          "review_rounds": [],
+          "review_rounds": [
+            {
+              "round": 1,
+              "seats": "gpt-6.1-sol high seed",
+              "must": 8,
+              "should": 4,
+              "could": 0,
+              "nit": 0
+            },
+            {
+              "round": 1,
+              "seats": "lead Opus 5.6 own check",
+              "must": 2,
+              "should": 2,
+              "could": 2,
+              "nit": 0
+            },
+            {
+              "round": 2,
+              "seats": "gpt-6.1-sol high",
+              "must": 2,
+              "should": 3,
+              "could": 0,
+              "nit": 0
+            },
+            {
+              "round": 3,
+              "seats": "gpt-6.1-sol high",
+              "must": 0,
+              "should": 0,
+              "could": 0,
+              "nit": 0
+            },
+            {
+              "round": 4,
+              "seats": "gpt-6-astra high declarer terminal",
+              "must": 0,
+              "should": 3,
+              "could": 0,
+              "nit": 0
+            },
+            {
+              "round": 1,
+              "seats": "gpt-6.1-terra high whole code diff at 18",
+              "must": 0,
+              "should": 0,
+              "could": 0,
+              "nit": 3
+            }
+          ],
           "commits": [
             {
               "sha": "46efb097",
@@ -3034,22 +3092,26 @@
             "build": true,
             "review": true
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "PHONE-LINE-CONTROLS",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 7,
-          "last_commit_at": 1798007976,
-          "head": "c28d4737",
+          "stage": "subfencing",
+          "stage_i": 4,
+          "ctx_pct": 11,
+          "last_commit_at": 1798010479,
+          "head": "1e44807a",
           "subfence": {
             "done": 6,
             "total": 8
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "1e44807a",
+              "at": 1798010479
+            },
             {
               "sha": "c28d4737",
               "at": 1798007976
@@ -3065,10 +3127,6 @@
             {
               "sha": "004459e6",
               "at": 1798007039
-            },
-            {
-              "sha": "240b3daa",
-              "at": 1798004938
             }
           ],
           "fences": {
@@ -3077,7 +3135,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "STAFF-TEXT-AI-PACK",
@@ -3085,14 +3143,39 @@
           "stage": "phase-4 review",
           "stage_i": 5,
           "ctx_pct": 30,
-          "last_commit_at": 1798009017,
-          "head": "cde5e551",
+          "last_commit_at": 1798010248,
+          "head": "f55b08b3",
           "subfence": {
             "done": 11,
             "total": 11
           },
-          "review_rounds": [],
+          "review_rounds": [
+            {
+              "round": 1,
+              "seats": "gpt-6.1-sol high",
+              "must": 0,
+              "should": 4,
+              "could": 0,
+              "nit": 0
+            },
+            {
+              "round": 4,
+              "seats": "gpt-6-astra high declarer",
+              "must": 0,
+              "should": 2,
+              "could": 0,
+              "nit": 0
+            }
+          ],
           "commits": [
+            {
+              "sha": "f55b08b3",
+              "at": 1798010248
+            },
+            {
+              "sha": "b53f94fc",
+              "at": 1798010203
+            },
             {
               "sha": "cde5e551",
               "at": 1798009017
@@ -3104,21 +3187,13 @@
             {
               "sha": "937f7303",
               "at": 1798008648
-            },
-            {
-              "sha": "b5888fcb",
-              "at": 1798008572
-            },
-            {
-              "sha": "281a7d6d",
-              "at": 1798008553
             }
           ],
           "fences": {
             "plan": true,
             "synth": true,
             "build": true,
-            "review": false
+            "review": true
           },
           "gate_open": false
         }
@@ -3393,7 +3468,7 @@
           ]
         }
       },
-      "snapshot_id": "f93cb2ef91819b11"
+      "snapshot_id": "a4cc320355c748ef"
     }
   },
   "pm": {
@@ -3411,8 +3486,8 @@
       "available_note": ""
     },
     "pm_session": {
-      "lock": "268268 2026-12-23T04:47:21Z",
-      "fresh": false
+      "lock": "2938288 2026-12-23T07:17:07Z",
+      "fresh": true
     },
     "sterling_up": true,
     "fleets": [
@@ -3420,16 +3495,16 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 273
+        "monitor_last_pass_min": 278
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 273
+        "monitor_last_pass_min": 278
       }
     ]
   },
-  "snapshot_id": "d7d938e35fd9690d",
-  "published_at": "2026-12-23T07:16:44Z"
+  "snapshot_id": "83d4da44ad8c87da",
+  "published_at": "2026-12-23T07:22:24Z"
 }
