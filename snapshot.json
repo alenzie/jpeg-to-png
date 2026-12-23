@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 143,
+        "projected": 142,
         "used": 56,
-        "at": 1798000946,
+        "at": 1798001283,
         "reset": "02:42 on 27 Dec",
         "spark": [
           [
@@ -354,7 +354,7 @@
         ],
         "trail": [
           [
-            39.3,
+            39.4,
             0.0
           ]
         ]
@@ -367,7 +367,7 @@
         "mult": "20x",
         "projected": 130,
         "used": 74,
-        "at": 1798000946,
+        "at": 1798001283,
         "reset": "Dec 25, 9pm (America/Los_Angeles)",
         "spark": [
           [
@@ -893,7 +893,7 @@
             73.0
           ],
           [
-            57.0,
+            57.1,
             73.0
           ]
         ]
@@ -904,7 +904,7 @@
       "codex": {
         "B": [
           [
-            1794113298,
+            1794113735,
             70.0
           ],
           [
@@ -1784,7 +1784,7 @@
       "claude": {
         "B": [
           [
-            1794113298,
+            1794113735,
             26.0
           ],
           [
@@ -2924,24 +2924,13 @@
           ]
         }
       },
-      "snapshot_id": "b45ab694aa276774"
+      "snapshot_id": "7a68bdfffc9da25b"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": true,
-        "units": [
-          {
-            "id": "PHONE-APP-PACK",
-            "kind": "escalate",
-            "raised_at": 1797995814
-          },
-          {
-            "id": "PHONE-LINE-CONTROLS",
-            "kind": "escalate",
-            "raised_at": 1797998064
-          }
-        ]
+        "active": false,
+        "units": []
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3015,8 +3004,8 @@
         {
           "id": "PHONE-APP-PACK",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
+          "stage": "phase-4 review",
+          "stage_i": 5,
           "ctx_pct": 38,
           "last_commit_at": 1797998549,
           "head": "e8e32817",
@@ -3053,14 +3042,14 @@
             "build": true,
             "review": true
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "PHONE-LINE-CONTROLS",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 61,
+          "stage": "subfencing",
+          "stage_i": 4,
+          "ctx_pct": 64,
           "last_commit_at": 1797998054,
           "head": "c85d985a",
           "subfence": {
@@ -3096,22 +3085,30 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "STAFF-TEXT-AI-PACK",
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 29,
-          "last_commit_at": 1798000124,
-          "head": "11eb4335",
+          "ctx_pct": 30,
+          "last_commit_at": 1798001409,
+          "head": "9baa0118",
           "subfence": {
             "done": 11,
             "total": 11
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "9baa0118",
+              "at": 1798001409
+            },
+            {
+              "sha": "5eabc7c3",
+              "at": 1798001357
+            },
             {
               "sha": "11eb4335",
               "at": 1798000124
@@ -3123,20 +3120,12 @@
             {
               "sha": "0a77a0d0",
               "at": 1797999790
-            },
-            {
-              "sha": "c16b6254",
-              "at": 1797999741
-            },
-            {
-              "sha": "ba9e5f4b",
-              "at": 1797999709
             }
           ],
           "fences": {
             "plan": true,
             "synth": true,
-            "build": false,
+            "build": true,
             "review": false
           },
           "gate_open": false
@@ -3412,7 +3401,7 @@
           ]
         }
       },
-      "snapshot_id": "0ce29e057e6e1606"
+      "snapshot_id": "b04da01cf8840018"
     }
   },
   "pm": {
@@ -3430,8 +3419,8 @@
       "available_note": ""
     },
     "pm_session": {
-      "lock": "286684 2026-12-23T02:43:12Z",
-      "fresh": false
+      "lock": "268268 2026-12-23T04:47:21Z",
+      "fresh": true
     },
     "sterling_up": true,
     "fleets": [
@@ -3439,16 +3428,16 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 122
+        "monitor_last_pass_min": 128
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 122
+        "monitor_last_pass_min": 128
       }
     ]
   },
-  "snapshot_id": "13595e3178dc390f",
-  "published_at": "2026-12-23T04:46:08Z"
+  "snapshot_id": "54ffd0b727f68c8e",
+  "published_at": "2026-12-23T04:51:50Z"
 }
