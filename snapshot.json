@@ -8,7 +8,7 @@
         "tier": "Pro",
         "projected": 143,
         "used": 55,
-        "at": 1797995373,
+        "at": 1797995879,
         "reset": "02:42 on 27 Dec",
         "spark": [
           [
@@ -350,7 +350,7 @@
         ],
         "trail": [
           [
-            38.4,
+            38.5,
             0.0
           ]
         ]
@@ -363,7 +363,7 @@
         "mult": "20x",
         "projected": 130,
         "used": 73,
-        "at": 1797995373,
+        "at": 1797995879,
         "reset": "Dec 25, 9pm (America/Los_Angeles)",
         "spark": [
           [
@@ -881,7 +881,7 @@
             72.0
           ],
           [
-            56.1,
+            56.2,
             73.0
           ]
         ]
@@ -2653,7 +2653,7 @@
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": true,
+        "monitor_alive": false,
         "last_pass_at": 1797993823
       },
       "runstate": {
@@ -2672,7 +2672,7 @@
           "up": false
         },
         "monitor": {
-          "up": true
+          "up": false
         }
       },
       "units": [],
@@ -2890,7 +2890,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-23T03:12:27Z",
+          "updated": "2026-12-23T03:18:00Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -2904,18 +2904,24 @@
           ]
         }
       },
-      "snapshot_id": "cee2bf1a73a221cd"
+      "snapshot_id": "1e429bbd7bada279"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "PHONE-APP-PACK",
+            "kind": "escalate",
+            "raised_at": 1797995814
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
         "ctx_proxy_basis": "unavailable",
-        "monitor_alive": true,
+        "monitor_alive": false,
         "last_pass_at": 1797993835
       },
       "runstate": {
@@ -2934,7 +2940,7 @@
           "up": false
         },
         "monitor": {
-          "up": true
+          "up": false
         }
       },
       "units": [
@@ -2943,15 +2949,19 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 18,
-          "last_commit_at": 1797995525,
-          "head": "d1b57809",
+          "ctx_pct": 31,
+          "last_commit_at": 1797995719,
+          "head": "8c8466a4",
           "subfence": {
             "done": 7,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "8c8466a4",
+              "at": 1797995719
+            },
             {
               "sha": "d1b57809",
               "at": 1797995525
@@ -2967,10 +2977,6 @@
             {
               "sha": "29b47bac",
               "at": 1797995345
-            },
-            {
-              "sha": "34409274",
-              "at": 1797995118
             }
           ],
           "fences": {
@@ -2984,17 +2990,25 @@
         {
           "id": "PHONE-APP-PACK",
           "status": "building",
-          "stage": "phase-4 review",
-          "stage_i": 5,
+          "stage": "interviewing",
+          "stage_i": 2,
           "ctx_pct": 26,
-          "last_commit_at": 1797994238,
-          "head": "97e0fbda",
+          "last_commit_at": 1797995831,
+          "head": "e830cf13",
           "subfence": {
             "done": 10,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "e830cf13",
+              "at": 1797995831
+            },
+            {
+              "sha": "39ab1c9f",
+              "at": 1797995813
+            },
             {
               "sha": "97e0fbda",
               "at": 1797994238
@@ -3006,14 +3020,6 @@
             {
               "sha": "4e96b499",
               "at": 1797991943
-            },
-            {
-              "sha": "a4239883",
-              "at": 1797986554
-            },
-            {
-              "sha": "bb75b931",
-              "at": 1797986468
             }
           ],
           "fences": {
@@ -3022,14 +3028,14 @@
             "build": true,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "PHONE-LINE-CONTROLS",
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 46,
+          "ctx_pct": 50,
           "last_commit_at": 1797990331,
           "head": "79affdec",
           "subfence": {
@@ -3368,7 +3374,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-23T03:12:27Z",
+          "updated": "2026-12-23T03:18:00Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3382,7 +3388,7 @@
           ]
         }
       },
-      "snapshot_id": "be98888345d9fcec"
+      "snapshot_id": "6d73382984760f0b"
     }
   },
   "pm": {
@@ -3409,16 +3415,16 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 31
+        "monitor_last_pass_min": 37
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 31
+        "monitor_last_pass_min": 37
       }
     ]
   },
-  "snapshot_id": "368d3d579daee87a",
-  "published_at": "2026-12-23T03:15:29Z"
+  "snapshot_id": "9c83618a47606029",
+  "published_at": "2026-12-23T03:21:08Z"
 }
