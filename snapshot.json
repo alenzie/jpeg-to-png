@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 144,
+        "projected": 143,
         "used": 54,
-        "at": 1797990762,
+        "at": 1797991240,
         "reset": "02:42 on 27 Dec",
         "spark": [
           [
@@ -338,11 +338,15 @@
           [
             1797987600,
             140
+          ],
+          [
+            1797991200,
+            143
           ]
         ],
         "trail": [
           [
-            37.6,
+            37.7,
             0.0
           ]
         ]
@@ -355,7 +359,7 @@
         "mult": "20x",
         "projected": 130,
         "used": 72,
-        "at": 1797990762,
+        "at": 1797991240,
         "reset": "Dec 25, 9pm (America/Los_Angeles)",
         "spark": [
           [
@@ -681,6 +685,10 @@
           [
             1797987600,
             131
+          ],
+          [
+            1797991200,
+            130
           ]
         ],
         "trail": [
@@ -857,7 +865,11 @@
             71.0
           ],
           [
-            55.3,
+            55.0,
+            72.0
+          ],
+          [
+            55.4,
             72.0
           ]
         ]
@@ -868,7 +880,7 @@
       "codex": {
         "B": [
           [
-            1794103162,
+            1794104187,
             69.0
           ],
           [
@@ -1730,13 +1742,17 @@
           [
             1797987710,
             52.0
+          ],
+          [
+            1797991240,
+            54.0
           ]
         ]
       },
       "claude": {
         "B": [
           [
-            1794103162,
+            1794104187,
             26.0
           ],
           [
@@ -2598,6 +2614,10 @@
           [
             1797987710,
             72.0
+          ],
+          [
+            1797991240,
+            72.0
           ]
         ]
       }
@@ -2833,7 +2853,7 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 144,
+              "proj": 143,
               "target": 100,
               "used": 54,
               "day": 3,
@@ -2850,7 +2870,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-23T01:52:44Z",
+          "updated": "2026-12-23T02:00:41Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -2864,13 +2884,19 @@
           ]
         }
       },
-      "snapshot_id": "1685bb5d089b52b2"
+      "snapshot_id": "b7b1a52e537aeb22"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "PHONE-LINE-CONTROLS",
+            "kind": "escalate",
+            "raised_at": 1797990906
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -2903,15 +2929,19 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 31,
-          "last_commit_at": 1797990030,
-          "head": "c0d379d4",
+          "ctx_pct": 32,
+          "last_commit_at": 1797991214,
+          "head": "299fda97",
           "subfence": {
             "done": 3,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "299fda97",
+              "at": 1797991214
+            },
             {
               "sha": "c0d379d4",
               "at": 1797990030
@@ -2927,10 +2957,6 @@
             {
               "sha": "1df5dbc4",
               "at": 1797989097
-            },
-            {
-              "sha": "81117e22",
-              "at": 1797988365
             }
           ],
           "fences": {
@@ -2987,8 +3013,8 @@
         {
           "id": "PHONE-LINE-CONTROLS",
           "status": "building",
-          "stage": "subfencing",
-          "stage_i": 4,
+          "stage": "interviewing",
+          "stage_i": 2,
           "ctx_pct": 16,
           "last_commit_at": 1797990331,
           "head": "79affdec",
@@ -3025,7 +3051,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "STAFF-TEXT-AI-PACK",
@@ -3344,7 +3370,7 @@
           ]
         }
       },
-      "snapshot_id": "7b3041d0358f1f3b"
+      "snapshot_id": "2fb1704dd7696578"
     }
   },
   "pm": {
@@ -3371,16 +3397,16 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 59
+        "monitor_last_pass_min": 64
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 59
+        "monitor_last_pass_min": 64
       }
     ]
   },
-  "snapshot_id": "ae628e35ab69816d",
-  "published_at": "2026-12-23T01:55:14Z"
+  "snapshot_id": "dd1bd63f3929ddc7",
+  "published_at": "2026-12-23T02:00:44Z"
 }
