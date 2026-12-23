@@ -861,7 +861,7 @@
             70.0
           ],
           [
-            54.6,
+            54.7,
             71.0
           ]
         ]
@@ -2868,13 +2868,19 @@
           ]
         }
       },
-      "snapshot_id": "9437b2844db1a9ab"
+      "snapshot_id": "012e7047716f8f33"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "PHONE-LINE-CONTROLS",
+            "kind": "needs-owner",
+            "raised_at": 1797987067
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -2907,7 +2913,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 34,
+          "ctx_pct": 35,
           "last_commit_at": 1797985941,
           "head": "721f9aa9",
           "subfence": {
@@ -2991,17 +2997,25 @@
         {
           "id": "PHONE-LINE-CONTROLS",
           "status": "building",
-          "stage": "subfencing",
-          "stage_i": 4,
-          "ctx_pct": 27,
-          "last_commit_at": 1797985756,
-          "head": "f380e150",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 28,
+          "last_commit_at": 1797987039,
+          "head": "9b663ebe",
           "subfence": {
             "done": 1,
             "total": 8
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "9b663ebe",
+              "at": 1797987039
+            },
+            {
+              "sha": "28004baa",
+              "at": 1797987008
+            },
             {
               "sha": "f380e150",
               "at": 1797985756
@@ -3013,14 +3027,6 @@
             {
               "sha": "6655bd98",
               "at": 1797985717
-            },
-            {
-              "sha": "84210fa5",
-              "at": 1797985670
-            },
-            {
-              "sha": "51d3f80a",
-              "at": 1797985606
             }
           ],
           "fences": {
@@ -3029,7 +3035,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "STAFF-TEXT-AI-PACK",
@@ -3348,7 +3354,7 @@
           ]
         }
       },
-      "snapshot_id": "a6e6759ec91abf25"
+      "snapshot_id": "968d9a3b09bf7ae7"
     }
   },
   "pm": {
@@ -3375,16 +3381,16 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 60
+        "monitor_last_pass_min": 65
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 60
+        "monitor_last_pass_min": 65
       }
     ]
   },
-  "snapshot_id": "afe7e1900b953b95",
-  "published_at": "2026-12-23T00:47:47Z"
+  "snapshot_id": "f91da943c5cd3fbe",
+  "published_at": "2026-12-23T00:53:27Z"
 }
