@@ -366,7 +366,7 @@
         ],
         "trail": [
           [
-            56.5,
+            56.6,
             0.0
           ]
         ]
@@ -3052,13 +3052,19 @@
           ]
         }
       },
-      "snapshot_id": "3a336f62af55a61a"
+      "snapshot_id": "ad33d2609a302057"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "CALL-REVIEW",
+            "kind": "needs-owner",
+            "raised_at": 1798105011
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3089,8 +3095,8 @@
         {
           "id": "CALL-REVIEW",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
+          "stage": "interviewing",
+          "stage_i": 2,
           "ctx_pct": 50,
           "last_commit_at": null,
           "head": null,
@@ -3106,14 +3112,14 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "TEXT-EXTRAS",
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 11,
+          "ctx_pct": 32,
           "last_commit_at": 1798104864,
           "head": "34a080f8",
           "subfence": {
@@ -3468,7 +3474,7 @@
           ]
         }
       },
-      "snapshot_id": "d48ff2f4c901719d"
+      "snapshot_id": "3b2936867fe40dff"
     }
   },
   "pm": {
@@ -3495,16 +3501,16 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 1853
+        "monitor_last_pass_min": 1858
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 1853
+        "monitor_last_pass_min": 1858
       }
     ]
   },
-  "snapshot_id": "e9f8badc5583444e",
-  "published_at": "2026-12-24T09:36:49Z"
+  "snapshot_id": "72475f1b59521194",
+  "published_at": "2026-12-24T09:42:19Z"
 }
