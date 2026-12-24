@@ -1061,7 +1061,7 @@
             87.0
           ],
           [
-            79.6,
+            79.7,
             87.0
           ]
         ]
@@ -1072,7 +1072,7 @@
       "codex": {
         "B": [
           [
-            1794250096,
+            1794251060,
             92.0
           ],
           [
@@ -1976,7 +1976,7 @@
       "claude": {
         "B": [
           [
-            1794250096,
+            1794251060,
             40.0
           ],
           [
@@ -3109,7 +3109,7 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 122,
+              "proj": 119,
               "target": 100,
               "used": 74,
               "day": 5,
@@ -3118,7 +3118,7 @@
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": 111,
+              "proj": 109,
               "target": 100,
               "used": 87,
               "day": 6,
@@ -3126,7 +3126,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-24T16:52:27Z",
+          "updated": "2026-12-24T18:48:38Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3140,7 +3140,7 @@
           ]
         }
       },
-      "snapshot_id": "08d79e35e64ed034"
+      "snapshot_id": "7e325e49cddb9aa1"
     },
     "outbound": {
       "schema": 1,
@@ -3151,16 +3151,6 @@
             "id": "CALL-REVIEW",
             "kind": "escalate",
             "raised_at": 1798118501
-          },
-          {
-            "id": "TEXT-EXTRAS",
-            "kind": "escalate",
-            "raised_at": 1798131770
-          },
-          {
-            "id": "VISIT-VOICE-PACK",
-            "kind": "escalate",
-            "raised_at": 1798130970
           }
         ]
       },
@@ -3236,16 +3226,25 @@
         {
           "id": "TEXT-EXTRAS",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 28,
+          "stage": "phase-4 review",
+          "stage_i": 5,
+          "ctx_pct": 29,
           "last_commit_at": 1798131791,
           "head": "b8a02c1b",
           "subfence": {
             "done": 11,
             "total": 11
           },
-          "review_rounds": [],
+          "review_rounds": [
+            {
+              "round": 1,
+              "seats": "gpt-6.1-terra high",
+              "must": 0,
+              "should": 1,
+              "could": 0,
+              "nit": 0
+            }
+          ],
           "commits": [
             {
               "sha": "b8a02c1b",
@@ -3274,18 +3273,18 @@
             "build": true,
             "review": true
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "VISIT-VOICE-PACK",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 36,
+          "stage": "subfencing",
+          "stage_i": 4,
+          "ctx_pct": 23,
           "last_commit_at": 1798130952,
           "head": "6e60a8b1",
           "subfence": {
-            "done": 6,
+            "done": 7,
             "total": 11
           },
           "review_rounds": [],
@@ -3317,7 +3316,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         }
       ],
       "eligible": [
@@ -3563,7 +3562,7 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 122,
+              "proj": 119,
               "target": 100,
               "used": 74,
               "day": 5,
@@ -3572,7 +3571,7 @@
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": 111,
+              "proj": 109,
               "target": 100,
               "used": 87,
               "day": 6,
@@ -3580,7 +3579,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-24T16:52:27Z",
+          "updated": "2026-12-24T18:48:38Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3594,7 +3593,7 @@
           ]
         }
       },
-      "snapshot_id": "3f08db6c9002869b"
+      "snapshot_id": "31836b6dbbd182ed"
     }
   },
   "pm": {
@@ -3621,16 +3620,16 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 2403
+        "monitor_last_pass_min": 2409
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 2403
+        "monitor_last_pass_min": 2409
       }
     ]
   },
-  "snapshot_id": "05c5315d00dd53b9",
-  "published_at": "2026-12-24T18:47:08Z"
+  "snapshot_id": "ff5b7e2187662e3a",
+  "published_at": "2026-12-24T18:52:48Z"
 }
