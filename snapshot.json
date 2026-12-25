@@ -8,7 +8,7 @@
         "tier": "Pro",
         "projected": 122,
         "used": 87,
-        "at": 1798193438,
+        "at": 1798193799,
         "reset": "02:42 on 27 Dec",
         "spark": [
           [
@@ -413,9 +413,9 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": 111,
-        "used": 99,
-        "at": 1798193438,
+        "projected": 113,
+        "used": 100,
+        "at": 1798193799,
         "reset": "Dec 25, 9pm (America/Los_Angeles)",
         "spark": [
           [
@@ -1161,7 +1161,7 @@
             99.0
           ],
           [
-            88.8,
+            88.9,
             99.0
           ]
         ]
@@ -3266,15 +3266,15 @@
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": 111,
+              "proj": 113,
               "target": 100,
-              "used": 99,
+              "used": 100,
               "day": 7,
               "active": null,
               "wall": false
             }
           },
-          "updated": "2026-12-25T10:10:44Z",
+          "updated": "2026-12-25T10:20:56Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3288,7 +3288,7 @@
           ]
         }
       },
-      "snapshot_id": "16cb171b71334a7a"
+      "snapshot_id": "383b7f224cb125b5"
     },
     "outbound": {
       "schema": 1,
@@ -3304,11 +3304,6 @@
             "id": "CONCURRENCY-SPINE",
             "kind": "escalate",
             "raised_at": 1798190623
-          },
-          {
-            "id": "SQUARE-SALON-PACK",
-            "kind": "needs-owner",
-            "raised_at": 1798193422
           }
         ]
       },
@@ -3343,15 +3338,19 @@
           "status": "building",
           "stage": "interviewing",
           "stage_i": 2,
-          "ctx_pct": 15,
-          "last_commit_at": 1798192219,
-          "head": "ff94b0a4",
+          "ctx_pct": 17,
+          "last_commit_at": 1798193877,
+          "head": "4928a2be",
           "subfence": {
             "done": 0,
-            "total": 8
+            "total": 7
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "4928a2be",
+              "at": 1798193877
+            },
             {
               "sha": "ff94b0a4",
               "at": 1798192219
@@ -3367,10 +3366,6 @@
             {
               "sha": "93a433ba",
               "at": 1798190938
-            },
-            {
-              "sha": "c4f94183",
-              "at": 1798190874
             }
           ],
           "fences": {
@@ -3472,15 +3467,19 @@
           "status": "building",
           "stage": "building",
           "stage_i": 3,
-          "ctx_pct": 30,
-          "last_commit_at": 1798192977,
-          "head": "6373f595",
+          "ctx_pct": 31,
+          "last_commit_at": 1798193781,
+          "head": "bb5bd223",
           "subfence": {
             "done": 0,
             "total": 8
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "bb5bd223",
+              "at": 1798193781
+            },
             {
               "sha": "6373f595",
               "at": 1798192977
@@ -3496,10 +3495,6 @@
             {
               "sha": "004ddb25",
               "at": 1798188696
-            },
-            {
-              "sha": "3a0ff8e7",
-              "at": 1798188257
             }
           ],
           "fences": {
@@ -3535,33 +3530,11 @@
         {
           "id": "SQUARE-SALON-PACK",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 27,
-          "last_commit_at": null,
-          "head": null,
-          "subfence": {
-            "done": 0,
-            "total": null
-          },
-          "review_rounds": [],
-          "commits": [],
-          "fences": {
-            "plan": false,
-            "synth": false,
-            "build": false,
-            "review": false
-          },
-          "gate_open": true
-        },
-        {
-          "id": "STOP-ERASE-PACK",
-          "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 36,
-          "last_commit_at": 1798193418,
-          "head": "d633e750",
+          "ctx_pct": 27,
+          "last_commit_at": 1798194019,
+          "head": "4081204b",
           "subfence": {
             "done": 0,
             "total": null
@@ -3569,24 +3542,67 @@
           "review_rounds": [],
           "commits": [
             {
+              "sha": "4081204b",
+              "at": 1798194019
+            },
+            {
+              "sha": "a7ac8f19",
+              "at": 1798193419
+            },
+            {
+              "sha": "29da3602",
+              "at": 1798193368
+            },
+            {
+              "sha": "9931f2d0",
+              "at": 1798193205
+            },
+            {
+              "sha": "d569c75a",
+              "at": 1798192828
+            }
+          ],
+          "fences": {
+            "plan": false,
+            "synth": true,
+            "build": false,
+            "review": false
+          },
+          "gate_open": false
+        },
+        {
+          "id": "STOP-ERASE-PACK",
+          "status": "building",
+          "stage": "planning",
+          "stage_i": 1,
+          "ctx_pct": 17,
+          "last_commit_at": 1798194052,
+          "head": "89c6cff6",
+          "subfence": {
+            "done": 0,
+            "total": 10
+          },
+          "review_rounds": [],
+          "commits": [
+            {
+              "sha": "89c6cff6",
+              "at": 1798194052
+            },
+            {
+              "sha": "5a653395",
+              "at": 1798193880
+            },
+            {
+              "sha": "43901a60",
+              "at": 1798193866
+            },
+            {
               "sha": "d633e750",
               "at": 1798193418
             },
             {
               "sha": "042e453e",
               "at": 1798193381
-            },
-            {
-              "sha": "26f33da0",
-              "at": 1798193015
-            },
-            {
-              "sha": "a488507f",
-              "at": 1798193003
-            },
-            {
-              "sha": "2620c3b5",
-              "at": 1798192953
             }
           ],
           "fences": {
@@ -3846,15 +3862,15 @@
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": 111,
+              "proj": 113,
               "target": 100,
-              "used": 99,
+              "used": 100,
               "day": 7,
               "active": null,
               "wall": false
             }
           },
-          "updated": "2026-12-25T10:10:44Z",
+          "updated": "2026-12-25T10:20:56Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3868,7 +3884,7 @@
           ]
         }
       },
-      "snapshot_id": "1cb9157075e41e07"
+      "snapshot_id": "a8f02a420e74284c"
     }
   },
   "pm": {
@@ -3895,16 +3911,16 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 3331
+        "monitor_last_pass_min": 3337
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 3331
+        "monitor_last_pass_min": 3337
       }
     ]
   },
-  "snapshot_id": "00888222071c3cb2",
-  "published_at": "2026-12-25T10:15:37Z"
+  "snapshot_id": "f5588317a852cba0",
+  "published_at": "2026-12-25T10:21:21Z"
 }
