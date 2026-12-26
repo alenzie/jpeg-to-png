@@ -426,7 +426,7 @@
         ],
         "trail": [
           [
-            0.0,
+            0.1,
             0.0
           ]
         ]
@@ -3268,7 +3268,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-26T22:43:26Z",
+          "updated": "2026-12-26T22:44:43Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3282,7 +3282,7 @@
           ]
         }
       },
-      "snapshot_id": "c05f8c95f20a9e7a"
+      "snapshot_id": "aabd7ded6d962d8a"
     },
     "outbound": {
       "schema": 1,
@@ -3419,19 +3419,58 @@
           "gate_open": true
         },
         {
+          "id": "GO-LIVE-SAFE",
+          "status": "building",
+          "stage": "planning",
+          "stage_i": 1,
+          "ctx_pct": 21,
+          "last_commit_at": null,
+          "head": null,
+          "subfence": {
+            "done": 0,
+            "total": null
+          },
+          "review_rounds": [],
+          "commits": [],
+          "fences": {
+            "plan": false,
+            "synth": false,
+            "build": false,
+            "review": false
+          },
+          "gate_open": false
+        },
+        {
           "id": "META-CHANNELS-PACK",
           "status": "building",
           "stage": "phase-4 review",
           "stage_i": 5,
-          "ctx_pct": 28,
-          "last_commit_at": 1798324838,
-          "head": "51bedd8f",
+          "ctx_pct": 29,
+          "last_commit_at": 1798325189,
+          "head": "318107cd",
           "subfence": {
             "done": 8,
             "total": 8
           },
-          "review_rounds": [],
+          "review_rounds": [
+            {
+              "round": 1,
+              "seats": "codex gpt-6.1-terrahigh breadth",
+              "must": 0,
+              "should": 1,
+              "could": 0,
+              "nit": 0
+            }
+          ],
           "commits": [
+            {
+              "sha": "318107cd",
+              "at": 1798325189
+            },
+            {
+              "sha": "45cad529",
+              "at": 1798325102
+            },
             {
               "sha": "51bedd8f",
               "at": 1798324838
@@ -3441,16 +3480,8 @@
               "at": 1798324819
             },
             {
-              "sha": "58da7eb3",
-              "at": 1798324058
-            },
-            {
-              "sha": "c08b6e3d",
-              "at": 1798324027
-            },
-            {
-              "sha": "c70dd17b",
-              "at": 1798317394
+              "sha": "8f11d4a2",
+              "at": 1798324811
             }
           ],
           "fences": {
@@ -3509,15 +3540,19 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 17,
-          "last_commit_at": 1798325023,
-          "head": "86413e40",
+          "ctx_pct": 18,
+          "last_commit_at": 1798325109,
+          "head": "4650a56f",
           "subfence": {
             "done": 10,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "4650a56f",
+              "at": 1798325109
+            },
             {
               "sha": "86413e40",
               "at": 1798325023
@@ -3533,10 +3568,6 @@
             {
               "sha": "8fb7af15",
               "at": 1798324139
-            },
-            {
-              "sha": "5445bbec",
-              "at": 1798323294
             }
           ],
           "fences": {
@@ -3550,7 +3581,6 @@
       ],
       "eligible": [
         "NATIVE-CALL-APPS",
-        "GO-LIVE-SAFE",
         "HELP-ARTICLES",
         "ACCT-LEVELS-4-VERIFIED"
       ],
@@ -3805,7 +3835,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-26T22:43:26Z",
+          "updated": "2026-12-26T22:44:43Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3819,7 +3849,7 @@
           ]
         }
       },
-      "snapshot_id": "ab37ffd865297f25"
+      "snapshot_id": "341915fe786b2980"
     }
   },
   "pm": {
@@ -3846,16 +3876,16 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 5520
+        "monitor_last_pass_min": 5526
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 5520
+        "monitor_last_pass_min": 5526
       }
     ]
   },
-  "snapshot_id": "fa36abcdcc039e72",
-  "published_at": "2026-12-26T22:44:21Z"
+  "snapshot_id": "ef40195a685ccbf3",
+  "published_at": "2026-12-26T22:49:54Z"
 }
