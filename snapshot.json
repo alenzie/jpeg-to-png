@@ -3148,11 +3148,11 @@
           "since": "2026-11-05T10:50:26Z",
           "pools": {
             "codex": {
-              "verdict": "UNDERBURN",
-              "proj": 4,
+              "verdict": "IN_BAND",
+              "proj": 80,
               "target": 100,
               "used": 3,
-              "day": 6,
+              "day": 1,
               "active": null,
               "wall": false
             },
@@ -3166,7 +3166,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-26T05:03:44Z",
+          "updated": "2026-12-26T05:12:03Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3180,7 +3180,7 @@
           ]
         }
       },
-      "snapshot_id": "0ec4250620ac8901"
+      "snapshot_id": "0668cacf09115f3b"
     },
     "outbound": {
       "schema": 1,
@@ -3196,11 +3196,6 @@
             "id": "CONCURRENCY-SPINE",
             "kind": "escalate",
             "raised_at": 1798190623
-          },
-          {
-            "id": "STOP-ERASE-PACK",
-            "kind": "escalate",
-            "raised_at": 1798194193
           }
         ]
       },
@@ -3311,7 +3306,7 @@
           "fences": {
             "plan": true,
             "synth": true,
-            "build": true,
+            "build": false,
             "review": false
           },
           "gate_open": false
@@ -3362,17 +3357,21 @@
         {
           "id": "META-CHANNELS-PACK",
           "status": "building",
-          "stage": "building",
-          "stage_i": 3,
-          "ctx_pct": 32,
-          "last_commit_at": 1798261392,
-          "head": "11b28f23",
+          "stage": "subfencing",
+          "stage_i": 4,
+          "ctx_pct": 22,
+          "last_commit_at": 1798261819,
+          "head": "a36a1367",
           "subfence": {
-            "done": 0,
+            "done": 1,
             "total": 8
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "a36a1367",
+              "at": 1798261819
+            },
             {
               "sha": "11b28f23",
               "at": 1798261392
@@ -3388,10 +3387,6 @@
             {
               "sha": "6373f595",
               "at": 1798192977
-            },
-            {
-              "sha": "a35e799a",
-              "at": 1798189356
             }
           ],
           "fences": {
@@ -3407,15 +3402,36 @@
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 32,
-          "last_commit_at": null,
-          "head": null,
+          "ctx_pct": 34,
+          "last_commit_at": 1798261828,
+          "head": "34f421c0",
           "subfence": {
             "done": 0,
             "total": null
           },
           "review_rounds": [],
-          "commits": [],
+          "commits": [
+            {
+              "sha": "34f421c0",
+              "at": 1798261828
+            },
+            {
+              "sha": "d6edc6ec",
+              "at": 1798261444
+            },
+            {
+              "sha": "f3e93614",
+              "at": 1798192895
+            },
+            {
+              "sha": "a3e4574d",
+              "at": 1798192842
+            },
+            {
+              "sha": "f222e00e",
+              "at": 1798192782
+            }
+          ],
           "fences": {
             "plan": false,
             "synth": true,
@@ -3429,15 +3445,19 @@
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 31,
-          "last_commit_at": 1798261381,
-          "head": "2e544cbc",
+          "ctx_pct": 32,
+          "last_commit_at": 1798261810,
+          "head": "84f6403f",
           "subfence": {
             "done": 0,
-            "total": null
+            "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "84f6403f",
+              "at": 1798261810
+            },
             {
               "sha": "2e544cbc",
               "at": 1798261381
@@ -3453,10 +3473,6 @@
             {
               "sha": "29da3602",
               "at": 1798193368
-            },
-            {
-              "sha": "9931f2d0",
-              "at": 1798193205
             }
           ],
           "fences": {
@@ -3470,17 +3486,21 @@
         {
           "id": "STOP-ERASE-PACK",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 19,
-          "last_commit_at": 1798261334,
-          "head": "460bcc92",
+          "stage": "planning",
+          "stage_i": 1,
+          "ctx_pct": 20,
+          "last_commit_at": 1798261984,
+          "head": "83bf5965",
           "subfence": {
             "done": 0,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "83bf5965",
+              "at": 1798261984
+            },
             {
               "sha": "460bcc92",
               "at": 1798261334
@@ -3496,19 +3516,15 @@
             {
               "sha": "b896b244",
               "at": 1798194191
-            },
-            {
-              "sha": "89c6cff6",
-              "at": 1798194052
             }
           ],
           "fences": {
-            "plan": false,
+            "plan": true,
             "synth": true,
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         }
       ],
       "eligible": [
@@ -3749,11 +3765,11 @@
           "since": "2026-11-05T10:50:26Z",
           "pools": {
             "codex": {
-              "verdict": "UNDERBURN",
-              "proj": 4,
+              "verdict": "IN_BAND",
+              "proj": 80,
               "target": 100,
               "used": 3,
-              "day": 6,
+              "day": 1,
               "active": null,
               "wall": false
             },
@@ -3767,7 +3783,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-26T05:03:44Z",
+          "updated": "2026-12-26T05:12:03Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3781,7 +3797,7 @@
           ]
         }
       },
-      "snapshot_id": "fca930228bf4d33e"
+      "snapshot_id": "ef4283c3ead15b30"
     }
   },
   "pm": {
@@ -3808,16 +3824,16 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 4465
+        "monitor_last_pass_min": 4470
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 4465
+        "monitor_last_pass_min": 4470
       }
     ]
   },
-  "snapshot_id": "693d401dabe1730a",
-  "published_at": "2026-12-26T05:08:52Z"
+  "snapshot_id": "f908682782875720",
+  "published_at": "2026-12-26T05:14:23Z"
 }
