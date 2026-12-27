@@ -1129,7 +1129,7 @@
             99.0
           ],
           [
-            12.4,
+            12.5,
             99.0
           ]
         ]
@@ -1140,8 +1140,8 @@
       "codex": {
         "B": [
           [
-            1794448456,
-            16.0
+            1794448790,
+            17.0
           ],
           [
             1794464237,
@@ -2092,8 +2092,8 @@
       "claude": {
         "B": [
           [
-            1794448456,
-            66.0
+            1794448790,
+            67.0
           ],
           [
             1794464237,
@@ -3302,9 +3302,9 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 113,
+              "proj": 164,
               "target": 100,
-              "used": 2,
+              "used": 3,
               "day": 1,
               "active": null,
               "wall": false
@@ -3319,7 +3319,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-27T01:51:56Z",
+          "updated": "2026-12-27T01:58:57Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3333,18 +3333,13 @@
           ]
         }
       },
-      "snapshot_id": "1a62589433d390f8"
+      "snapshot_id": "a6e3d8e570dd0606"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
         "active": true,
         "units": [
-          {
-            "id": "CALL-QUEUE-PACK",
-            "kind": "escalate",
-            "raised_at": null
-          },
           {
             "id": "CONCURRENCY-SPINE",
             "kind": "escalate",
@@ -3386,9 +3381,9 @@
         {
           "id": "CALL-QUEUE-PACK",
           "status": "building",
-          "stage": "subfencing",
-          "stage_i": 4,
-          "ctx_pct": 28,
+          "stage": "phase-4 review",
+          "stage_i": 5,
+          "ctx_pct": 12,
           "last_commit_at": 1798336366,
           "head": "4f4a6406",
           "subfence": {
@@ -3424,7 +3419,7 @@
             "build": true,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "CONCURRENCY-SPINE",
@@ -3475,14 +3470,22 @@
           "stage": "planning",
           "stage_i": 1,
           "ctx_pct": 36,
-          "last_commit_at": 1798336281,
-          "head": "c6ff8305",
+          "last_commit_at": 1798336700,
+          "head": "59c29ec0",
           "subfence": {
             "done": 0,
             "total": null
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "59c29ec0",
+              "at": 1798336700
+            },
+            {
+              "sha": "6faa7001",
+              "at": 1798336688
+            },
             {
               "sha": "c6ff8305",
               "at": 1798336281
@@ -3494,14 +3497,6 @@
             {
               "sha": "a1abaa31",
               "at": 1798335755
-            },
-            {
-              "sha": "30575386",
-              "at": 1798335733
-            },
-            {
-              "sha": "3c608f19",
-              "at": 1798335175
             }
           ],
           "fences": {
@@ -3855,7 +3850,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-27T01:51:56Z",
+          "updated": "2026-12-27T01:56:50Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3869,7 +3864,7 @@
           ]
         }
       },
-      "snapshot_id": "5169dcff0342ea15"
+      "snapshot_id": "0bbeb2cab5004245"
     }
   },
   "pm": {
@@ -3896,16 +3891,16 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 5709
+        "monitor_last_pass_min": 5715
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 5709
+        "monitor_last_pass_min": 5715
       }
     ]
   },
-  "snapshot_id": "56c7d5c2c1f48ac4",
-  "published_at": "2026-12-27T01:53:10Z"
+  "snapshot_id": "3384bd09be968ac5",
+  "published_at": "2026-12-27T01:58:58Z"
 }
