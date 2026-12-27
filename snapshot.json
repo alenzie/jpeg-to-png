@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 119,
+        "projected": 113,
         "used": 2,
-        "at": 1798335790,
+        "at": 1798336314,
         "reset": "14:53 on 2 Jan",
         "spark": [
           [
@@ -434,7 +434,7 @@
         ],
         "trail": [
           [
-            1.7,
+            1.8,
             0.0
           ]
         ]
@@ -447,7 +447,7 @@
         "mult": "20x",
         "projected": null,
         "used": 17,
-        "at": 1798335790,
+        "at": 1798336314,
         "reset": "Jan 1, 2027, 9pm (America/Los_Angeles) · day 1 o",
         "spark": [
           [
@@ -1140,7 +1140,7 @@
       "codex": {
         "B": [
           [
-            1794448050,
+            1794448456,
             16.0
           ],
           [
@@ -2092,7 +2092,7 @@
       "claude": {
         "B": [
           [
-            1794448050,
+            1794448456,
             66.0
           ],
           [
@@ -3047,8 +3047,14 @@
     "flowmaster": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "HUB-READY-PACK",
+            "kind": "needs-owner",
+            "raised_at": 1798336195
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3079,9 +3085,9 @@
         {
           "id": "HUB-READY-PACK",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
-          "ctx_pct": 29,
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 30,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3096,7 +3102,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [],
@@ -3296,7 +3302,7 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 119,
+              "proj": 113,
               "target": 100,
               "used": 2,
               "day": 1,
@@ -3313,7 +3319,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-27T01:43:11Z",
+          "updated": "2026-12-27T01:51:56Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3327,7 +3333,7 @@
           ]
         }
       },
-      "snapshot_id": "3d1166e4696f4844"
+      "snapshot_id": "1a62589433d390f8"
     },
     "outbound": {
       "schema": 1,
@@ -3337,7 +3343,7 @@
           {
             "id": "CALL-QUEUE-PACK",
             "kind": "escalate",
-            "raised_at": 1798324853
+            "raised_at": null
           },
           {
             "id": "CONCURRENCY-SPINE",
@@ -3380,17 +3386,21 @@
         {
           "id": "CALL-QUEUE-PACK",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
+          "stage": "subfencing",
+          "stage_i": 4,
           "ctx_pct": 28,
-          "last_commit_at": 1798333372,
-          "head": "ff39be12",
+          "last_commit_at": 1798336366,
+          "head": "4f4a6406",
           "subfence": {
             "done": 7,
             "total": 7
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "4f4a6406",
+              "at": 1798336366
+            },
             {
               "sha": "ff39be12",
               "at": 1798333372
@@ -3406,16 +3416,12 @@
             {
               "sha": "ab89fdfb",
               "at": 1798327182
-            },
-            {
-              "sha": "1a9341e0",
-              "at": 1798326757
             }
           ],
           "fences": {
             "plan": true,
             "synth": true,
-            "build": false,
+            "build": true,
             "review": false
           },
           "gate_open": true
@@ -3468,15 +3474,23 @@
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 34,
-          "last_commit_at": 1798335755,
-          "head": "a1abaa31",
+          "ctx_pct": 36,
+          "last_commit_at": 1798336281,
+          "head": "c6ff8305",
           "subfence": {
             "done": 0,
             "total": null
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "c6ff8305",
+              "at": 1798336281
+            },
+            {
+              "sha": "fb18c391",
+              "at": 1798336266
+            },
             {
               "sha": "a1abaa31",
               "at": 1798335755
@@ -3488,14 +3502,6 @@
             {
               "sha": "3c608f19",
               "at": 1798335175
-            },
-            {
-              "sha": "cb5a9203",
-              "at": 1798335160
-            },
-            {
-              "sha": "ae2f2d64",
-              "at": 1798334556
             }
           ],
           "fences": {
@@ -3832,7 +3838,7 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 119,
+              "proj": 113,
               "target": 100,
               "used": 2,
               "day": 1,
@@ -3849,7 +3855,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-27T01:43:11Z",
+          "updated": "2026-12-27T01:51:56Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3863,7 +3869,7 @@
           ]
         }
       },
-      "snapshot_id": "02c7116e6a147954"
+      "snapshot_id": "5169dcff0342ea15"
     }
   },
   "pm": {
@@ -3890,16 +3896,16 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 5703
+        "monitor_last_pass_min": 5709
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 5703
+        "monitor_last_pass_min": 5709
       }
     ]
   },
-  "snapshot_id": "b0731e7407e3df38",
-  "published_at": "2026-12-27T01:47:32Z"
+  "snapshot_id": "56c7d5c2c1f48ac4",
+  "published_at": "2026-12-27T01:53:10Z"
 }
