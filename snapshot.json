@@ -6,14 +6,14 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 133,
-        "used": 20,
-        "at": 1798416442,
-        "reset": "14:53 on 2 Jan",
+        "projected": 0,
+        "used": 0,
+        "at": 1798416814,
+        "reset": "16:13 on 3 Jan",
         "spark": [
           [
             1797811200,
-            50
+            49
           ],
           [
             1797814800,
@@ -518,24 +518,8 @@
         ],
         "trail": [
           [
-            14.0,
+            0.0,
             0.0
-          ],
-          [
-            14.0,
-            18.0
-          ],
-          [
-            14.0,
-            18.0
-          ],
-          [
-            14.0,
-            19.0
-          ],
-          [
-            15.1,
-            20.0
           ]
         ]
       }
@@ -547,12 +531,12 @@
         "mult": "20x",
         "projected": null,
         "used": 28,
-        "at": 1798416442,
+        "at": 1798416814,
         "reset": "Jan 1, 2027, 9pm (America/Los_Angeles) · day 2 o",
         "spark": [
           [
             1797811200,
-            47
+            50
           ],
           [
             1797814800,
@@ -886,7 +870,7 @@
         "trail": [
           [
             26.0,
-            12.0
+            13.0
           ],
           [
             26.0,
@@ -1213,7 +1197,7 @@
             99.0
           ],
           [
-            25.7,
+            25.8,
             99.0
           ]
         ]
@@ -1737,6 +1721,10 @@
           ],
           [
             1797812092,
+            4.0
+          ],
+          [
+            1797812642,
             4.0
           ],
           [
@@ -2764,6 +2752,10 @@
             12.0
           ],
           [
+            1797812642,
+            13.0
+          ],
+          [
             1797815217,
             13.0
           ],
@@ -3503,12 +3495,12 @@
           "since": "2026-11-05T10:50:26Z",
           "pools": {
             "codex": {
-              "verdict": "OVERBURN",
-              "proj": 133,
+              "verdict": "UNDERBURN",
+              "proj": 0,
               "target": 100,
-              "used": 20,
+              "used": 0,
               "day": 2,
-              "active": "C2",
+              "active": null,
               "wall": false
             },
             "claude": {
@@ -3521,7 +3513,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-28T00:07:23Z",
+          "updated": "2026-12-28T00:15:17Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3535,13 +3527,18 @@
           ]
         }
       },
-      "snapshot_id": "223584b54eea0b2b"
+      "snapshot_id": "873a4fdb1ede5359"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
         "active": true,
         "units": [
+          {
+            "id": "BOOKED-FROM",
+            "kind": "needs-owner",
+            "raised_at": 1798416808
+          },
           {
             "id": "GO-LIVE-SAFE",
             "kind": "escalate",
@@ -3583,9 +3580,9 @@
         {
           "id": "BOOKED-FROM",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
-          "ctx_pct": 29,
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 30,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3600,14 +3597,14 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "CONCURRENCY-SPINE",
           "status": "building",
-          "stage": "subfencing",
-          "stage_i": 4,
-          "ctx_pct": 37,
+          "stage": "phase-4 review",
+          "stage_i": 5,
+          "ctx_pct": 16,
           "last_commit_at": 1798416390,
           "head": "dac0af29",
           "subfence": {
@@ -3693,7 +3690,7 @@
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 24,
+          "ctx_pct": 29,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3715,7 +3712,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 21,
+          "ctx_pct": 24,
           "last_commit_at": 1798416269,
           "head": "c7421949",
           "subfence": {
@@ -3801,7 +3798,7 @@
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 25,
+          "ctx_pct": 26,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -4063,12 +4060,12 @@
           "since": "2026-11-05T10:50:26Z",
           "pools": {
             "codex": {
-              "verdict": "OVERBURN",
-              "proj": 133,
+              "verdict": "UNDERBURN",
+              "proj": 0,
               "target": 100,
-              "used": 20,
+              "used": 0,
               "day": 2,
-              "active": "C2",
+              "active": null,
               "wall": false
             },
             "claude": {
@@ -4081,7 +4078,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-28T00:07:23Z",
+          "updated": "2026-12-28T00:15:17Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -4095,7 +4092,7 @@
           ]
         }
       },
-      "snapshot_id": "7625c4caac10aa42"
+      "snapshot_id": "169d1a176d4e9344"
     }
   },
   "pm": {
@@ -4122,16 +4119,16 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 7046
+        "monitor_last_pass_min": 7052
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 7046
+        "monitor_last_pass_min": 7052
       }
     ]
   },
-  "snapshot_id": "ea4024769897975b",
-  "published_at": "2026-12-28T00:10:09Z"
+  "snapshot_id": "c317dc95e46d71cb",
+  "published_at": "2026-12-28T00:15:56Z"
 }
