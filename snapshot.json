@@ -7,8 +7,8 @@
         "label": "B",
         "tier": "Pro",
         "projected": null,
-        "used": 1,
-        "at": 1798418603,
+        "used": 2,
+        "at": 1798419054,
         "reset": "16:14 on 3 Jan",
         "spark": [
           [
@@ -527,7 +527,7 @@
         "mult": "20x",
         "projected": null,
         "used": 29,
-        "at": 1798418603,
+        "at": 1798419054,
         "reset": "Jan 1, 2027, 9pm (America/Los_Angeles) · day 2 o",
         "spark": [
           [
@@ -1185,7 +1185,7 @@
             99.0
           ],
           [
-            26.1,
+            26.2,
             99.0
           ]
         ]
@@ -1196,7 +1196,7 @@
       "codex": {
         "B": [
           [
-            1794531037,
+            1794531841,
             31.0
           ],
           [
@@ -2220,7 +2220,7 @@
       "claude": {
         "B": [
           [
-            1794531037,
+            1794531841,
             78.0
           ],
           [
@@ -3281,10 +3281,15 @@
         "PACK-TRYOUT-WORKBENCH",
         "FLOW-EDIT-SESSION",
         "CREATOR-PROFILES",
-        "DEP-AUDIT-2026-12B",
         "MARK-OVERLAY-PACK"
       ],
       "merge_feed": [
+        {
+          "pr": 154,
+          "unit": "dep-audit-2026-12b",
+          "merged_at": 1798419026,
+          "sha": "a7512637"
+        },
         {
           "pr": 152,
           "unit": "MARK-STUDIO-PACK",
@@ -3308,12 +3313,6 @@
           "unit": "counsel-consult-20261226",
           "merged_at": 1798335117,
           "sha": "28cfad69"
-        },
-        {
-          "pr": 145,
-          "unit": "workos-key-format",
-          "merged_at": 1798286960,
-          "sha": "ea1db062"
         }
       ],
       "decisions": [],
@@ -3482,7 +3481,7 @@
               "verdict": "IN_BAND",
               "proj": null,
               "target": 100,
-              "used": 1,
+              "used": 2,
               "day": 1,
               "active": null,
               "wall": false
@@ -3497,7 +3496,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-28T00:45:08Z",
+          "updated": "2026-12-28T00:50:54Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3511,7 +3510,7 @@
           ]
         }
       },
-      "snapshot_id": "8fbfc684a2572763"
+      "snapshot_id": "57dda70e99136bb4"
     },
     "outbound": {
       "schema": 1,
@@ -3522,6 +3521,11 @@
             "id": "BOOKED-FROM",
             "kind": "needs-owner",
             "raised_at": 1798416808
+          },
+          {
+            "id": "CONCURRENCY-SPINE",
+            "kind": "escalate",
+            "raised_at": 1798419094
           },
           {
             "id": "GO-LIVE-SAFE",
@@ -3596,25 +3600,16 @@
         {
           "id": "CONCURRENCY-SPINE",
           "status": "building",
-          "stage": "phase-4 review",
-          "stage_i": 5,
-          "ctx_pct": 25,
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 26,
           "last_commit_at": 1798418784,
           "head": "8299414c",
           "subfence": {
             "done": 10,
             "total": 10
           },
-          "review_rounds": [
-            {
-              "round": 1,
-              "seats": "codex gpt-6.1-terrahigh",
-              "must": 3,
-              "should": 0,
-              "could": 0,
-              "nit": 0
-            }
-          ],
+          "review_rounds": [],
           "commits": [
             {
               "sha": "8299414c",
@@ -3643,7 +3638,7 @@
             "build": true,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "GO-LIVE-SAFE",
@@ -3715,9 +3710,9 @@
           "status": "building",
           "stage": "phase-4 review",
           "stage_i": 5,
-          "ctx_pct": 19,
-          "last_commit_at": 1798417707,
-          "head": "0e73ca99",
+          "ctx_pct": 20,
+          "last_commit_at": 1798419099,
+          "head": "f03a159f",
           "subfence": {
             "done": 10,
             "total": 10
@@ -3725,24 +3720,24 @@
           "review_rounds": [],
           "commits": [
             {
+              "sha": "f03a159f",
+              "at": 1798419099
+            },
+            {
+              "sha": "ca86e547",
+              "at": 1798419013
+            },
+            {
+              "sha": "852c84a7",
+              "at": 1798418988
+            },
+            {
               "sha": "0e73ca99",
               "at": 1798417707
             },
             {
               "sha": "84c32d99",
               "at": 1798417216
-            },
-            {
-              "sha": "023b521c",
-              "at": 1798417082
-            },
-            {
-              "sha": "c7421949",
-              "at": 1798416269
-            },
-            {
-              "sha": "2d0f4330",
-              "at": 1798416192
             }
           ],
           "fences": {
@@ -4066,7 +4061,7 @@
               "verdict": "IN_BAND",
               "proj": null,
               "target": 100,
-              "used": 1,
+              "used": 2,
               "day": 1,
               "active": null,
               "wall": false
@@ -4081,7 +4076,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-28T00:45:08Z",
+          "updated": "2026-12-28T00:50:54Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -4095,7 +4090,7 @@
           ]
         }
       },
-      "snapshot_id": "62feead0f0c4be6a"
+      "snapshot_id": "9492747bd7d13a76"
     }
   },
   "pm": {
@@ -4122,16 +4117,16 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 7086
+        "monitor_last_pass_min": 7092
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 7086
+        "monitor_last_pass_min": 7092
       }
     ]
   },
-  "snapshot_id": "8a1794e39eb4113c",
-  "published_at": "2026-12-28T00:49:56Z"
+  "snapshot_id": "5483b86d8a6b05ae",
+  "published_at": "2026-12-28T00:56:25Z"
 }
