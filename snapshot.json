@@ -6,14 +6,14 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 177,
+        "projected": 175,
         "used": 17,
-        "at": 1798475095,
+        "at": 1798475576,
         "reset": "16:14 on 3 Jan",
         "spark": [
           [
             1797868800,
-            152
+            151
           ],
           [
             1797872400,
@@ -506,7 +506,7 @@
         ],
         "trail": [
           [
-            9.7,
+            9.8,
             0.0
           ]
         ]
@@ -517,9 +517,9 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": 105,
+        "projected": 104,
         "used": 37,
-        "at": 1798475095,
+        "at": 1798475576,
         "reset": "Jan 1, 2027, 9pm (America/Los_Angeles) · day 3 o",
         "spark": [
           [
@@ -837,7 +837,7 @@
             37.0
           ],
           [
-            35.4,
+            35.5,
             37.0
           ]
         ]
@@ -1360,7 +1360,7 @@
             20.0
           ],
           [
-            1797870893,
+            1797871298,
             27.0
           ],
           [
@@ -2376,7 +2376,7 @@
             44.0
           ],
           [
-            1797870893,
+            1797871298,
             54.0
           ],
           [
@@ -3003,34 +3003,34 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 22,
-          "last_commit_at": 1798475188,
-          "head": "7be32c1e",
+          "ctx_pct": 21,
+          "last_commit_at": 1798475692,
+          "head": "a1dad683",
           "subfence": {
-            "done": 5,
+            "done": 6,
             "total": 9
           },
           "review_rounds": [],
           "commits": [
             {
+              "sha": "a1dad683",
+              "at": 1798475692
+            },
+            {
+              "sha": "f07de101",
+              "at": 1798475663
+            },
+            {
+              "sha": "f0df896c",
+              "at": 1798475650
+            },
+            {
+              "sha": "2cfb81b6",
+              "at": 1798475552
+            },
+            {
               "sha": "7be32c1e",
               "at": 1798475188
-            },
-            {
-              "sha": "d0106931",
-              "at": 1798475153
-            },
-            {
-              "sha": "8f25f42a",
-              "at": 1798475141
-            },
-            {
-              "sha": "3350dd6a",
-              "at": 1798475073
-            },
-            {
-              "sha": "e42b07cc",
-              "at": 1798474571
             }
           ],
           "fences": {
@@ -3242,7 +3242,7 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 177,
+              "proj": 175,
               "target": 100,
               "used": 17,
               "day": 1,
@@ -3251,7 +3251,7 @@
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": 105,
+              "proj": 104,
               "target": 100,
               "used": 37,
               "day": 3,
@@ -3259,7 +3259,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-28T16:27:04Z",
+          "updated": "2026-12-28T16:37:40Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3273,34 +3273,13 @@
           ]
         }
       },
-      "snapshot_id": "dc800457bc3a68d3"
+      "snapshot_id": "b53664fb0ed869db"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": true,
-        "units": [
-          {
-            "id": "BOOKED-FROM",
-            "kind": "escalate",
-            "raised_at": 1798429095
-          },
-          {
-            "id": "GOOGLE-PROFILE-PACK",
-            "kind": "escalate",
-            "raised_at": 1798428222
-          },
-          {
-            "id": "GUEST-BOOK-PACK",
-            "kind": "escalate",
-            "raised_at": 1798420510
-          },
-          {
-            "id": "RETURN-VISITS-PACK",
-            "kind": "escalate",
-            "raised_at": 1798431320
-          }
-        ]
+        "active": false,
+        "units": []
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3331,8 +3310,8 @@
         {
           "id": "BOOKED-FROM",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
+          "stage": "building",
+          "stage_i": 3,
           "ctx_pct": 41,
           "last_commit_at": 1798429064,
           "head": "c104f5b1",
@@ -3369,13 +3348,13 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "GOOGLE-PROFILE-PACK",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
+          "stage": "building",
+          "stage_i": 3,
           "ctx_pct": 41,
           "last_commit_at": 1798428208,
           "head": "c944f4a3",
@@ -3412,13 +3391,13 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "GUEST-BOOK-PACK",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
+          "stage": "phase-4 review",
+          "stage_i": 5,
           "ctx_pct": 26,
           "last_commit_at": 1798420471,
           "head": "1e6f9dcd",
@@ -3426,7 +3405,24 @@
             "done": 10,
             "total": 10
           },
-          "review_rounds": [],
+          "review_rounds": [
+            {
+              "round": 1,
+              "seats": "codex gpt-6.1-terrahigh",
+              "must": 1,
+              "should": 1,
+              "could": 0,
+              "nit": 0
+            },
+            {
+              "round": 2,
+              "seats": "codex gpt-6.1-solhigh",
+              "must": 0,
+              "should": 3,
+              "could": 0,
+              "nit": 0
+            }
+          ],
           "commits": [
             {
               "sha": "1e6f9dcd",
@@ -3455,13 +3451,13 @@
             "build": true,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "RETURN-VISITS-PACK",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
+          "stage": "building",
+          "stage_i": 3,
           "ctx_pct": 31,
           "last_commit_at": 1798431274,
           "head": "13ee1efe",
@@ -3498,7 +3494,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         }
       ],
       "eligible": [
@@ -3513,6 +3509,12 @@
         "ADS-WALLET"
       ],
       "merge_feed": [
+        {
+          "pr": 511,
+          "unit": "GO-LIVE-SAFE",
+          "merged_at": 1798475754,
+          "sha": "7c1a3c69"
+        },
         {
           "pr": 510,
           "unit": "PHONE-EXTRAS-PACK",
@@ -3536,12 +3538,6 @@
           "unit": "CALL-QUEUE-PACK",
           "merged_at": 1798365387,
           "sha": "19d9d4ab"
-        },
-        {
-          "pr": 501,
-          "unit": "STOP-ERASE-PACK",
-          "merged_at": 1798347250,
-          "sha": "fc61f804"
         }
       ],
       "decisions": [
@@ -3746,7 +3742,7 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 177,
+              "proj": 175,
               "target": 100,
               "used": 17,
               "day": 1,
@@ -3755,7 +3751,7 @@
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": 105,
+              "proj": 104,
               "target": 100,
               "used": 37,
               "day": 3,
@@ -3763,7 +3759,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-28T16:27:04Z",
+          "updated": "2026-12-28T16:37:26Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3777,7 +3773,7 @@
           ]
         }
       },
-      "snapshot_id": "c9463be86fef0a54"
+      "snapshot_id": "fc2ff236ab41d06e"
     }
   },
   "pm": {
@@ -3795,7 +3791,7 @@
       "available_note": ""
     },
     "pm_session": {
-      "lock": "2482131 2026-12-28T15:33:30Z",
+      "lock": "3021948 2026-12-28T16:33:26Z",
       "fresh": true
     },
     "sterling_up": true,
@@ -3804,16 +3800,16 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 8028
+        "monitor_last_pass_min": 8034
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 8028
+        "monitor_last_pass_min": 8034
       }
     ]
   },
-  "snapshot_id": "d404c9a72a93adb3",
-  "published_at": "2026-12-28T16:32:13Z"
+  "snapshot_id": "923907ca690cad2c",
+  "published_at": "2026-12-28T16:38:05Z"
 }
