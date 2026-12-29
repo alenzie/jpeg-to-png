@@ -550,7 +550,7 @@
         ],
         "trail": [
           [
-            12.8,
+            12.9,
             0.0
           ]
         ]
@@ -3534,13 +3534,18 @@
           ]
         }
       },
-      "snapshot_id": "b4668b2de461b2b8"
+      "snapshot_id": "b483337046c7e094"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
         "active": true,
         "units": [
+          {
+            "id": "ADS-DIRECT",
+            "kind": "escalate",
+            "raised_at": 1798578830
+          },
           {
             "id": "LINKS-AND-PRINT",
             "kind": "escalate",
@@ -3577,50 +3582,25 @@
         {
           "id": "ADS-DIRECT",
           "status": "building",
-          "stage": "phase-4 review",
-          "stage_i": 5,
+          "stage": "interviewing",
+          "stage_i": 2,
           "ctx_pct": 26,
-          "last_commit_at": 1798578293,
-          "head": "e4ea2933",
+          "last_commit_at": 1798578803,
+          "head": "faa8bb40",
           "subfence": {
             "done": 8,
             "total": 9
           },
-          "review_rounds": [
-            {
-              "round": 1,
-              "seats": "gpt-6.1-terrahigh",
-              "must": 1,
-              "should": 0,
-              "could": 0,
-              "nit": 0
-            },
-            {
-              "round": 2,
-              "seats": "gpt-6.1-solhigh",
-              "must": 2,
-              "should": 3,
-              "could": 0,
-              "nit": 0
-            },
-            {
-              "round": 3,
-              "seats": "gpt-6.1-solhigh",
-              "must": 2,
-              "should": 1,
-              "could": 0,
-              "nit": 0
-            },
-            {
-              "round": 4,
-              "seats": "gpt-6-astrahigh declarer",
-              "must": 3,
-              "should": 2,
-              "could": 0,
-              "nit": 0
-            }
-          ],
+          "review_rounds": [],
           "commits": [
+            {
+              "sha": "faa8bb40",
+              "at": 1798578803
+            },
+            {
+              "sha": "8f612cac",
+              "at": 1798578799
+            },
             {
               "sha": "e4ea2933",
               "at": 1798578293
@@ -3630,16 +3610,8 @@
               "at": 1798578259
             },
             {
-              "sha": "557fb408",
-              "at": 1798576952
-            },
-            {
-              "sha": "68e3e148",
-              "at": 1798576907
-            },
-            {
-              "sha": "b3996214",
-              "at": 1798575838
+              "sha": "9ba0a6f3",
+              "at": 1798577588
             }
           ],
           "fences": {
@@ -3648,22 +3620,26 @@
             "build": true,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "BOOKING-DISCOVERY-PACK",
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 16,
-          "last_commit_at": 1798578493,
-          "head": "36155b94",
+          "ctx_pct": 20,
+          "last_commit_at": 1798578850,
+          "head": "80038157",
           "subfence": {
             "done": 10,
             "total": 12
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "80038157",
+              "at": 1798578850
+            },
             {
               "sha": "36155b94",
               "at": 1798578493
@@ -3679,10 +3655,6 @@
             {
               "sha": "3e67539c",
               "at": 1798577578
-            },
-            {
-              "sha": "f31025e5",
-              "at": 1798577568
             }
           ],
           "fences": {
@@ -4063,7 +4035,7 @@
           ]
         }
       },
-      "snapshot_id": "3c6c42ee653d348f"
+      "snapshot_id": "c9136a813c95fa40"
     }
   },
   "pm": {
@@ -4090,16 +4062,16 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 9747
+        "monitor_last_pass_min": 9752
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 9747
+        "monitor_last_pass_min": 9752
       }
     ]
   },
-  "snapshot_id": "fc808eb7870084d3",
-  "published_at": "2026-12-29T21:11:04Z"
+  "snapshot_id": "721a2d893bdc42f0",
+  "published_at": "2026-12-29T21:16:25Z"
 }
