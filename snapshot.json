@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 146,
-        "used": 18,
-        "at": 1798575665,
+        "projected": 150,
+        "used": 19,
+        "at": 1798577665,
         "reset": "15:37 on 4 Jan",
         "spark": [
           [
@@ -550,7 +550,7 @@
         ],
         "trail": [
           [
-            12.6,
+            12.7,
             0.0
           ]
         ]
@@ -561,9 +561,9 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": 108,
+        "projected": 107,
         "used": 56,
-        "at": 1798575665,
+        "at": 1798577665,
         "reset": "Jan 1, 2027, 9pm (America/Los_Angeles) · day 4 o",
         "spark": [
           [
@@ -3503,16 +3503,16 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 146,
+              "proj": 150,
               "target": 100,
-              "used": 18,
+              "used": 19,
               "day": 1,
               "active": null,
               "wall": false
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": 108,
+              "proj": 107,
               "target": 100,
               "used": 56,
               "day": 4,
@@ -3520,7 +3520,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-29T20:25:41Z",
+          "updated": "2026-12-29T20:54:26Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3534,23 +3534,13 @@
           ]
         }
       },
-      "snapshot_id": "ec97acb78cac2808"
+      "snapshot_id": "6c8f13150940120d"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
         "active": true,
         "units": [
-          {
-            "id": "ADS-DIRECT",
-            "kind": "escalate",
-            "raised_at": 1798576986
-          },
-          {
-            "id": "BOOKING-DISCOVERY-PACK",
-            "kind": "escalate",
-            "raised_at": 1798564462
-          },
           {
             "id": "LINKS-AND-PRINT",
             "kind": "escalate",
@@ -3587,8 +3577,8 @@
         {
           "id": "ADS-DIRECT",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
+          "stage": "phase-4 review",
+          "stage_i": 5,
           "ctx_pct": 21,
           "last_commit_at": 1798576952,
           "head": "557fb408",
@@ -3596,7 +3586,40 @@
             "done": 8,
             "total": 9
           },
-          "review_rounds": [],
+          "review_rounds": [
+            {
+              "round": 1,
+              "seats": "gpt-6.1-terrahigh",
+              "must": 1,
+              "should": 0,
+              "could": 0,
+              "nit": 0
+            },
+            {
+              "round": 2,
+              "seats": "gpt-6.1-solhigh",
+              "must": 2,
+              "should": 3,
+              "could": 0,
+              "nit": 0
+            },
+            {
+              "round": 3,
+              "seats": "gpt-6.1-solhigh",
+              "must": 2,
+              "should": 1,
+              "could": 0,
+              "nit": 0
+            },
+            {
+              "round": 4,
+              "seats": "gpt-6-astrahigh declarer",
+              "must": 3,
+              "should": 2,
+              "could": 0,
+              "nit": 0
+            }
+          ],
           "commits": [
             {
               "sha": "557fb408",
@@ -3625,13 +3648,13 @@
             "build": true,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "BOOKING-DISCOVERY-PACK",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
+          "stage": "subfencing",
+          "stage_i": 4,
           "ctx_pct": 18,
           "last_commit_at": 1798564133,
           "head": "b39c985d",
@@ -3668,7 +3691,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "LINKS-AND-PRINT",
@@ -3763,6 +3786,8 @@
         "BOOKED-FROM-VALUE",
         "BOOKING-INSIGHTS",
         "BOOKING-SOURCE-BRIDGE",
+        "CUSTOMER-JOURNEY",
+        "ENQUIRY-OUTCOMES",
         "GOOGLE-REVIEWS-DESK",
         "HELP-ARTICLES",
         "LEAD-INBOX-TRADES",
@@ -3774,6 +3799,12 @@
         "ADS-WALLET"
       ],
       "merge_feed": [
+        {
+          "pr": 515,
+          "unit": "LEAD-TO-BOOKING",
+          "merged_at": 1798577568,
+          "sha": "f31025e5"
+        },
         {
           "pr": 514,
           "unit": "BOOKED-FROM",
@@ -3797,12 +3828,6 @@
           "unit": "GUEST-BOOK-PACK",
           "merged_at": 1798482845,
           "sha": "730c0ca1"
-        },
-        {
-          "pr": 511,
-          "unit": "GO-LIVE-SAFE",
-          "merged_at": 1798475754,
-          "sha": "7c1a3c69"
         }
       ],
       "decisions": [
@@ -4007,16 +4032,16 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 146,
+              "proj": 150,
               "target": 100,
-              "used": 18,
+              "used": 19,
               "day": 1,
               "active": null,
               "wall": false
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": 108,
+              "proj": 107,
               "target": 100,
               "used": 56,
               "day": 4,
@@ -4024,7 +4049,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-29T20:25:41Z",
+          "updated": "2026-12-29T20:54:26Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -4038,7 +4063,7 @@
           ]
         }
       },
-      "snapshot_id": "0a4aef6470fc2ef4"
+      "snapshot_id": "d82d559b541e3c1d"
     }
   },
   "pm": {
@@ -4056,7 +4081,7 @@
       "available_note": ""
     },
     "pm_session": {
-      "lock": "1378471 2026-12-29T20:08:43Z 1815929",
+      "lock": "1870129 2026-12-29T20:52:05Z 1815929",
       "fresh": true
     },
     "sterling_up": true,
@@ -4065,16 +4090,16 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 9725
+        "monitor_last_pass_min": 9731
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 9725
+        "monitor_last_pass_min": 9731
       }
     ]
   },
-  "snapshot_id": "c39b4a8e9df33156",
-  "published_at": "2026-12-29T20:49:37Z"
+  "snapshot_id": "b61518e44cde6abc",
+  "published_at": "2026-12-29T20:54:58Z"
 }
