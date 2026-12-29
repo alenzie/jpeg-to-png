@@ -13,7 +13,7 @@
         "spark": [
           [
             1797897600,
-            161
+            160
           ],
           [
             1797901200,
@@ -502,7 +502,7 @@
         ],
         "trail": [
           [
-            0.4,
+            0.5,
             0.0
           ]
         ]
@@ -520,7 +520,7 @@
         "spark": [
           [
             1797897600,
-            152
+            154
           ],
           [
             1797901200,
@@ -1392,7 +1392,7 @@
             36.0
           ],
           [
-            1797898997,
+            1797899534,
             36.0
           ],
           [
@@ -2412,8 +2412,8 @@
             61.0
           ],
           [
-            1797898997,
-            61.0
+            1797899534,
+            62.0
           ],
           [
             1797901634,
@@ -3279,13 +3279,18 @@
           ]
         }
       },
-      "snapshot_id": "fba12686c518105a"
+      "snapshot_id": "a0c8dc91b0147576"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
         "active": true,
         "units": [
+          {
+            "id": "BOOKED-FROM",
+            "kind": "escalate",
+            "raised_at": 1798503676
+          },
           {
             "id": "LEAD-TO-BOOKING",
             "kind": "needs-owner",
@@ -3322,34 +3327,25 @@
         {
           "id": "BOOKED-FROM",
           "status": "building",
-          "stage": "phase-4 review",
-          "stage_i": 5,
+          "stage": "interviewing",
+          "stage_i": 2,
           "ctx_pct": 20,
-          "last_commit_at": 1798502426,
-          "head": "4a5708d4",
+          "last_commit_at": 1798503909,
+          "head": "9dfe75a0",
           "subfence": {
             "done": 10,
             "total": 10
           },
-          "review_rounds": [
+          "review_rounds": [],
+          "commits": [
             {
-              "round": 1,
-              "seats": "gpt-6.1-terrahigh",
-              "must": 1,
-              "should": 1,
-              "could": 0,
-              "nit": 0
+              "sha": "9dfe75a0",
+              "at": 1798503909
             },
             {
-              "round": 2,
-              "seats": "gpt-6.1-solhigh",
-              "must": 1,
-              "should": 1,
-              "could": 0,
-              "nit": 0
-            }
-          ],
-          "commits": [
+              "sha": "5c3445cb",
+              "at": 1798503654
+            },
             {
               "sha": "4a5708d4",
               "at": 1798502426
@@ -3361,14 +3357,6 @@
             {
               "sha": "b746df4e",
               "at": 1798502318
-            },
-            {
-              "sha": "c19808e3",
-              "at": 1798501795
-            },
-            {
-              "sha": "5b190285",
-              "at": 1798501753
             }
           ],
           "fences": {
@@ -3377,7 +3365,7 @@
             "build": true,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "LEAD-TO-BOOKING",
@@ -3679,7 +3667,7 @@
           ]
         }
       },
-      "snapshot_id": "c726b1748a0a758c"
+      "snapshot_id": "61933a66c32361a8"
     }
   },
   "pm": {
@@ -3706,16 +3694,16 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 8497
+        "monitor_last_pass_min": 8502
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 8497
+        "monitor_last_pass_min": 8502
       }
     ]
   },
-  "snapshot_id": "9727f4e103978b95",
-  "published_at": "2026-12-29T00:20:48Z"
+  "snapshot_id": "58095b4192b4a23a",
+  "published_at": "2026-12-29T00:26:13Z"
 }
