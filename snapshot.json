@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 192,
+        "projected": 189,
         "used": 15,
-        "at": 1798548401,
+        "at": 1798549118,
         "reset": "15:37 on 4 Jan",
         "spark": [
           [
@@ -534,7 +534,7 @@
         ],
         "trail": [
           [
-            7.9,
+            8.0,
             0.0
           ]
         ]
@@ -545,9 +545,9 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": 112,
+        "projected": 111,
         "used": 53,
-        "at": 1798548401,
+        "at": 1798549118,
         "reset": "Jan 1, 2027, 9pm (America/Los_Angeles) · day 4 o",
         "spark": [
           [
@@ -3079,8 +3079,14 @@
     "flowmaster": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "FRIENDS-AND-DMS",
+            "kind": "needs-owner",
+            "raised_at": 1798549185
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3113,7 +3119,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 26,
+          "ctx_pct": 28,
           "last_commit_at": 1798548391,
           "head": "dd1cef43",
           "subfence": {
@@ -3146,7 +3152,7 @@
           "fences": {
             "plan": true,
             "synth": true,
-            "build": true,
+            "build": false,
             "review": false
           },
           "gate_open": false
@@ -3154,9 +3160,9 @@
         {
           "id": "FRIENDS-AND-DMS",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
-          "ctx_pct": 30,
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 32,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3171,7 +3177,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
@@ -3375,7 +3381,7 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 192,
+              "proj": 189,
               "target": 100,
               "used": 15,
               "day": 1,
@@ -3384,7 +3390,7 @@
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": 112,
+              "proj": 111,
               "target": 100,
               "used": 53,
               "day": 4,
@@ -3392,7 +3398,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-29T12:46:42Z",
+          "updated": "2026-12-29T12:58:39Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3406,7 +3412,7 @@
           ]
         }
       },
-      "snapshot_id": "cd1385e8e23287fc"
+      "snapshot_id": "e1b5906591800789"
     },
     "outbound": {
       "schema": 1,
@@ -3452,14 +3458,18 @@
           "stage": "building",
           "stage_i": 3,
           "ctx_pct": 29,
-          "last_commit_at": 1798542067,
-          "head": "f8f6471f",
+          "last_commit_at": 1798549095,
+          "head": "67cb1a95",
           "subfence": {
             "done": 0,
             "total": 9
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "67cb1a95",
+              "at": 1798549095
+            },
             {
               "sha": "f8f6471f",
               "at": 1798542067
@@ -3475,10 +3485,6 @@
             {
               "sha": "37e6b220",
               "at": 1798541095
-            },
-            {
-              "sha": "cc7cf30d",
-              "at": 1798540388
             }
           ],
           "fences": {
@@ -3912,7 +3918,7 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 192,
+              "proj": 189,
               "target": 100,
               "used": 15,
               "day": 1,
@@ -3921,7 +3927,7 @@
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": 112,
+              "proj": 111,
               "target": 100,
               "used": 53,
               "day": 4,
@@ -3929,7 +3935,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-29T12:46:42Z",
+          "updated": "2026-12-29T12:58:39Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3943,7 +3949,7 @@
           ]
         }
       },
-      "snapshot_id": "351c21004eeef0f0"
+      "snapshot_id": "4d04f7673396f5e4"
     }
   },
   "pm": {
@@ -3970,16 +3976,16 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 9253
+        "monitor_last_pass_min": 9259
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 9253
+        "monitor_last_pass_min": 9259
       }
     ]
   },
-  "snapshot_id": "4af4b018d0f00b8b",
-  "published_at": "2026-12-29T12:57:23Z"
+  "snapshot_id": "9ad8254cc6a5e997",
+  "published_at": "2026-12-29T13:02:47Z"
 }
