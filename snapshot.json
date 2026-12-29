@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 195,
+        "projected": 193,
         "used": 15,
-        "at": 1798547541,
+        "at": 1798548006,
         "reset": "15:37 on 4 Jan",
         "spark": [
           [
@@ -534,7 +534,7 @@
         ],
         "trail": [
           [
-            7.7,
+            7.8,
             0.0
           ]
         ]
@@ -547,7 +547,7 @@
         "mult": "20x",
         "projected": 112,
         "used": 53,
-        "at": 1798547541,
+        "at": 1798548006,
         "reset": "Jan 1, 2027, 9pm (America/Los_Angeles) · day 4 o",
         "spark": [
           [
@@ -3156,7 +3156,7 @@
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 22,
+          "ctx_pct": 23,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3176,41 +3176,16 @@
         {
           "id": "SHORTS-WORKBENCH-PACK",
           "status": "building",
-          "stage": "phase-4 review",
-          "stage_i": 5,
-          "ctx_pct": 23,
+          "stage": "merge+cleanup",
+          "stage_i": 6,
+          "ctx_pct": 5,
           "last_commit_at": 1798545998,
           "head": "cccfac37",
           "subfence": {
             "done": 10,
             "total": 10
           },
-          "review_rounds": [
-            {
-              "round": 1,
-              "seats": "codex gpt-6.1-terrahigh",
-              "must": 2,
-              "should": 2,
-              "could": 0,
-              "nit": 0
-            },
-            {
-              "round": 2,
-              "seats": "codex gpt-6.1-solhigh",
-              "must": 1,
-              "should": 1,
-              "could": 0,
-              "nit": 0
-            },
-            {
-              "round": 3,
-              "seats": "codex gpt-6-astrahigh declarer",
-              "must": 1,
-              "should": 2,
-              "could": 0,
-              "nit": 0
-            }
-          ],
+          "review_rounds": [],
           "commits": [
             {
               "sha": "cccfac37",
@@ -3443,7 +3418,7 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 195,
+              "proj": 193,
               "target": 100,
               "used": 15,
               "day": 1,
@@ -3460,7 +3435,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-29T12:32:22Z",
+          "updated": "2026-12-29T12:40:10Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3474,7 +3449,7 @@
           ]
         }
       },
-      "snapshot_id": "5edecdd51e440153"
+      "snapshot_id": "986c2bcf1d644156"
     },
     "outbound": {
       "schema": 1,
@@ -3485,11 +3460,6 @@
             "id": "LINKS-AND-PRINT",
             "kind": "escalate",
             "raised_at": 1798544182
-          },
-          {
-            "id": "TEST-THAW",
-            "kind": "escalate",
-            "raised_at": 1798546748
           }
         ]
       },
@@ -3694,17 +3664,21 @@
         {
           "id": "TEST-THAW",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
+          "stage": "subfencing",
+          "stage_i": 4,
           "ctx_pct": 28,
-          "last_commit_at": 1798545493,
-          "head": "08a96d02",
+          "last_commit_at": 1798547977,
+          "head": "180832f5",
           "subfence": {
             "done": 1,
             "total": 8
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "180832f5",
+              "at": 1798547977
+            },
             {
               "sha": "08a96d02",
               "at": 1798545493
@@ -3720,10 +3694,6 @@
             {
               "sha": "e4610251",
               "at": 1798544642
-            },
-            {
-              "sha": "34e30437",
-              "at": 1798544532
             }
           ],
           "fences": {
@@ -3732,7 +3702,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         }
       ],
       "eligible": [
@@ -3985,7 +3955,7 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 195,
+              "proj": 193,
               "target": 100,
               "used": 15,
               "day": 1,
@@ -4002,7 +3972,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-29T12:32:22Z",
+          "updated": "2026-12-29T12:40:10Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -4016,7 +3986,7 @@
           ]
         }
       },
-      "snapshot_id": "46d6102753b2a287"
+      "snapshot_id": "dd19c861bc3a3b31"
     }
   },
   "pm": {
@@ -4043,16 +4013,16 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 9232
+        "monitor_last_pass_min": 9237
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 9232
+        "monitor_last_pass_min": 9237
       }
     ]
   },
-  "snapshot_id": "67232f66979e5481",
-  "published_at": "2026-12-29T12:35:46Z"
+  "snapshot_id": "018398bf21716804",
+  "published_at": "2026-12-29T12:41:06Z"
 }
