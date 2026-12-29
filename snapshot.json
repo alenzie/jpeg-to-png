@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 251,
+        "projected": 233,
         "used": 8,
-        "at": 1798520351,
+        "at": 1798521844,
         "reset": "15:37 on 4 Jan",
         "spark": [
           [
@@ -498,11 +498,15 @@
           [
             1798516800,
             303
+          ],
+          [
+            1798520400,
+            233
           ]
         ],
         "trail": [
           [
-            3.4,
+            3.5,
             0.0
           ]
         ]
@@ -513,10 +517,10 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": 105,
+        "projected": 104,
         "used": 45,
-        "at": 1798520351,
-        "reset": "Jan 1, 2027, 9pm (America/Los_Angeles) · day 3 o",
+        "at": 1798521844,
+        "reset": "Jan 1, 2027, 9pm (America/Los_Angeles) · day 4 o",
         "spark": [
           [
             1797958800,
@@ -809,6 +813,10 @@
           [
             1798516800,
             104
+          ],
+          [
+            1798520400,
+            104
           ]
         ],
         "trail": [
@@ -881,8 +889,12 @@
             44.0
           ],
           [
-            43.1,
+            42.0,
             44.0
+          ],
+          [
+            43.1,
+            45.0
           ]
         ]
       }
@@ -892,8 +904,8 @@
       "codex": {
         "B": [
           [
-            1794633777,
-            42.0
+            1794634201,
+            43.0
           ],
           [
             1794636288,
@@ -1906,13 +1918,17 @@
           [
             1798517074,
             8.0
+          ],
+          [
+            1798521844,
+            8.0
           ]
         ]
       },
       "claude": {
         "B": [
           [
-            1794633777,
+            1794634201,
             0.0
           ],
           [
@@ -2926,6 +2942,10 @@
           [
             1798517074,
             44.0
+          ],
+          [
+            1798521844,
+            45.0
           ]
         ]
       }
@@ -2969,15 +2989,19 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 27,
-          "last_commit_at": 1798521489,
-          "head": "991b7181",
+          "ctx_pct": 28,
+          "last_commit_at": 1798521819,
+          "head": "c29d6fc7",
           "subfence": {
             "done": 3,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "c29d6fc7",
+              "at": 1798521819
+            },
             {
               "sha": "991b7181",
               "at": 1798521489
@@ -2993,10 +3017,6 @@
             {
               "sha": "001e3a1b",
               "at": 1798520279
-            },
-            {
-              "sha": "c540c2dc",
-              "at": 1798520094
             }
           ],
           "fences": {
@@ -3012,15 +3032,19 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 33,
-          "last_commit_at": 1798518986,
-          "head": "5dc0e005",
+          "ctx_pct": 34,
+          "last_commit_at": 1798521820,
+          "head": "9fdf6a4e",
           "subfence": {
             "done": 3,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "9fdf6a4e",
+              "at": 1798521820
+            },
             {
               "sha": "5dc0e005",
               "at": 1798518986
@@ -3036,10 +3060,6 @@
             {
               "sha": "ef6d6d4d",
               "at": 1798517356
-            },
-            {
-              "sha": "5b72156a",
-              "at": 1798517127
             }
           ],
           "fences": {
@@ -3252,7 +3272,7 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 251,
+              "proj": 233,
               "target": 100,
               "used": 8,
               "day": 1,
@@ -3261,7 +3281,7 @@
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": 105,
+              "proj": 104,
               "target": 100,
               "used": 45,
               "day": 4,
@@ -3269,7 +3289,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-29T04:59:58Z",
+          "updated": "2026-12-29T05:24:20Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3283,19 +3303,13 @@
           ]
         }
       },
-      "snapshot_id": "834dbbeec5394ec8"
+      "snapshot_id": "718ef9354a4734db"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": true,
-        "units": [
-          {
-            "id": "LEAD-TO-BOOKING",
-            "kind": "escalate",
-            "raised_at": 1798508079
-          }
-        ]
+        "active": false,
+        "units": []
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3326,9 +3340,9 @@
         {
           "id": "LEAD-TO-BOOKING",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 42,
+          "stage": "building",
+          "stage_i": 3,
+          "ctx_pct": 14,
           "last_commit_at": 1798508051,
           "head": "df2af33e",
           "subfence": {
@@ -3364,7 +3378,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         }
       ],
       "eligible": [
@@ -3372,16 +3386,28 @@
         "DARK-LOOK",
         "NATIVE-CALL-APPS",
         "ADS-DIRECT",
+        "BOOKED-FROM-VALUE",
+        "BOOKING-INSIGHTS",
+        "BOOKING-SOURCE-BRIDGE",
         "GOOGLE-REVIEWS-DESK",
         "HELP-ARTICLES",
         "LEAD-INBOX-TRADES",
+        "LINKS-AND-PRINT",
         "LSA-LEAD-DESK",
+        "MARKETING-PERFORMANCE",
         "META-ADS",
+        "SALON-OVERLAP-PACK",
         "TEST-THAW",
         "ACCT-LEVELS-4-VERIFIED",
         "ADS-WALLET"
       ],
       "merge_feed": [
+        {
+          "pr": 514,
+          "unit": "BOOKED-FROM",
+          "merged_at": 1798521694,
+          "sha": "cbda48e8"
+        },
         {
           "pr": 513,
           "unit": "RETURN-VISITS-PACK",
@@ -3405,12 +3431,6 @@
           "unit": "GO-LIVE-SAFE",
           "merged_at": 1798475754,
           "sha": "7c1a3c69"
-        },
-        {
-          "pr": 510,
-          "unit": "PHONE-EXTRAS-PACK",
-          "merged_at": 1798440866,
-          "sha": "0415ad84"
         }
       ],
       "decisions": [
@@ -3615,7 +3635,7 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 251,
+              "proj": 233,
               "target": 100,
               "used": 8,
               "day": 1,
@@ -3624,7 +3644,7 @@
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": 105,
+              "proj": 104,
               "target": 100,
               "used": 45,
               "day": 4,
@@ -3632,7 +3652,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-29T04:59:58Z",
+          "updated": "2026-12-29T05:24:20Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3646,7 +3666,7 @@
           ]
         }
       },
-      "snapshot_id": "d5bf786b5f9815e0"
+      "snapshot_id": "70ca5219df7c6b2b"
     }
   },
   "pm": {
@@ -3673,16 +3693,16 @@
         "fleet": "outbound",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 8796
+        "monitor_last_pass_min": 8802
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 8796
+        "monitor_last_pass_min": 8802
       }
     ]
   },
-  "snapshot_id": "812bd6c9af82fac4",
-  "published_at": "2026-12-29T05:20:28Z"
+  "snapshot_id": "df0dde4a2a12f27c",
+  "published_at": "2026-12-29T05:25:48Z"
 }
