@@ -1164,7 +1164,7 @@
       "codex": {
         "B": [
           [
-            1794763191,
+            1794763555,
             64.0
           ],
           [
@@ -2244,7 +2244,7 @@
       "claude": {
         "B": [
           [
-            1794763191,
+            1794763555,
             21.0
           ],
           [
@@ -3389,15 +3389,40 @@
           "status": "building",
           "stage": "phase-4 review",
           "stage_i": 5,
-          "ctx_pct": 22,
-          "last_commit_at": 1798650876,
-          "head": "f8282991",
+          "ctx_pct": 23,
+          "last_commit_at": 1798651173,
+          "head": "dd2271df",
           "subfence": {
             "done": 10,
             "total": 10
           },
-          "review_rounds": [],
+          "review_rounds": [
+            {
+              "round": 1,
+              "seats": "codex gpt-6.1-terrahigh raw",
+              "must": 2,
+              "should": 1,
+              "could": 0,
+              "nit": 0
+            },
+            {
+              "round": 4,
+              "seats": "codex gpt-6-astrahigh invariant + cumula",
+              "must": 2,
+              "should": 0,
+              "could": 0,
+              "nit": 0
+            }
+          ],
           "commits": [
+            {
+              "sha": "dd2271df",
+              "at": 1798651173
+            },
+            {
+              "sha": "528a1ce6",
+              "at": 1798651138
+            },
             {
               "sha": "f8282991",
               "at": 1798650876
@@ -3409,14 +3434,6 @@
             {
               "sha": "a43d6f1c",
               "at": 1798649829
-            },
-            {
-              "sha": "6e28263a",
-              "at": 1798649802
-            },
-            {
-              "sha": "b071ec46",
-              "at": 1798649133
             }
           ],
           "fences": {
@@ -3646,7 +3663,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-30T17:14:57Z",
+          "updated": "2026-12-30T17:19:16Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3660,7 +3677,7 @@
           ]
         }
       },
-      "snapshot_id": "fe960eb04b7dda6a"
+      "snapshot_id": "d162387565d38cba"
     },
     "outbound": {
       "schema": 1,
@@ -3697,9 +3714,9 @@
         {
           "id": "LINKS-AND-PRINT",
           "status": "building",
-          "stage": "phase-4 review",
-          "stage_i": 5,
-          "ctx_pct": 11,
+          "stage": "merge+cleanup",
+          "stage_i": 6,
+          "ctx_pct": 6,
           "last_commit_at": 1798650845,
           "head": "895defee",
           "subfence": {
@@ -3800,6 +3817,12 @@
       ],
       "merge_feed": [
         {
+          "pr": 530,
+          "unit": "META-ADS",
+          "merged_at": 1798651315,
+          "sha": "5a7d3f26"
+        },
+        {
           "pr": 527,
           "unit": "optout-confirm-copy",
           "merged_at": 1798627354,
@@ -3822,12 +3845,6 @@
           "unit": "ui-typecheck-green",
           "merged_at": 1798624314,
           "sha": "76f9f772"
-        },
-        {
-          "pr": 523,
-          "unit": "PG-FILL-PARAM-FIX",
-          "merged_at": 1798607540,
-          "sha": "ce42de6b"
         }
       ],
       "decisions": [
@@ -4049,7 +4066,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-30T17:14:57Z",
+          "updated": "2026-12-30T17:19:16Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -4063,7 +4080,7 @@
           ]
         }
       },
-      "snapshot_id": "ceaaa8d44eb75065"
+      "snapshot_id": "3aec0b69c2708c0d"
     }
   },
   "pm": {
@@ -4090,16 +4107,16 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 10955
+        "monitor_last_pass_min": 10960
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 10955
+        "monitor_last_pass_min": 10960
       }
     ]
   },
-  "snapshot_id": "213b9d21024ebda5",
-  "published_at": "2026-12-30T17:18:58Z"
+  "snapshot_id": "64117cb84d44b494",
+  "published_at": "2026-12-30T17:24:20Z"
 }
