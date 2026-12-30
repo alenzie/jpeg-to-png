@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 139,
+        "projected": 136,
         "used": 10,
-        "at": 1798639305,
+        "at": 1798640320,
         "reset": "17:56 on 5 Jan",
         "spark": [
           [
@@ -554,7 +554,7 @@
         ],
         "trail": [
           [
-            7.3,
+            7.4,
             0.0
           ]
         ]
@@ -567,7 +567,7 @@
         "mult": "20x",
         "projected": 107,
         "used": 67,
-        "at": 1798639305,
+        "at": 1798640320,
         "reset": "Jan 1, 2027, 9pm (America/Los_Angeles) · day 5 o",
         "spark": [
           [
@@ -1136,8 +1136,8 @@
       "codex": {
         "B": [
           [
-            1794752162,
-            59.0
+            1794753103,
+            60.0
           ],
           [
             1794765611,
@@ -2208,7 +2208,7 @@
       "claude": {
         "B": [
           [
-            1794752162,
+            1794753103,
             21.0
           ],
           [
@@ -3585,7 +3585,7 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 139,
+              "proj": 136,
               "target": 100,
               "used": 10,
               "day": 1,
@@ -3602,7 +3602,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-30T14:02:33Z",
+          "updated": "2026-12-30T14:18:41Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3616,13 +3616,19 @@
           ]
         }
       },
-      "snapshot_id": "e655180bb0d034bd"
+      "snapshot_id": "22dcefdece8dd7f8"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "LINKS-AND-PRINT",
+            "kind": "escalate",
+            "raised_at": 1798640287
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3653,17 +3659,25 @@
         {
           "id": "LINKS-AND-PRINT",
           "status": "building",
-          "stage": "phase-4 review",
-          "stage_i": 5,
-          "ctx_pct": 20,
-          "last_commit_at": 1798638875,
-          "head": "adc4b301",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 21,
+          "last_commit_at": 1798640289,
+          "head": "091fee99",
           "subfence": {
             "done": 9,
             "total": 9
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "091fee99",
+              "at": 1798640289
+            },
+            {
+              "sha": "4dc3b800",
+              "at": 1798640201
+            },
             {
               "sha": "adc4b301",
               "at": 1798638875
@@ -3675,14 +3689,6 @@
             {
               "sha": "33fb2855",
               "at": 1798638322
-            },
-            {
-              "sha": "dff6629e",
-              "at": 1798638238
-            },
-            {
-              "sha": "c5a11c36",
-              "at": 1798638232
             }
           ],
           "fences": {
@@ -3691,7 +3697,7 @@
             "build": true,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "META-ADS",
@@ -4031,7 +4037,7 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 139,
+              "proj": 136,
               "target": 100,
               "used": 10,
               "day": 1,
@@ -4048,7 +4054,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-30T14:02:33Z",
+          "updated": "2026-12-30T14:18:41Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -4062,7 +4068,7 @@
           ]
         }
       },
-      "snapshot_id": "abc82c6d74b2a2b7"
+      "snapshot_id": "36f872f7fefe0eb3"
     }
   },
   "pm": {
@@ -4089,16 +4095,16 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 10771
+        "monitor_last_pass_min": 10777
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 10771
+        "monitor_last_pass_min": 10777
       }
     ]
   },
-  "snapshot_id": "3e4a0f646508b2ed",
-  "published_at": "2026-12-30T14:15:33Z"
+  "snapshot_id": "71bc6abc2babc544",
+  "published_at": "2026-12-30T14:20:56Z"
 }
