@@ -546,7 +546,7 @@
         ],
         "trail": [
           [
-            2.4,
+            2.5,
             0.0
           ]
         ]
@@ -1073,7 +1073,7 @@
             60.0
           ],
           [
-            57.7,
+            57.8,
             61.0
           ]
         ]
@@ -3207,8 +3207,14 @@
     "flowmaster": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "FRIENDS-AND-DMS",
+            "kind": "escalate",
+            "raised_at": 1798610648
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3239,9 +3245,9 @@
         {
           "id": "FRIENDS-AND-DMS",
           "status": "building",
-          "stage": "subfencing",
-          "stage_i": 4,
-          "ctx_pct": 16,
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 17,
           "last_commit_at": 1798609339,
           "head": "629bcf0c",
           "subfence": {
@@ -3274,10 +3280,10 @@
           "fences": {
             "plan": true,
             "synth": true,
-            "build": false,
+            "build": true,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "PROJECT-TEMPLATES",
@@ -3557,7 +3563,7 @@
           ]
         }
       },
-      "snapshot_id": "de8f85ddc84a34c4"
+      "snapshot_id": "ee7748d7283fbc0d"
     },
     "outbound": {
       "schema": 1,
@@ -3596,7 +3602,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 34,
+          "ctx_pct": 17,
           "last_commit_at": 1798608765,
           "head": "6d51b5ef",
           "subfence": {
@@ -3639,15 +3645,19 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 30,
-          "last_commit_at": 1798609379,
-          "head": "83449268",
+          "ctx_pct": 31,
+          "last_commit_at": 1798610455,
+          "head": "b438f35b",
           "subfence": {
             "done": 4,
             "total": 8
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "b438f35b",
+              "at": 1798610455
+            },
             {
               "sha": "83449268",
               "at": 1798609379
@@ -3663,10 +3673,6 @@
             {
               "sha": "d2f2ebc6",
               "at": 1798608022
-            },
-            {
-              "sha": "ce42de6b",
-              "at": 1798607540
             }
           ],
           "fences": {
@@ -3961,7 +3967,7 @@
           ]
         }
       },
-      "snapshot_id": "630247a688a7ca94"
+      "snapshot_id": "8c2d1b59a1b4a416"
     }
   },
   "pm": {
@@ -3988,16 +3994,16 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 10276
+        "monitor_last_pass_min": 10282
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 10276
+        "monitor_last_pass_min": 10282
       }
     ]
   },
-  "snapshot_id": "12aa0bea916f2361",
-  "published_at": "2026-12-30T06:00:21Z"
+  "snapshot_id": "a39586c905d0e227",
+  "published_at": "2026-12-30T06:05:43Z"
 }
