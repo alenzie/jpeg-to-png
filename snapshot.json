@@ -13,7 +13,7 @@
         "spark": [
           [
             1798099200,
-            124
+            123
           ],
           [
             1798102800,
@@ -1253,7 +1253,7 @@
             73.0
           ],
           [
-            73.5,
+            73.6,
             74.0
           ]
         ]
@@ -1776,7 +1776,7 @@
             66.0
           ],
           [
-            1798101101,
+            1798101665,
             69.0
           ],
           [
@@ -2872,7 +2872,7 @@
             79.0
           ],
           [
-            1798101101,
+            1798101665,
             80.0
           ],
           [
@@ -3721,13 +3721,19 @@
           ]
         }
       },
-      "snapshot_id": "58720394c5d535af"
+      "snapshot_id": "d0c7289f6238854b"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "BOOKED-FROM-VALUE",
+            "kind": "escalate",
+            "raised_at": 1798705786
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3758,17 +3764,21 @@
         {
           "id": "BOOKED-FROM-VALUE",
           "status": "building",
-          "stage": "building",
-          "stage_i": 3,
-          "ctx_pct": 22,
-          "last_commit_at": 1798704981,
-          "head": "0e1e06ad",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 24,
+          "last_commit_at": 1798705773,
+          "head": "b90c8a6c",
           "subfence": {
             "done": 0,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "b90c8a6c",
+              "at": 1798705773
+            },
             {
               "sha": "0e1e06ad",
               "at": 1798704981
@@ -3784,10 +3794,6 @@
             {
               "sha": "8a4742c4",
               "at": 1798703862
-            },
-            {
-              "sha": "dba82f75",
-              "at": 1798703723
             }
           ],
           "fences": {
@@ -3796,14 +3802,14 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "SALON-OVERLAP-PACK",
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 17,
+          "ctx_pct": 33,
           "last_commit_at": 1798705639,
           "head": "e19e6066",
           "subfence": {
@@ -4123,7 +4129,7 @@
           ]
         }
       },
-      "snapshot_id": "fb0d0908398a031e"
+      "snapshot_id": "6d73b87e5030187f"
     }
   },
   "pm": {
@@ -4150,16 +4156,16 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 11865
+        "monitor_last_pass_min": 11870
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 11865
+        "monitor_last_pass_min": 11870
       }
     ]
   },
-  "snapshot_id": "7cb1f887953b9262",
-  "published_at": "2026-12-31T08:29:13Z"
+  "snapshot_id": "da01cdff39ecf743",
+  "published_at": "2026-12-31T08:34:34Z"
 }
