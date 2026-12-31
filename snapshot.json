@@ -3683,7 +3683,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-31T07:55:35Z",
+          "updated": "2026-12-31T07:57:43Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3697,13 +3697,19 @@
           ]
         }
       },
-      "snapshot_id": "b862f99b24edb363"
+      "snapshot_id": "39a21d7afecde257"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "SALON-OVERLAP-PACK",
+            "kind": "escalate",
+            "raised_at": 1798704028
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3737,14 +3743,18 @@
           "stage": "planning",
           "stage_i": 1,
           "ctx_pct": 36,
-          "last_commit_at": 1798703723,
-          "head": "dba82f75",
+          "last_commit_at": 1798703862,
+          "head": "8a4742c4",
           "subfence": {
             "done": 0,
             "total": null
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "8a4742c4",
+              "at": 1798703862
+            },
             {
               "sha": "dba82f75",
               "at": 1798703723
@@ -3760,10 +3770,6 @@
             {
               "sha": "171defb6",
               "at": 1798702128
-            },
-            {
-              "sha": "60645408",
-              "at": 1798702015
             }
           ],
           "fences": {
@@ -3777,17 +3783,21 @@
         {
           "id": "SALON-OVERLAP-PACK",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
-          "ctx_pct": 63,
-          "last_commit_at": 1798703536,
-          "head": "76fc4d83",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 52,
+          "last_commit_at": 1798704029,
+          "head": "ec99f0b7",
           "subfence": {
             "done": 0,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "ec99f0b7",
+              "at": 1798704029
+            },
             {
               "sha": "76fc4d83",
               "at": 1798703536
@@ -3803,19 +3813,15 @@
             {
               "sha": "2981e5dc",
               "at": 1798702315
-            },
-            {
-              "sha": "e53b8472",
-              "at": 1798702302
             }
           ],
           "fences": {
-            "plan": false,
+            "plan": true,
             "synth": true,
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
@@ -4085,7 +4091,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-31T07:55:35Z",
+          "updated": "2026-12-31T07:57:43Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -4099,7 +4105,7 @@
           ]
         }
       },
-      "snapshot_id": "bf0864b7f2c1ff2c"
+      "snapshot_id": "84455fd8147df99c"
     }
   },
   "pm": {
@@ -4126,16 +4132,16 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 11833
+        "monitor_last_pass_min": 11839
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 11833
+        "monitor_last_pass_min": 11839
       }
     ]
   },
-  "snapshot_id": "50cf5ff3189b4e8a",
-  "published_at": "2026-12-31T07:57:31Z"
+  "snapshot_id": "785acd6a68e56305",
+  "published_at": "2026-12-31T08:02:46Z"
 }
