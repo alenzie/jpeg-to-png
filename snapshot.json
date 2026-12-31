@@ -8,7 +8,7 @@
         "tier": "Pro",
         "projected": 106,
         "used": 20,
-        "at": 1798709555,
+        "at": 1798709952,
         "reset": "17:56 on 5 Jan",
         "spark": [
           [
@@ -611,7 +611,7 @@
         "mult": "20x",
         "projected": 101,
         "used": 75,
-        "at": 1798709555,
+        "at": 1798709952,
         "reset": "Jan 1, 2027, 9pm (America/Los_Angeles) · day 6 o",
         "spark": [
           [
@@ -3715,7 +3715,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-31T09:32:36Z",
+          "updated": "2026-12-31T09:40:23Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3729,13 +3729,19 @@
           ]
         }
       },
-      "snapshot_id": "7691e9e4d02de913"
+      "snapshot_id": "8f4135abdf961792"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "BOOKED-FROM-VALUE",
+            "kind": "escalate",
+            "raised_at": 1798709969
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3766,17 +3772,21 @@
         {
           "id": "BOOKED-FROM-VALUE",
           "status": "building",
-          "stage": "building",
-          "stage_i": 3,
-          "ctx_pct": 32,
-          "last_commit_at": 1798709512,
-          "head": "cd2bc6a6",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 33,
+          "last_commit_at": 1798709934,
+          "head": "ef7be75a",
           "subfence": {
             "done": 0,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "ef7be75a",
+              "at": 1798709934
+            },
             {
               "sha": "cd2bc6a6",
               "at": 1798709512
@@ -3792,10 +3802,6 @@
             {
               "sha": "0e1e06ad",
               "at": 1798704981
-            },
-            {
-              "sha": "b45288dd",
-              "at": 1798704640
             }
           ],
           "fences": {
@@ -3804,22 +3810,26 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "SALON-OVERLAP-PACK",
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 17,
-          "last_commit_at": 1798708499,
-          "head": "c4a41ee4",
+          "ctx_pct": 21,
+          "last_commit_at": 1798709996,
+          "head": "1609544d",
           "subfence": {
             "done": 4,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "1609544d",
+              "at": 1798709996
+            },
             {
               "sha": "c4a41ee4",
               "at": 1798708499
@@ -3835,10 +3845,6 @@
             {
               "sha": "c3af7a8d",
               "at": 1798708062
-            },
-            {
-              "sha": "006678cd",
-              "at": 1798707991
             }
           ],
           "fences": {
@@ -4117,7 +4123,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-31T09:32:36Z",
+          "updated": "2026-12-31T09:40:23Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -4131,7 +4137,7 @@
           ]
         }
       },
-      "snapshot_id": "915f22b6ad6f04c6"
+      "snapshot_id": "2a73b092344d3193"
     }
   },
   "pm": {
@@ -4158,16 +4164,16 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 11934
+        "monitor_last_pass_min": 11939
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 11934
+        "monitor_last_pass_min": 11939
       }
     ]
   },
-  "snapshot_id": "cdbb5febe9985707",
-  "published_at": "2026-12-31T09:38:02Z"
+  "snapshot_id": "2893468d1c59aa06",
+  "published_at": "2026-12-31T09:43:17Z"
 }
