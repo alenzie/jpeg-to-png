@@ -602,7 +602,7 @@
             6.0
           ],
           [
-            3.2,
+            3.3,
             8.0
           ]
         ]
@@ -1360,7 +1360,7 @@
       "codex": {
         "B": [
           [
-            1794897452,
+            1794897991,
             96.0
           ],
           [
@@ -2460,7 +2460,7 @@
       "claude": {
         "B": [
           [
-            1794897452,
+            1794897991,
             59.0
           ],
           [
@@ -3563,8 +3563,14 @@
     "flowmaster": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "HUB-BROWSER-PACK",
+            "kind": "escalate",
+            "raised_at": 1798785336
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3638,8 +3644,8 @@
         {
           "id": "HUB-BROWSER-PACK",
           "status": "building",
-          "stage": "building",
-          "stage_i": 3,
+          "stage": "interviewing",
+          "stage_i": 2,
           "ctx_pct": 10,
           "last_commit_at": 1798784900,
           "head": "f2c94789",
@@ -3676,7 +3682,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
@@ -3910,7 +3916,7 @@
           ]
         }
       },
-      "snapshot_id": "aa98b417f71935b9"
+      "snapshot_id": "8407f63b766b82d7"
     },
     "outbound": {
       "schema": 1,
@@ -4079,7 +4085,7 @@
           "fences": {
             "plan": true,
             "synth": true,
-            "build": true,
+            "build": false,
             "review": false
           },
           "gate_open": false
@@ -4175,7 +4181,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 19,
+          "ctx_pct": 24,
           "last_commit_at": 1798782567,
           "head": "b1e152a5",
           "subfence": {
@@ -4491,7 +4497,7 @@
           ]
         }
       },
-      "snapshot_id": "b7c21a0e7d70ba01"
+      "snapshot_id": "f09d8013bad62682"
     }
   },
   "pm": {
@@ -4518,16 +4524,16 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 13191
+        "monitor_last_pass_min": 13197
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 13191
+        "monitor_last_pass_min": 13197
       }
     ]
   },
-  "snapshot_id": "f41aba68a277a245",
-  "published_at": "2027-01-01T06:35:24Z"
+  "snapshot_id": "f44f3019c39602cb",
+  "published_at": "2027-01-01T06:40:42Z"
 }
