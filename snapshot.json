@@ -1517,7 +1517,7 @@
             96.0
           ],
           [
-            94.5,
+            94.6,
             97.0
           ]
         ]
@@ -3892,7 +3892,7 @@
           },
           {
             "role": "coplan.codex",
-            "model": "gpt-6-astra",
+            "model": "gpt-6.3-astra",
             "effort": "high",
             "non_degradable": true
           },
@@ -3908,7 +3908,7 @@
           },
           {
             "role": "plan_scrutiny.confirm",
-            "model": "gpt-6-astra",
+            "model": "gpt-6.3-astra",
             "effort": "high"
           },
           {
@@ -4039,13 +4039,19 @@
           ]
         }
       },
-      "snapshot_id": "8f2334a080c319a2"
+      "snapshot_id": "3bdbe05688de7540"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "TIER0-SEND-MONEY",
+            "kind": "escalate",
+            "raised_at": 1798832961
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -4078,7 +4084,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 48,
+          "ctx_pct": 51,
           "last_commit_at": 1798828827,
           "head": "bc16aed2",
           "subfence": {
@@ -4121,15 +4127,19 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 20,
-          "last_commit_at": 1798832595,
-          "head": "dba2b862",
+          "ctx_pct": 22,
+          "last_commit_at": 1798833056,
+          "head": "f68a0f6c",
           "subfence": {
             "done": 6,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "f68a0f6c",
+              "at": 1798833056
+            },
             {
               "sha": "dba2b862",
               "at": 1798832595
@@ -4145,10 +4155,6 @@
             {
               "sha": "2a2a1f68",
               "at": 1798831385
-            },
-            {
-              "sha": "ee5aa64a",
-              "at": 1798831372
             }
           ],
           "fences": {
@@ -4162,8 +4168,8 @@
         {
           "id": "TIER0-SEND-MONEY",
           "status": "building",
-          "stage": "subfencing",
-          "stage_i": 4,
+          "stage": "interviewing",
+          "stage_i": 2,
           "ctx_pct": 7,
           "last_commit_at": 1798832090,
           "head": "51f63075",
@@ -4200,7 +4206,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
@@ -4332,7 +4338,7 @@
           },
           {
             "role": "coplan.codex",
-            "model": "gpt-6-astra",
+            "model": "gpt-6.3-astra",
             "effort": "high",
             "non_degradable": true
           },
@@ -4348,7 +4354,7 @@
           },
           {
             "role": "plan_scrutiny.confirm",
-            "model": "gpt-6-astra",
+            "model": "gpt-6.3-astra",
             "effort": "high"
           },
           {
@@ -4479,7 +4485,7 @@
           ]
         }
       },
-      "snapshot_id": "398649517ad7ef00"
+      "snapshot_id": "6dc29165d841cc9f"
     }
   },
   "pm": {
@@ -4497,7 +4503,7 @@
       "available_note": ""
     },
     "pm_session": {
-      "lock": "2630167 2027-01-01T19:26:44Z 2802858",
+      "lock": "2969656 2027-01-01T19:52:22Z 2965860",
       "fresh": true
     },
     "sterling_up": true,
@@ -4506,16 +4512,16 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 13983
+        "monitor_last_pass_min": 13989
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 13983
+        "monitor_last_pass_min": 13989
       }
     ]
   },
-  "snapshot_id": "9ceb4a59346cd631",
-  "published_at": "2027-01-01T19:47:32Z"
+  "snapshot_id": "b43ac08c40a11e61",
+  "published_at": "2027-01-01T19:52:52Z"
 }
