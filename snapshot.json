@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 99,
+        "projected": 98,
         "used": 27,
-        "at": 1798761273,
+        "at": 1798761789,
         "reset": "17:56 on 5 Jan",
         "spark": [
           [
@@ -574,6 +574,10 @@
           [
             1798758000,
             96
+          ],
+          [
+            1798761600,
+            98
           ]
         ],
         "trail": [
@@ -650,8 +654,12 @@
             26.0
           ],
           [
-            27.4,
+            27.0,
             26.0
+          ],
+          [
+            27.5,
+            27.0
           ]
         ]
       }
@@ -663,7 +671,7 @@
         "mult": "20x",
         "projected": 99,
         "used": 82,
-        "at": 1798761273,
+        "at": 1798761789,
         "reset": "Jan 1, 2027, 9pm (America/Los_Angeles) · day 6 o",
         "spark": [
           [
@@ -1037,6 +1045,10 @@
           [
             1798758000,
             98
+          ],
+          [
+            1798761600,
+            99
           ]
         ],
         "trail": [
@@ -1365,8 +1377,12 @@
             81.0
           ],
           [
-            82.8,
+            82.0,
             81.0
+          ],
+          [
+            82.8,
+            82.0
           ]
         ]
       }
@@ -1376,7 +1392,7 @@
       "codex": {
         "B": [
           [
-            1794873824,
+            1794874768,
             92.0
           ],
           [
@@ -2462,13 +2478,17 @@
           [
             1798758902,
             26.0
+          ],
+          [
+            1798761789,
+            27.0
           ]
         ]
       },
       "claude": {
         "B": [
           [
-            1794873824,
+            1794874768,
             49.0
           ],
           [
@@ -3554,6 +3574,10 @@
           [
             1798758902,
             81.0
+          ],
+          [
+            1798761789,
+            82.0
           ]
         ]
       }
@@ -3794,7 +3818,7 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 99,
+              "proj": 98,
               "target": 100,
               "used": 27,
               "day": 2,
@@ -3811,7 +3835,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-31T23:54:34Z",
+          "updated": "2027-01-01T00:03:09Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3825,18 +3849,13 @@
           ]
         }
       },
-      "snapshot_id": "17faebbecd12d1c1"
+      "snapshot_id": "f60774a675ffa0fe"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
         "active": true,
         "units": [
-          {
-            "id": "BOOKED-FROM-VALUE",
-            "kind": "escalate",
-            "raised_at": 1798752704
-          },
           {
             "id": "CUSTOMER-JOURNEY",
             "kind": "needs-owner",
@@ -3888,17 +3907,54 @@
         {
           "id": "BOOKED-FROM-VALUE",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 32,
-          "last_commit_at": 1798752689,
-          "head": "4252cc5f",
+          "stage": "phase-4 review",
+          "stage_i": 5,
+          "ctx_pct": 33,
+          "last_commit_at": 1798761910,
+          "head": "10e900bc",
           "subfence": {
             "done": 10,
             "total": 10
           },
-          "review_rounds": [],
+          "review_rounds": [
+            {
+              "round": 1,
+              "seats": "gpt-6.1-terrahigh",
+              "must": 1,
+              "should": 1,
+              "could": 0,
+              "nit": 0
+            },
+            {
+              "round": 2,
+              "seats": "gpt-6.1-solhigh",
+              "must": 2,
+              "should": 1,
+              "could": 0,
+              "nit": 0
+            },
+            {
+              "round": 3,
+              "seats": "gpt-6.1-solhigh",
+              "must": 0,
+              "should": 0,
+              "could": 0,
+              "nit": 0
+            },
+            {
+              "round": 4,
+              "seats": "gpt-6-astrahigh final",
+              "must": 2,
+              "should": 0,
+              "could": 0,
+              "nit": 0
+            }
+          ],
           "commits": [
+            {
+              "sha": "10e900bc",
+              "at": 1798761910
+            },
             {
               "sha": "4252cc5f",
               "at": 1798752689
@@ -3914,19 +3970,15 @@
             {
               "sha": "e25294db",
               "at": 1798751554
-            },
-            {
-              "sha": "b2992e72",
-              "at": 1798751533
             }
           ],
           "fences": {
             "plan": true,
             "synth": true,
             "build": true,
-            "review": false
+            "review": true
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "CUSTOMER-JOURNEY",
@@ -4305,7 +4357,7 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 99,
+              "proj": 98,
               "target": 100,
               "used": 27,
               "day": 2,
@@ -4322,7 +4374,7 @@
               "wall": false
             }
           },
-          "updated": "2026-12-31T23:54:34Z",
+          "updated": "2027-01-01T00:03:09Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -4336,7 +4388,7 @@
           ]
         }
       },
-      "snapshot_id": "40a1dce6111163de"
+      "snapshot_id": "5955dce5e6a19d7f"
     }
   },
   "pm": {
@@ -4363,16 +4415,16 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 12797
+        "monitor_last_pass_min": 12803
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 12797
+        "monitor_last_pass_min": 12803
       }
     ]
   },
-  "snapshot_id": "66cdb1943e19fe4c",
-  "published_at": "2027-01-01T00:01:37Z"
+  "snapshot_id": "9cf5bf018b41a665",
+  "published_at": "2027-01-01T00:06:52Z"
 }
