@@ -670,7 +670,7 @@
             23.0
           ],
           [
-            9.8,
+            9.9,
             26.0
           ]
         ]
@@ -1485,7 +1485,7 @@
             96.0
           ],
           [
-            93.2,
+            93.3,
             96.0
           ]
         ]
@@ -4035,13 +4035,18 @@
           ]
         }
       },
-      "snapshot_id": "cce7862f2cc47c8d"
+      "snapshot_id": "1af3e36f6bb604e1"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
         "active": true,
         "units": [
+          {
+            "id": "ADS-WALLET",
+            "kind": "escalate",
+            "raised_at": 1798825380
+          },
           {
             "id": "TIER0-SEND-MONEY",
             "kind": "needs-owner",
@@ -4078,42 +4083,25 @@
         {
           "id": "ADS-WALLET",
           "status": "building",
-          "stage": "phase-4 review",
-          "stage_i": 5,
-          "ctx_pct": 20,
-          "last_commit_at": 1798823849,
-          "head": "08e4d9fc",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 21,
+          "last_commit_at": 1798825409,
+          "head": "f6c64d1d",
           "subfence": {
             "done": 10,
             "total": 10
           },
-          "review_rounds": [
-            {
-              "round": 1,
-              "seats": "codex gpt-6.1-solhigh seed",
-              "must": 10,
-              "should": 4,
-              "could": 0,
-              "nit": 0
-            },
-            {
-              "round": 2,
-              "seats": "codex gpt-6.1-solhigh",
-              "must": 10,
-              "should": 3,
-              "could": 0,
-              "nit": 0
-            },
-            {
-              "round": 3,
-              "seats": "codex gpt-6.1-solhigh",
-              "must": 4,
-              "should": 3,
-              "could": 0,
-              "nit": 1
-            }
-          ],
+          "review_rounds": [],
           "commits": [
+            {
+              "sha": "f6c64d1d",
+              "at": 1798825409
+            },
+            {
+              "sha": "a9acd501",
+              "at": 1798825373
+            },
             {
               "sha": "08e4d9fc",
               "at": 1798823849
@@ -4125,30 +4113,22 @@
             {
               "sha": "e8cc288c",
               "at": 1798822289
-            },
-            {
-              "sha": "bab9e044",
-              "at": 1798822284
-            },
-            {
-              "sha": "dd34043a",
-              "at": 1798821214
             }
           ],
           "fences": {
             "plan": true,
             "synth": true,
             "build": true,
-            "review": false
+            "review": true
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "CUSTOMER-JOURNEY",
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 35,
+          "ctx_pct": 37,
           "last_commit_at": 1798823462,
           "head": "88cb18d8",
           "subfence": {
@@ -4191,7 +4171,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 24,
+          "ctx_pct": 29,
           "last_commit_at": 1798825040,
           "head": "cd3840a4",
           "subfence": {
@@ -4550,7 +4530,7 @@
           ]
         }
       },
-      "snapshot_id": "9491b5918886db58"
+      "snapshot_id": "4d65a7c2534c0d7f"
     }
   },
   "pm": {
@@ -4577,16 +4557,16 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 13855
+        "monitor_last_pass_min": 13860
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 13855
+        "monitor_last_pass_min": 13860
       }
     ]
   },
-  "snapshot_id": "29582c161e3b1db3",
-  "published_at": "2027-01-01T17:39:17Z"
+  "snapshot_id": "b2d199d6e61e131d",
+  "published_at": "2027-01-01T17:44:37Z"
 }
