@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 281,
-        "used": 35,
-        "at": 1798841122,
+        "projected": 286,
+        "used": 36,
+        "at": 1798842023,
         "reset": "17:10 on 7 Jan",
         "spark": [
           [
@@ -723,7 +723,7 @@
         "mult": "20x",
         "projected": 101,
         "used": 97,
-        "at": 1798841122,
+        "at": 1798842023,
         "reset": "Jan 1, 9pm (America/Los_Angeles)",
         "spark": [
           [
@@ -1565,7 +1565,7 @@
             97.0
           ],
           [
-            96.0,
+            96.1,
             97.0
           ]
         ]
@@ -1576,7 +1576,7 @@
       "codex": {
         "B": [
           [
-            1794953907,
+            1794954518,
             1.0
           ],
           [
@@ -2712,7 +2712,7 @@
       "claude": {
         "B": [
           [
-            1794953907,
+            1794954518,
             66.0
           ],
           [
@@ -4081,9 +4081,9 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 281,
+              "proj": 286,
               "target": 100,
-              "used": 35,
+              "used": 36,
               "day": 1,
               "active": "C2",
               "wall": false
@@ -4098,7 +4098,7 @@
               "wall": false
             }
           },
-          "updated": "2027-01-01T22:05:23Z",
+          "updated": "2027-01-01T22:21:30Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -4112,13 +4112,18 @@
           ]
         }
       },
-      "snapshot_id": "fd3c65b24042b72d"
+      "snapshot_id": "40d2cdc6f5d56a7d"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
         "active": true,
         "units": [
+          {
+            "id": "CUSTOMER-JOURNEY",
+            "kind": "escalate",
+            "raised_at": 1798841976
+          },
           {
             "id": "TIER0-SEND-MONEY",
             "kind": "needs-owner",
@@ -4155,11 +4160,11 @@
         {
           "id": "CUSTOMER-JOURNEY",
           "status": "building",
-          "stage": "phase-4 review",
-          "stage_i": 5,
-          "ctx_pct": 28,
-          "last_commit_at": 1798841096,
-          "head": "234807c9",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 29,
+          "last_commit_at": 1798841996,
+          "head": "32d6af50",
           "subfence": {
             "done": 9,
             "total": 9
@@ -4167,24 +4172,24 @@
           "review_rounds": [],
           "commits": [
             {
+              "sha": "32d6af50",
+              "at": 1798841996
+            },
+            {
+              "sha": "b527d299",
+              "at": 1798841975
+            },
+            {
+              "sha": "31e2f166",
+              "at": 1798841970
+            },
+            {
               "sha": "234807c9",
               "at": 1798841096
             },
             {
               "sha": "52410798",
               "at": 1798841075
-            },
-            {
-              "sha": "523298a1",
-              "at": 1798841059
-            },
-            {
-              "sha": "349c51cf",
-              "at": 1798840098
-            },
-            {
-              "sha": "fcae02a5",
-              "at": 1798840072
             }
           ],
           "fences": {
@@ -4193,22 +4198,26 @@
             "build": true,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "STYLIST-TOOLS-PACK",
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 24,
-          "last_commit_at": 1798841011,
-          "head": "6a211f40",
+          "ctx_pct": 27,
+          "last_commit_at": 1798842064,
+          "head": "ab38b449",
           "subfence": {
             "done": 7,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "ab38b449",
+              "at": 1798842064
+            },
             {
               "sha": "6a211f40",
               "at": 1798841011
@@ -4224,10 +4233,6 @@
             {
               "sha": "b7578c5f",
               "at": 1798840421
-            },
-            {
-              "sha": "676f87a2",
-              "at": 1798840389
             }
           ],
           "fences": {
@@ -4528,9 +4533,9 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 281,
+              "proj": 286,
               "target": 100,
-              "used": 35,
+              "used": 36,
               "day": 1,
               "active": "C2",
               "wall": false
@@ -4545,7 +4550,7 @@
               "wall": false
             }
           },
-          "updated": "2027-01-01T22:05:23Z",
+          "updated": "2027-01-01T22:21:30Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -4559,7 +4564,7 @@
           ]
         }
       },
-      "snapshot_id": "f64574e9e401544f"
+      "snapshot_id": "a17057a280bccbb0"
     }
   },
   "pm": {
@@ -4586,16 +4591,16 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 14133
+        "monitor_last_pass_min": 14138
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 14133
+        "monitor_last_pass_min": 14138
       }
     ]
   },
-  "snapshot_id": "b7abd6fc1539d835",
-  "published_at": "2027-01-01T22:17:09Z"
+  "snapshot_id": "ef86d062993c0414",
+  "published_at": "2027-01-01T22:22:27Z"
 }
