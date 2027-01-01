@@ -1325,7 +1325,7 @@
             88.0
           ],
           [
-            85.6,
+            85.7,
             89.0
           ]
         ]
@@ -3531,8 +3531,14 @@
     "flowmaster": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "FLOW-EDIT-VAULT",
+            "kind": "needs-owner",
+            "raised_at": 1798778950
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3563,9 +3569,9 @@
         {
           "id": "FLOW-EDIT-VAULT",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
-          "ctx_pct": 52,
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 53,
           "last_commit_at": 1798778900,
           "head": "bf295c04",
           "subfence": {
@@ -3601,14 +3607,14 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "HUB-BROWSER-PACK",
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 41,
+          "ctx_pct": 45,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3857,7 +3863,7 @@
           ]
         }
       },
-      "snapshot_id": "e45173e9e012726e"
+      "snapshot_id": "0262b491c7388873"
     },
     "outbound": {
       "schema": 1,
@@ -3883,11 +3889,6 @@
             "id": "STYLIST-TOOLS-PACK",
             "kind": "needs-owner",
             "raised_at": 1798776586
-          },
-          {
-            "id": "TIER0-SEND-MONEY",
-            "kind": "needs-owner",
-            "raised_at": 1798773589
           }
         ]
       },
@@ -4008,7 +4009,7 @@
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 31,
+          "ctx_pct": 33,
           "last_commit_at": 1798778545,
           "head": "7819de67",
           "subfence": {
@@ -4114,8 +4115,8 @@
         {
           "id": "TIER0-SEND-MONEY",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
+          "stage": "planning",
+          "stage_i": 1,
           "ctx_pct": 31,
           "last_commit_at": null,
           "head": null,
@@ -4127,11 +4128,11 @@
           "commits": [],
           "fences": {
             "plan": false,
-            "synth": false,
+            "synth": true,
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         }
       ],
       "eligible": [
@@ -4411,7 +4412,7 @@
           ]
         }
       },
-      "snapshot_id": "6104eb12be8b73dc"
+      "snapshot_id": "a54d5b744557fbeb"
     }
   },
   "pm": {
@@ -4429,7 +4430,7 @@
       "available_note": ""
     },
     "pm_session": {
-      "lock": "1677519 2027-01-01T04:06:18Z 4040403",
+      "lock": "2129517 2027-01-01T04:51:37Z 4040403",
       "fresh": true
     },
     "sterling_up": true,
@@ -4438,16 +4439,16 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 13084
+        "monitor_last_pass_min": 13090
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 13084
+        "monitor_last_pass_min": 13090
       }
     ]
   },
-  "snapshot_id": "fd7bc8b9d5e340e5",
-  "published_at": "2027-01-01T04:48:33Z"
+  "snapshot_id": "dd9270bb77965e8d",
+  "published_at": "2027-01-01T04:53:55Z"
 }
