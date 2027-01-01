@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 101,
-        "used": 28,
-        "at": 1798762771,
+        "projected": 104,
+        "used": 29,
+        "at": 1798764521,
         "reset": "17:56 on 5 Jan",
         "spark": [
           [
@@ -669,9 +669,9 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": 100,
-        "used": 83,
-        "at": 1798762771,
+        "projected": 102,
+        "used": 85,
+        "at": 1798764521,
         "reset": "Jan 1, 2027, 9pm (America/Los_Angeles) · day 6 o",
         "spark": [
           [
@@ -1392,7 +1392,7 @@
       "codex": {
         "B": [
           [
-            1794876306,
+            1794876821,
             93.0
           ],
           [
@@ -2492,7 +2492,7 @@
       "claude": {
         "B": [
           [
-            1794876306,
+            1794876821,
             51.0
           ],
           [
@@ -3595,8 +3595,14 @@
     "flowmaster": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "HUB-BROWSER-PACK",
+            "kind": "needs-owner",
+            "raised_at": 1798764461
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3627,9 +3633,9 @@
         {
           "id": "HUB-BROWSER-PACK",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
-          "ctx_pct": 34,
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 35,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3644,7 +3650,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
@@ -3848,24 +3854,24 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 101,
+              "proj": 104,
               "target": 100,
-              "used": 28,
+              "used": 29,
               "day": 2,
               "active": null,
               "wall": false
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": 100,
+              "proj": 102,
               "target": 100,
-              "used": 83,
+              "used": 85,
               "day": 6,
               "active": null,
               "wall": false
             }
           },
-          "updated": "2027-01-01T00:23:15Z",
+          "updated": "2027-01-01T00:49:10Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3879,18 +3885,13 @@
           ]
         }
       },
-      "snapshot_id": "85b2ea3eaf28b92e"
+      "snapshot_id": "89c89b8a75459621"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
         "active": true,
         "units": [
-          {
-            "id": "CUSTOMER-JOURNEY",
-            "kind": "needs-owner",
-            "raised_at": 1798745374
-          },
           {
             "id": "ENQUIRY-OUTCOMES",
             "kind": "needs-owner",
@@ -3900,6 +3901,11 @@
             "id": "MARKETING-INSIGHTS-PACK",
             "kind": "needs-owner",
             "raised_at": 1798745976
+          },
+          {
+            "id": "STYLIST-TOOLS-PACK",
+            "kind": "needs-owner",
+            "raised_at": 1798764296
           }
         ]
       },
@@ -3932,24 +3938,45 @@
         {
           "id": "CUSTOMER-JOURNEY",
           "status": "building",
-          "stage": "interviewing",
-          "stage_i": 2,
-          "ctx_pct": 43,
-          "last_commit_at": null,
-          "head": null,
+          "stage": "planning",
+          "stage_i": 1,
+          "ctx_pct": 46,
+          "last_commit_at": 1798764501,
+          "head": "b13ae861",
           "subfence": {
             "done": 0,
             "total": null
           },
           "review_rounds": [],
-          "commits": [],
+          "commits": [
+            {
+              "sha": "b13ae861",
+              "at": 1798764501
+            },
+            {
+              "sha": "8fe59dba",
+              "at": 1798763382
+            },
+            {
+              "sha": "049fa896",
+              "at": 1798762677
+            },
+            {
+              "sha": "6efe1a18",
+              "at": 1798762605
+            },
+            {
+              "sha": "d2c94fae",
+              "at": 1798762545
+            }
+          ],
           "fences": {
             "plan": false,
             "synth": true,
             "build": false,
             "review": false
           },
-          "gate_open": true
+          "gate_open": false
         },
         {
           "id": "ENQUIRY-OUTCOMES",
@@ -4019,8 +4046,8 @@
         {
           "id": "STYLIST-TOOLS-PACK",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
+          "stage": "interviewing",
+          "stage_i": 2,
           "ctx_pct": 33,
           "last_commit_at": null,
           "head": null,
@@ -4036,7 +4063,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
@@ -4285,24 +4312,24 @@
           "pools": {
             "codex": {
               "verdict": "IN_BAND",
-              "proj": 101,
+              "proj": 104,
               "target": 100,
-              "used": 28,
+              "used": 29,
               "day": 2,
               "active": null,
               "wall": false
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": 100,
+              "proj": 102,
               "target": 100,
-              "used": 83,
+              "used": 85,
               "day": 6,
               "active": null,
               "wall": false
             }
           },
-          "updated": "2027-01-01T00:23:15Z",
+          "updated": "2027-01-01T00:49:10Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -4316,7 +4343,7 @@
           ]
         }
       },
-      "snapshot_id": "279d718f38295ca9"
+      "snapshot_id": "5b4c36159d76748c"
     }
   },
   "pm": {
@@ -4334,7 +4361,7 @@
       "available_note": ""
     },
     "pm_session": {
-      "lock": "3094961 2027-01-01T00:15:24Z 1801140",
+      "lock": "3590947 2027-01-01T00:44:44Z 1801140",
       "fresh": true
     },
     "sterling_up": true,
@@ -4343,16 +4370,16 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 12840
+        "monitor_last_pass_min": 12845
       },
       {
         "fleet": "flowmaster",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 12840
+        "monitor_last_pass_min": 12845
       }
     ]
   },
-  "snapshot_id": "e133e85d0844c1d9",
-  "published_at": "2027-01-01T00:44:17Z"
+  "snapshot_id": "de6ad97e23d3ed77",
+  "published_at": "2027-01-01T00:49:36Z"
 }
