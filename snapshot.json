@@ -6,9 +6,9 @@
         "target": 100,
         "label": "B",
         "tier": "Pro",
-        "projected": 212,
+        "projected": 210,
         "used": 37,
-        "at": 1798871336,
+        "at": 1798872358,
         "reset": "17:10 on 7 Jan",
         "spark": [
           [
@@ -749,9 +749,9 @@
         "target": 100,
         "label": "B",
         "mult": "20x",
-        "projected": null,
+        "projected": 191,
         "used": 2,
-        "at": 1798871336,
+        "at": 1798872358,
         "reset": "Jan 8, 9pm (America/Los_Angeles)",
         "spark": [
           [
@@ -1181,6 +1181,10 @@
           [
             1798848000,
             101
+          ],
+          [
+            1798869600,
+            191
           ]
         ],
         "trail": [
@@ -1189,7 +1193,7 @@
             0.0
           ],
           [
-            1.0,
+            1.1,
             1.0
           ]
         ]
@@ -3729,7 +3733,7 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 212,
+              "proj": 210,
               "target": 100,
               "used": 37,
               "day": 2,
@@ -3738,7 +3742,7 @@
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": null,
+              "proj": 191,
               "target": 100,
               "used": 2,
               "day": 1,
@@ -3746,7 +3750,7 @@
               "wall": false
             }
           },
-          "updated": "2027-01-02T06:29:45Z",
+          "updated": "2027-01-02T06:45:59Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -3760,13 +3764,19 @@
           ]
         }
       },
-      "snapshot_id": "74db46e6f05cb576"
+      "snapshot_id": "23512b962ed1e712"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "LSA-LEAD-DESK",
+            "kind": "needs-owner",
+            "raised_at": 1798872331
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3797,9 +3807,9 @@
         {
           "id": "LSA-LEAD-DESK",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
-          "ctx_pct": 35,
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 37,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3814,22 +3824,26 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "STYLIST-TOOLS-PACK",
           "status": "building",
           "stage": "subfencing",
           "stage_i": 4,
-          "ctx_pct": 35,
-          "last_commit_at": 1798871367,
-          "head": "106fa046",
+          "ctx_pct": 16,
+          "last_commit_at": 1798872332,
+          "head": "bf303735",
           "subfence": {
             "done": 9,
             "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "bf303735",
+              "at": 1798872332
+            },
             {
               "sha": "106fa046",
               "at": 1798871367
@@ -3845,10 +3859,6 @@
             {
               "sha": "88707bf1",
               "at": 1798870966
-            },
-            {
-              "sha": "d6cf343c",
-              "at": 1798870636
             }
           ],
           "fences": {
@@ -4148,7 +4158,7 @@
           "pools": {
             "codex": {
               "verdict": "OVERBURN",
-              "proj": 212,
+              "proj": 210,
               "target": 100,
               "used": 37,
               "day": 2,
@@ -4157,7 +4167,7 @@
             },
             "claude": {
               "verdict": "IN_BAND",
-              "proj": null,
+              "proj": 191,
               "target": 100,
               "used": 2,
               "day": 1,
@@ -4165,7 +4175,7 @@
               "wall": false
             }
           },
-          "updated": "2027-01-02T06:29:45Z",
+          "updated": "2027-01-02T06:45:59Z",
           "moments": [
             "unit_dispatch",
             "phase_start",
@@ -4179,7 +4189,7 @@
           ]
         }
       },
-      "snapshot_id": "462270b523b65be6"
+      "snapshot_id": "37517e63d242d9e6"
     }
   },
   "pm": {
@@ -4197,8 +4207,8 @@
       "available_note": ""
     },
     "pm_session": {
-      "lock": "328970 2027-01-02T06:08:02Z 5377",
-      "fresh": true
+      "lock": "",
+      "fresh": false
     },
     "sterling_up": true,
     "fleets": [
@@ -4206,16 +4216,16 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 14637
+        "monitor_last_pass_min": 14643
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 14637
+        "monitor_last_pass_min": 14643
       }
     ]
   },
-  "snapshot_id": "9648cc4a0580d64e",
-  "published_at": "2027-01-02T06:41:39Z"
+  "snapshot_id": "56204ac8a5341fbe",
+  "published_at": "2027-01-02T06:47:16Z"
 }
