@@ -13,7 +13,7 @@
         "spark": [
           [
             1798272000,
-            187
+            184
           ],
           [
             1798275600,
@@ -1217,7 +1217,7 @@
             2.0
           ],
           [
-            2.2,
+            2.3,
             4.0
           ]
         ]
@@ -1732,7 +1732,7 @@
             6.0
           ],
           [
-            1798274623,
+            1798275075,
             11.0
           ],
           [
@@ -2880,7 +2880,7 @@
             1.0
           ],
           [
-            1798274623,
+            1798275075,
             4.0
           ],
           [
@@ -3788,13 +3788,18 @@
           ]
         }
       },
-      "snapshot_id": "e3350e928100697d"
+      "snapshot_id": "113caac233280ce9"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
         "active": true,
         "units": [
+          {
+            "id": "ADS-ON",
+            "kind": "needs-owner",
+            "raised_at": 1798879594
+          },
           {
             "id": "LSA-LEAD-DESK",
             "kind": "escalate",
@@ -3831,9 +3836,9 @@
         {
           "id": "ADS-ON",
           "status": "building",
-          "stage": "planning",
-          "stage_i": 1,
-          "ctx_pct": 33,
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 34,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3848,22 +3853,26 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         },
         {
           "id": "LSA-LEAD-DESK",
           "status": "building",
           "stage": "interviewing",
           "stage_i": 2,
-          "ctx_pct": 61,
-          "last_commit_at": 1798879292,
-          "head": "7c3c0ec4",
+          "ctx_pct": 62,
+          "last_commit_at": 1798879646,
+          "head": "00406f20",
           "subfence": {
             "done": 0,
-            "total": null
+            "total": 10
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "00406f20",
+              "at": 1798879646
+            },
             {
               "sha": "7c3c0ec4",
               "at": 1798879292
@@ -3879,14 +3888,10 @@
             {
               "sha": "495b9d7a",
               "at": 1798878058
-            },
-            {
-              "sha": "734f0382",
-              "at": 1798877546
             }
           ],
           "fences": {
-            "plan": false,
+            "plan": true,
             "synth": true,
             "build": false,
             "review": false
@@ -4212,7 +4217,7 @@
           ]
         }
       },
-      "snapshot_id": "a17eb27507b815a7"
+      "snapshot_id": "cf30aeec62cc43a1"
     }
   },
   "pm": {
@@ -4239,16 +4244,16 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 14759
+        "monitor_last_pass_min": 14765
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 14759
+        "monitor_last_pass_min": 14765
       }
     ]
   },
-  "snapshot_id": "b6620fb057786ef5",
-  "published_at": "2027-01-02T08:43:28Z"
+  "snapshot_id": "50c32fcfb57a85a6",
+  "published_at": "2027-01-02T08:48:59Z"
 }
