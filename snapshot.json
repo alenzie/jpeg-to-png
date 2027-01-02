@@ -1241,7 +1241,7 @@
             5.0
           ],
           [
-            3.1,
+            3.2,
             6.0
           ]
         ]
@@ -3812,13 +3812,19 @@
           ]
         }
       },
-      "snapshot_id": "8927c7b4898b2f75"
+      "snapshot_id": "6b04dcbd722bc273"
     },
     "outbound": {
       "schema": 1,
       "gate_alert": {
-        "active": false,
-        "units": []
+        "active": true,
+        "units": [
+          {
+            "id": "TIER0-SEND-MONEY",
+            "kind": "needs-owner",
+            "raised_at": 1798884786
+          }
+        ]
       },
       "pm": {
         "ctx_proxy_pct": null,
@@ -3851,7 +3857,7 @@
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 23,
+          "ctx_pct": 24,
           "last_commit_at": 1798884605,
           "head": "ed8b70a0",
           "subfence": {
@@ -3937,7 +3943,7 @@
           "status": "building",
           "stage": "planning",
           "stage_i": 1,
-          "ctx_pct": 28,
+          "ctx_pct": 30,
           "last_commit_at": null,
           "head": null,
           "subfence": {
@@ -3957,17 +3963,25 @@
         {
           "id": "TIER0-SEND-MONEY",
           "status": "building",
-          "stage": "subfencing",
-          "stage_i": 4,
-          "ctx_pct": 22,
-          "last_commit_at": 1798882726,
-          "head": "e8300ecf",
+          "stage": "interviewing",
+          "stage_i": 2,
+          "ctx_pct": 24,
+          "last_commit_at": 1798884773,
+          "head": "8aeccf77",
           "subfence": {
             "done": 4,
             "total": 7
           },
           "review_rounds": [],
           "commits": [
+            {
+              "sha": "8aeccf77",
+              "at": 1798884773
+            },
+            {
+              "sha": "5f67be59",
+              "at": 1798884763
+            },
             {
               "sha": "e8300ecf",
               "at": 1798882726
@@ -3979,14 +3993,6 @@
             {
               "sha": "2864a173",
               "at": 1798881150
-            },
-            {
-              "sha": "1f603dc8",
-              "at": 1798876721
-            },
-            {
-              "sha": "db5eb42b",
-              "at": 1798876700
             }
           ],
           "fences": {
@@ -3995,7 +4001,7 @@
             "build": false,
             "review": false
           },
-          "gate_open": false
+          "gate_open": true
         }
       ],
       "eligible": [
@@ -4274,7 +4280,7 @@
           ]
         }
       },
-      "snapshot_id": "05696dbc51030006"
+      "snapshot_id": "2dd36cdf1b8b8fb7"
     }
   },
   "pm": {
@@ -4292,7 +4298,7 @@
       "available_note": ""
     },
     "pm_session": {
-      "lock": "2470887 2027-01-02T09:31:20Z 734108",
+      "lock": "2940309 2027-01-02T10:16:59Z 734108",
       "fresh": true
     },
     "sterling_up": true,
@@ -4301,16 +4307,16 @@
         "fleet": "outbound",
         "repl_up": true,
         "bridge_up": true,
-        "monitor_last_pass_min": 14848
+        "monitor_last_pass_min": 14853
       },
       {
         "fleet": "flowmaster",
         "repl_up": false,
         "bridge_up": true,
-        "monitor_last_pass_min": 14848
+        "monitor_last_pass_min": 14853
       }
     ]
   },
-  "snapshot_id": "fba43a96422d70d3",
-  "published_at": "2027-01-02T10:12:00Z"
+  "snapshot_id": "e60ccdac3f1fec8d",
+  "published_at": "2027-01-02T10:17:36Z"
 }
